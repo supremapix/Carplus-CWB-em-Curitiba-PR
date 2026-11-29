@@ -17203,7 +17203,7 @@
     "largura": 205,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "89 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -17379,7 +17379,7 @@
     "largura": 215,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "85 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -17404,7 +17404,7 @@
     "largura": 215,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "89 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -17478,7 +17478,7 @@
     "largura": 215,
     "perfil": 60,
     "aro": 16,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -17502,7 +17502,7 @@
     "largura": 215,
     "perfil": 60,
     "aro": 16,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -17651,7 +17651,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 19,
-    "indiceCarga": "89 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -17676,7 +17676,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 19,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -17701,7 +17701,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 19,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -17963,7 +17963,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -17988,7 +17988,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18015,7 +18015,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18042,7 +18042,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18069,7 +18069,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18094,7 +18094,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18144,7 +18144,7 @@
     "largura": 225,
     "perfil": 55,
     "aro": 17,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18169,7 +18169,7 @@
     "largura": 225,
     "perfil": 55,
     "aro": 17,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18294,7 +18294,7 @@
     "largura": 225,
     "perfil": 70,
     "aro": 16,
-    "indiceCarga": "101 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -18319,7 +18319,7 @@
     "largura": 225,
     "perfil": 70,
     "aro": 16,
-    "indiceCarga": "107 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -18344,7 +18344,7 @@
     "largura": 225,
     "perfil": 75,
     "aro": 15,
-    "indiceCarga": "105 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -18569,7 +18569,7 @@
     "largura": 235,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18594,7 +18594,7 @@
     "largura": 235,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -18694,7 +18694,7 @@
     "largura": 235,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -19629,7 +19629,7 @@
     "largura": 235,
     "perfil": 75,
     "aro": 15,
-    "indiceCarga": "110 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -19654,7 +19654,7 @@
     "largura": 235,
     "perfil": 75,
     "aro": 15,
-    "indiceCarga": "110 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -19681,7 +19681,7 @@
     "largura": 235,
     "perfil": 75,
     "aro": 15,
-    "indiceCarga": "110 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -19708,7 +19708,7 @@
     "largura": 235,
     "perfil": 75,
     "aro": 15,
-    "indiceCarga": "110 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -19785,7 +19785,7 @@
     "largura": 245,
     "perfil": 30,
     "aro": 19,
-    "indiceCarga": "89 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20160,7 +20160,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20185,7 +20185,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20210,7 +20210,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20237,7 +20237,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20264,7 +20264,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20291,7 +20291,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20318,7 +20318,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20345,7 +20345,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20372,7 +20372,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20399,7 +20399,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20426,7 +20426,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20453,7 +20453,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20480,7 +20480,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20507,7 +20507,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20534,7 +20534,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20561,7 +20561,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20588,7 +20588,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20615,7 +20615,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20642,7 +20642,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "93 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20669,7 +20669,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20694,7 +20694,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20721,7 +20721,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20748,7 +20748,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20775,7 +20775,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20802,7 +20802,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20829,7 +20829,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20856,7 +20856,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20883,7 +20883,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20910,7 +20910,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20937,7 +20937,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20964,7 +20964,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -20991,7 +20991,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21018,7 +21018,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21045,7 +21045,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21072,7 +21072,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21099,7 +21099,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21126,7 +21126,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21153,7 +21153,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21178,7 +21178,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21205,7 +21205,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21232,7 +21232,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21259,7 +21259,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21286,7 +21286,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21313,7 +21313,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21340,7 +21340,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21367,7 +21367,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21394,7 +21394,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21421,7 +21421,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21448,7 +21448,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21475,7 +21475,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21502,7 +21502,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21529,7 +21529,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21556,7 +21556,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21583,7 +21583,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21610,7 +21610,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21637,7 +21637,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21662,7 +21662,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21689,7 +21689,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21716,7 +21716,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21743,7 +21743,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21770,7 +21770,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21797,7 +21797,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21824,7 +21824,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21851,7 +21851,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21878,7 +21878,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21905,7 +21905,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21932,7 +21932,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21959,7 +21959,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -21986,7 +21986,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -22013,7 +22013,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -22040,7 +22040,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -22067,7 +22067,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -22094,7 +22094,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23000,7 +23000,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23025,7 +23025,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23052,7 +23052,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23079,7 +23079,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23106,7 +23106,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23131,7 +23131,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23158,7 +23158,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23185,7 +23185,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23212,7 +23212,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23237,7 +23237,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23264,7 +23264,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23291,7 +23291,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23856,7 +23856,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -23931,7 +23931,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24106,7 +24106,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24231,7 +24231,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24256,7 +24256,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24281,7 +24281,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24306,7 +24306,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -24406,7 +24406,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24433,7 +24433,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24460,7 +24460,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24487,7 +24487,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24514,7 +24514,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24541,7 +24541,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24568,7 +24568,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24595,7 +24595,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24622,7 +24622,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24649,7 +24649,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24676,7 +24676,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24703,7 +24703,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24730,7 +24730,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24757,7 +24757,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24784,7 +24784,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24811,7 +24811,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24838,7 +24838,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24865,7 +24865,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "95 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24892,7 +24892,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24919,7 +24919,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24946,7 +24946,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -24973,7 +24973,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -25000,7 +25000,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -25027,7 +25027,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -25054,7 +25054,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -25081,7 +25081,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -25108,7 +25108,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -25135,7 +25135,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -25162,7 +25162,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -25189,7 +25189,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -25216,7 +25216,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -25243,7 +25243,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -25270,7 +25270,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -25297,7 +25297,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -25324,7 +25324,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -25351,7 +25351,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -26039,7 +26039,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -26064,7 +26064,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -26091,7 +26091,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -26116,7 +26116,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -26143,7 +26143,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -26168,7 +26168,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -26195,7 +26195,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -26220,7 +26220,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -26247,7 +26247,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -26272,7 +26272,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "99 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -26511,7 +26511,7 @@
     "largura": 245,
     "perfil": 50,
     "aro": 19,
-    "indiceCarga": "105 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -26536,7 +26536,7 @@
     "largura": 245,
     "perfil": 50,
     "aro": 19,
-    "indiceCarga": "105 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -26721,7 +26721,7 @@
     "largura": 245,
     "perfil": 60,
     "aro": 18,
-    "indiceCarga": "105 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -28240,7 +28240,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28265,7 +28265,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28292,7 +28292,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28319,7 +28319,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28346,7 +28346,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28373,7 +28373,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28400,7 +28400,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28427,7 +28427,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28454,7 +28454,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28481,7 +28481,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28508,7 +28508,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28535,7 +28535,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28562,7 +28562,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28589,7 +28589,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28616,7 +28616,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28643,7 +28643,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28670,7 +28670,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28697,7 +28697,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28724,7 +28724,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28751,7 +28751,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28778,7 +28778,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28805,7 +28805,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -28832,7 +28832,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 20,
-    "indiceCarga": "97 (500kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Performance",
     "tipoVeiculo": [
@@ -47357,7 +47357,7 @@
     "largura": 175,
     "perfil": 65,
     "aro": 15,
-    "indiceCarga": "84 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "Passeio",
     "tipoVeiculo": [
@@ -47388,7 +47388,7 @@
     "largura": 185,
     "perfil": 60,
     "aro": 15,
-    "indiceCarga": "84 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "Econômico",
     "tipoVeiculo": [
@@ -47450,7 +47450,7 @@
     "largura": 185,
     "perfil": 60,
     "aro": 15,
-    "indiceCarga": "84 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -47512,7 +47512,7 @@
     "largura": 195,
     "perfil": 55,
     "aro": 15,
-    "indiceCarga": "85 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "Econômico",
     "tipoVeiculo": [
@@ -47665,7 +47665,7 @@
     "largura": 205,
     "perfil": 65,
     "aro": 15,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -47695,7 +47695,7 @@
     "largura": 205,
     "perfil": 70,
     "aro": 15,
-    "indiceCarga": "96 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -47755,7 +47755,7 @@
     "largura": 185,
     "perfil": 55,
     "aro": 16,
-    "indiceCarga": "83 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Econômico",
     "tipoVeiculo": [
@@ -47786,7 +47786,7 @@
     "largura": 185,
     "perfil": 55,
     "aro": 16,
-    "indiceCarga": "83 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -47817,7 +47817,7 @@
     "largura": 195,
     "perfil": 55,
     "aro": 16,
-    "indiceCarga": "87 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Econômico",
     "tipoVeiculo": [
@@ -47848,7 +47848,7 @@
     "largura": 195,
     "perfil": 60,
     "aro": 16,
-    "indiceCarga": "89 (615kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "Econômico",
     "tipoVeiculo": [
@@ -48094,7 +48094,7 @@
     "largura": 205,
     "perfil": 60,
     "aro": 16,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "Econômico",
     "tipoVeiculo": [
@@ -48125,7 +48125,7 @@
     "largura": 205,
     "perfil": 60,
     "aro": 16,
-    "indiceCarga": "96 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -48156,7 +48156,7 @@
     "largura": 205,
     "perfil": 60,
     "aro": 16,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -48247,7 +48247,7 @@
     "largura": 215,
     "perfil": 65,
     "aro": 16,
-    "indiceCarga": "102 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -48277,7 +48277,7 @@
     "largura": 215,
     "perfil": 65,
     "aro": 16,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -48307,7 +48307,7 @@
     "largura": 215,
     "perfil": 65,
     "aro": 16,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -48338,7 +48338,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 16,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -48429,7 +48429,7 @@
     "largura": 235,
     "perfil": 70,
     "aro": 16,
-    "indiceCarga": "106 (1060kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -48640,7 +48640,7 @@
     "largura": 205,
     "perfil": 40,
     "aro": 17,
-    "indiceCarga": "84 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -48701,7 +48701,7 @@
     "largura": 205,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "89 (615kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -48732,7 +48732,7 @@
     "largura": 205,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "93 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -48793,7 +48793,7 @@
     "largura": 205,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "89 (615kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -48823,7 +48823,7 @@
     "largura": 205,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "89 (615kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -48853,7 +48853,7 @@
     "largura": 205,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "89 (615kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49132,7 +49132,7 @@
     "largura": 215,
     "perfil": 55,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49163,7 +49163,7 @@
     "largura": 215,
     "perfil": 55,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49224,7 +49224,7 @@
     "largura": 215,
     "perfil": 60,
     "aro": 17,
-    "indiceCarga": "96 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -49254,7 +49254,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49438,7 +49438,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49469,7 +49469,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49500,7 +49500,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -49530,7 +49530,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -49560,7 +49560,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49591,7 +49591,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49622,7 +49622,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49653,7 +49653,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49684,7 +49684,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49715,7 +49715,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 17,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49746,7 +49746,7 @@
     "largura": 225,
     "perfil": 55,
     "aro": 17,
-    "indiceCarga": "97 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49777,7 +49777,7 @@
     "largura": 225,
     "perfil": 55,
     "aro": 17,
-    "indiceCarga": "97 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49808,7 +49808,7 @@
     "largura": 225,
     "perfil": 60,
     "aro": 17,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49839,7 +49839,7 @@
     "largura": 225,
     "perfil": 65,
     "aro": 17,
-    "indiceCarga": "102 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -49869,7 +49869,7 @@
     "largura": 225,
     "perfil": 65,
     "aro": 17,
-    "indiceCarga": "102 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -49899,7 +49899,7 @@
     "largura": 225,
     "perfil": 65,
     "aro": 17,
-    "indiceCarga": "101 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -49929,7 +49929,7 @@
     "largura": 225,
     "perfil": 70,
     "aro": 17,
-    "indiceCarga": "108 (1060kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -49959,7 +49959,7 @@
     "largura": 235,
     "perfil": 55,
     "aro": 17,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -49990,7 +49990,7 @@
     "largura": 235,
     "perfil": 55,
     "aro": 17,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -50081,7 +50081,7 @@
     "largura": 255,
     "perfil": 45,
     "aro": 17,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -50262,7 +50262,7 @@
     "largura": 215,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "85 (560kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -50292,7 +50292,7 @@
     "largura": 215,
     "perfil": 50,
     "aro": 18,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -50323,7 +50323,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -50353,7 +50353,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -50384,7 +50384,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -50445,7 +50445,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -50475,7 +50475,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -50506,7 +50506,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -50813,7 +50813,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 18,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -50874,7 +50874,7 @@
     "largura": 225,
     "perfil": 50,
     "aro": 18,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -50935,7 +50935,7 @@
     "largura": 225,
     "perfil": 55,
     "aro": 18,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -50965,7 +50965,7 @@
     "largura": 225,
     "perfil": 55,
     "aro": 18,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -50995,7 +50995,7 @@
     "largura": 225,
     "perfil": 55,
     "aro": 18,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -51025,7 +51025,7 @@
     "largura": 225,
     "perfil": 55,
     "aro": 18,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -51055,7 +51055,7 @@
     "largura": 225,
     "perfil": 60,
     "aro": 18,
-    "indiceCarga": "104 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -51206,7 +51206,7 @@
     "largura": 235,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -51237,7 +51237,7 @@
     "largura": 235,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -51268,7 +51268,7 @@
     "largura": 235,
     "perfil": 50,
     "aro": 18,
-    "indiceCarga": "97 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -51419,7 +51419,7 @@
     "largura": 235,
     "perfil": 60,
     "aro": 18,
-    "indiceCarga": "103 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -51449,7 +51449,7 @@
     "largura": 235,
     "perfil": 60,
     "aro": 18,
-    "indiceCarga": "103 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -51509,7 +51509,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -51540,7 +51540,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -51570,7 +51570,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 18,
-    "indiceCarga": "97 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -51601,7 +51601,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 18,
-    "indiceCarga": "96 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -51662,7 +51662,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 18,
-    "indiceCarga": "94 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -51722,7 +51722,7 @@
     "largura": 255,
     "perfil": 60,
     "aro": 18,
-    "indiceCarga": "108 (1060kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -51966,7 +51966,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 19,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -52026,7 +52026,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 19,
-    "indiceCarga": "93 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52057,7 +52057,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 19,
-    "indiceCarga": "89 (615kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -52087,7 +52087,7 @@
     "largura": 225,
     "perfil": 40,
     "aro": 19,
-    "indiceCarga": "93 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52118,7 +52118,7 @@
     "largura": 225,
     "perfil": 45,
     "aro": 19,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -52208,7 +52208,7 @@
     "largura": 235,
     "perfil": 45,
     "aro": 19,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52239,7 +52239,7 @@
     "largura": 235,
     "perfil": 50,
     "aro": 19,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -52269,7 +52269,7 @@
     "largura": 235,
     "perfil": 50,
     "aro": 19,
-    "indiceCarga": "103 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "T (190km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52300,7 +52300,7 @@
     "largura": 235,
     "perfil": 50,
     "aro": 19,
-    "indiceCarga": "103 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52331,7 +52331,7 @@
     "largura": 235,
     "perfil": 55,
     "aro": 19,
-    "indiceCarga": "101 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -52361,7 +52361,7 @@
     "largura": 235,
     "perfil": 55,
     "aro": 19,
-    "indiceCarga": "101 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -52421,7 +52421,7 @@
     "largura": 235,
     "perfil": 55,
     "aro": 19,
-    "indiceCarga": "101 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -52482,7 +52482,7 @@
     "largura": 245,
     "perfil": 35,
     "aro": 19,
-    "indiceCarga": "93 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -52512,7 +52512,7 @@
     "largura": 245,
     "perfil": 35,
     "aro": 19,
-    "indiceCarga": "93 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -52542,7 +52542,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 19,
-    "indiceCarga": "98 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52573,7 +52573,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 19,
-    "indiceCarga": "102 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52604,7 +52604,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 19,
-    "indiceCarga": "102 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -52664,7 +52664,7 @@
     "largura": 245,
     "perfil": 50,
     "aro": 19,
-    "indiceCarga": "101 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52725,7 +52725,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 19,
-    "indiceCarga": "96 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -52755,7 +52755,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 19,
-    "indiceCarga": "92 (690kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -52785,7 +52785,7 @@
     "largura": 255,
     "perfil": 35,
     "aro": 19,
-    "indiceCarga": "96 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52816,7 +52816,7 @@
     "largura": 255,
     "perfil": 50,
     "aro": 19,
-    "indiceCarga": "107 (1060kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -52846,7 +52846,7 @@
     "largura": 255,
     "perfil": 50,
     "aro": 19,
-    "indiceCarga": "107 (1060kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -52877,7 +52877,7 @@
     "largura": 255,
     "perfil": 55,
     "aro": 19,
-    "indiceCarga": "107 (1060kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -52998,7 +52998,7 @@
     "largura": 275,
     "perfil": 40,
     "aro": 19,
-    "indiceCarga": "101 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -53150,7 +53150,7 @@
     "largura": 235,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "96 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -53210,7 +53210,7 @@
     "largura": 235,
     "perfil": 55,
     "aro": 20,
-    "indiceCarga": "102 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "V (240km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -53240,7 +53240,7 @@
     "largura": 235,
     "perfil": 60,
     "aro": 20,
-    "indiceCarga": "108 (1060kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "H (210km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -53300,7 +53300,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -53330,7 +53330,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Esportivo",
     "tipoVeiculo": [
@@ -53360,7 +53360,7 @@
     "largura": 245,
     "perfil": 40,
     "aro": 20,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -53391,7 +53391,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "W (270km/h)",
     "categoria": "SUV",
     "tipoVeiculo": [
@@ -53421,7 +53421,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "99 (800kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
@@ -53452,7 +53452,7 @@
     "largura": 245,
     "perfil": 45,
     "aro": 20,
-    "indiceCarga": "103 (925kg)",
+    "indiceCarga": "",
     "indiceVelocidade": "Y (300km/h)",
     "categoria": "Conforto",
     "tipoVeiculo": [
