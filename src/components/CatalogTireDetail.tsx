@@ -146,7 +146,7 @@ export default function CatalogTireDetail({
                   {tire.medida}
                 </span>
                 <span className="text-sm font-semibold text-gray-600">
-                  {tire.indiceCarga} {tire.indiceVelocidade ? `• ${tire.indiceVelocidade}` : ''}
+                  {[tire.indiceCarga, tire.indiceVelocidade].filter(Boolean).join(' • ')}
                 </span>
               </div>
 
@@ -291,7 +291,7 @@ export default function CatalogTireDetail({
                 </div>
                 <div className="bg-gray-50 p-3.5 rounded-xl border border-gray-200">
                   <span className="text-gray-500 block text-[11px]">Índice de Carga</span>
-                  <span className="font-black text-gray-900 text-sm">{tire.indiceCarga}</span>
+                  <span className="font-black text-gray-900 text-sm">{tire.indiceCarga || 'Confirme o índice de carga com a loja antes da compra'}</span>
                 </div>
                 <div className="bg-gray-50 p-3.5 rounded-xl border border-gray-200">
                   <span className="text-gray-500 block text-[11px]">Índice de Velocidade</span>
