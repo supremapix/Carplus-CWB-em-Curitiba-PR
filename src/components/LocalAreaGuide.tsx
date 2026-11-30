@@ -58,6 +58,14 @@ export default function LocalAreaGuide({ name, type }: LocalAreaGuideProps) {
         </div>
       </div>
 
+      {type === 'bairro' && (name === 'Xaxim' || name === 'Capão Raso') && (
+        <section aria-labelledby="local-tire-catalog" className="border-t border-gray-200 pt-6">
+          <h3 id="local-tire-catalog" className="text-xl font-bold">Compare pneus antes de sair de {name}</h3>
+          <p className="mt-3 leading-relaxed text-gray-700">Na lateral do pneu você encontra um código como 185/60 R14. Digite a medida completa no catálogo para comparar modelos. Se souber apenas o aro, comece pelo filtro e confirme a medida no manual do veículo. Preço e disponibilidade são confirmados com a loja do Portão.</p>
+          <a href="/pneus" className="mt-3 inline-flex min-h-11 items-center rounded-xl border border-gray-300 px-4 py-2 font-semibold underline">Ver catálogo de pneus por medida e aro</a>
+        </section>
+      )}
+
       <nav aria-label="Guias de pneus por aro" className="border-t border-gray-200 pt-6">
         <h3 className="text-xl font-bold">Explore os guias de aro 13 a 23</h3>
         <p className="mt-3 leading-relaxed text-gray-700">Use o aro como ponto de partida. A aplicação depende também da largura, do perfil e das demais especificações; consulte a disponibilidade da medida exata.</p>
