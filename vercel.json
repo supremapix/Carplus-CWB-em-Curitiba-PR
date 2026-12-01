@@ -183,6 +183,20 @@
       }
     },
     {
+      "src": "/pneus-no-xaxim/?",
+      "status": 308,
+      "headers": {
+        "Location": "/bairro/xaxim"
+      }
+    },
+    {
+      "src": "/pneus-no-capao-raso/?",
+      "status": 308,
+      "headers": {
+        "Location": "/bairro/capao-raso"
+      }
+    },
+    {
       "handle": "filesystem"
     },
     {
