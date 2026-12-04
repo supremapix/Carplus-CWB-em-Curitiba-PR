@@ -1573,12 +1573,10 @@ export default function App() {
           </div>
         </section>
 
+        <Suspense fallback={null}>
+          <InstagramFeed />
+        </Suspense>
       </main>)}
-
-      {/* Instagram Feed Section */}
-      <Suspense fallback={null}>
-        <InstagramFeed />
-      </Suspense>
 
       {/* Primary contact remains available while browsing. Sharing is in the footer. */}
       <Suspense fallback={null}>

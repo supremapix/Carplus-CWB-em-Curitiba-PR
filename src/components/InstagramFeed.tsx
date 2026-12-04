@@ -1,16 +1,54 @@
-import React from 'react';
-import { ArrowUpRight, Instagram } from 'lucide-react';
+import { useRef } from 'react';
+import { ArrowRight, Instagram, ShieldCheck } from 'lucide-react';
+import { motion, useInView, useReducedMotion } from 'motion/react';
+import './InstagramFeed.css';
 
+const PROFILE = 'https://www.instagram.com/carpluscwb/';
+const EMBED = 'https://www.instagram.com/carpluscwb/embed';
+const VISIBLE = { opacity: 1, y: 0 };
+const HIDDEN = { opacity: 0, y: 30 };
+
+/** Instagram profile embed, with a direct alternative link when Instagram blocks embedding. */
 export default function InstagramFeed() {
+  const section = useRef<HTMLElement>(null);
+  const inView = useInView(section, { amount: 0.15, once: true });
+  const reduceMotion = useReducedMotion();
+  const reveal = (delay: number) => ({
+    initial: false as const,
+    animate: inView || reduceMotion ? VISIBLE : HIDDEN,
+    transition: {
+      duration: inView && !reduceMotion ? 0.8 : 0,
+      delay: inView && !reduceMotion ? delay : 0,
+      ease: 'easeOut' as const,
+    },
+  });
   return (
-    <section id="carplus-instagram-feed" className="border-y border-white/10 bg-[#0c0c0c] px-5 py-10 text-white sm:px-8">
-      <div className="mx-auto grid max-w-7xl items-center gap-6 md:grid-cols-[1fr_auto]">
-        <div>
-          <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-[#f59c00]"><Instagram aria-hidden="true" className="h-5 w-5" />@carpluscwb</p>
-          <h3 className="text-2xl font-bold">Conheça o dia a dia da Carplus.</h3>
-          <p className="mt-2 text-base leading-relaxed text-white/65">Veja nossa estrutura, os serviços e a rotina da equipe no Portão.</p>
-        </div>
-        <a href="https://www.instagram.com/carpluscwb/" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-14 items-center justify-center gap-3 rounded-sm border border-white/30 px-6 py-3 text-base font-semibold text-white hover:border-[#f59c00]">Visitar o Instagram<ArrowUpRight aria-hidden="true" className="h-5 w-5 text-[#f59c00]" /></a>
+    <section ref={section} id="carplus-instagram-feed" className="carplus-social" aria-labelledby="carplus-social-title">
+      <div className="carplus-social__glow carplus-social__glow--yellow" aria-hidden="true" />
+      <div className="carplus-social__glow carplus-social__glow--orange" aria-hidden="true" />
+      <div className="carplus-social__glow carplus-social__glow--red" aria-hidden="true" />
+      <div className="carplus-social__content">
+        <motion.div {...reveal(0)} className="carplus-social__intro">
+          <div className="carplus-social__badge"><Instagram size={16} aria-hidden="true" /> Social Real @carpluscwb</div>
+          <h3 id="carplus-social-title">Siga-nos no Instagram • <span>@carpluscwb</span></h3>
+          <p>Acompanhe os bastidores, novos veículos no pátio e histórias reais de clientes que venderam com a Carplus. O dia a dia da nossa loja em Curitiba, direto no seu feed.</p>
+        </motion.div>
+        <motion.div {...reveal(0.15)} className="carplus-social__embed-wrap">
+          <div className="carplus-social__card">
+            <iframe src={EMBED} title="Feed oficial da Carplus no Instagram (@carpluscwb)" loading="lazy" scrolling="no" />
+          </div>
+        </motion.div>
+        <motion.div {...reveal(0.3)} className="carplus-social__actions">
+          <a className="carplus-social__cta" href={PROFILE} target="_blank" rel="noopener noreferrer">
+            <Instagram size={19} aria-hidden="true" />
+            <span>Seguir no Instagram Oficial</span>
+            <ArrowRight size={19} aria-hidden="true" className="carplus-social__arrow" />
+          </a>
+          <span className="carplus-social__seal">
+            <ShieldCheck size={20} aria-hidden="true" />
+            Comunidade 100% Organizada de Curitiba
+          </span>
+        </motion.div>
       </div>
     </section>
   );
