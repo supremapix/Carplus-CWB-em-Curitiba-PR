@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { ArrowRight, Instagram, ShieldCheck } from 'lucide-react';
 import { motion, useInView, useReducedMotion } from 'motion/react';
 import './InstagramFeed.css';
@@ -13,6 +13,11 @@ export default function InstagramFeed() {
   const section = useRef<HTMLElement>(null);
   const inView = useInView(section, { amount: 0.15, once: true });
   const reduceMotion = useReducedMotion();
+  useEffect(() => {
+    if (window.location.hash !== "#carplus-instagram-feed") return;
+    const frame = window.requestAnimationFrame(() => section.current?.scrollIntoView({ block: "start", behavior: "instant" }));
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
   const reveal = (delay: number) => ({
     initial: false as const,
     animate: inView || reduceMotion ? VISIBLE : HIDDEN,
