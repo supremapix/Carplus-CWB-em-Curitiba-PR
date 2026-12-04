@@ -2,7 +2,7 @@
 
 .carplus-social {
   --carplus-social-gradient: linear-gradient(90deg,#833ab4,#c13584,#e1306c,#fd1d1d,#f77737,#fcaf45);
-  isolation: isolate; position: relative; overflow: hidden;
+  isolation: isolate; position: relative; overflow: hidden; scroll-margin-top: 96px;
   padding: 72px 16px; background: #0a0a0a; border-block: 1px solid #1a1a1a; color: white;
   font-family: Poppins, system-ui, sans-serif;
 }
