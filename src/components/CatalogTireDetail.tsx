@@ -1,5 +1,3 @@
-import PrinxVideo from './PrinxVideo';
-import { isPrinxBrand } from '../lib/prinxVideo';
 import React, { useState, useEffect } from 'react';
 import { CatalogTire } from '../types';
 import { 
@@ -372,8 +370,6 @@ export default function CatalogTireDetail({
             </div>
           )}
         </div>
-
-        {isPrinxBrand(tire.marca) && <PrinxVideo />}
 
         {/* Related Tires Section */}
         {relatedTires.length > 0 && (

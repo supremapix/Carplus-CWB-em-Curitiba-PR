@@ -1,5 +1,3 @@
-import PrinxVideo from './PrinxVideo';
-import { isPrinxBrand } from '../lib/prinxVideo';
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import '../tire-catalog.css';
 import { CatalogTire } from '../types';
@@ -326,8 +324,6 @@ export default function TireCatalogView({
         </section>
 
         <CatalogLineExplorer brand={selectedBrand} search={searchTerm} />
-
-        {isPrinxBrand(selectedBrand) && <PrinxVideo />}
 
         <section className="catalog-results" aria-labelledby="catalog-results-title" aria-busy={isLoadingCatalog}>
           <div className="catalog-results-toolbar" ref={resultsRef} tabIndex={-1}>

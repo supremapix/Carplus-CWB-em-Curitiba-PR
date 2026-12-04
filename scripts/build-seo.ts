@@ -1,4 +1,3 @@
-import { isPrinxBrand, PRINX_BLOG_VIDEO_POSTS, PRINX_VIDEO_DESCRIPTION, PRINX_VIDEO_TITLE, PRINX_VIDEO_URL } from '../src/lib/prinxVideo';
 import SearchIntentPages from '../src/components/SearchIntentPages';
 import VerifiedTireImage from '../src/components/VerifiedTireImage';
 import VerifiedStoreInfo, { VERIFIED_STORE_PAGES } from '../src/components/VerifiedStoreInfo';
@@ -273,10 +272,6 @@ function renderFooter(): string {
   </footer>`;
 }
 
-function renderPrinxVideoLink(): string {
-  return `<section id="video-pneus-prinx"><h2>${escapeHtml(PRINX_VIDEO_TITLE)}</h2><p>${escapeHtml(PRINX_VIDEO_DESCRIPTION)}</p><p><a href="${escapeHtml(PRINX_VIDEO_URL)}" target="_blank" rel="noopener noreferrer">Assistir ao vídeo no YouTube (nova aba)</a></p></section>`;
-}
-
 // Blog Article Pre-Renderer
 function renderBlogArticleShell(post: BlogPost): string {
   let contentHtml = '';
@@ -355,8 +350,6 @@ function renderBlogArticleShell(post: BlogPost): string {
       contentHtml += `</div></div>`;
     }
   });
-
-  if (PRINX_BLOG_VIDEO_POSTS.has(post.slug)) contentHtml += renderPrinxVideoLink();
 
   if (post.sources?.length) {
     contentHtml += '<section><h2>Fontes consultadas</h2><ol>';
@@ -496,8 +489,6 @@ function renderProductShell(tire: typeof TIRES_DATA[0], slug: string): string {
     <p>O pneu <strong>${escapeHtml(tire.brand)} ${escapeHtml(tire.model)}</strong> na medida <strong>${tire.width}/${tire.aspectRatio} R${tire.rim}</strong> é uma excelente opção para motoristas que exigem máxima segurança, alta durabilidade e frenagem precisa no asfalto seco e molhado de Curitiba e Região Metropolitana.</p>
     <p>Projetado com compostos modernos de borracha e ranhuras otimizadas para drenagem de água, este modelo previne aquaplanagens em dias de chuva e garante rodar silencioso e econômico para o seu veículo.</p>
   </section>`;
-
-  if (isPrinxBrand(tire.brand)) html += renderPrinxVideoLink();
 
   html += renderNapBlock(`Instale o Pneu ${escapeHtml(tire.brand)} ${tire.width}/${tire.aspectRatio} R${tire.rim} no Portão`);
 
@@ -997,7 +988,7 @@ function getAllPrerenderRoutes(): PrerenderRoute[] {
     keywords: 'blog carplus, manual do pneu, calibragem curitiba, indicador twi, dicas suspensão',
     schema: { "@context": "https://schema.org", "@graph": [makeLocalBusiness(), { "@type": "WebPage", "name": "Blog Automotivo", "url": `${DOMAIN}/blog` }] },
     isIndexable: true,
-    customBodyHtml: renderServiceShell('Blog da Carplus Pneus - Dicas Automotivas e Mecânica', blogHubSummary).replace('</main>', editionLink + renderPrinxVideoLink() + '</main>')
+    customBodyHtml: renderServiceShell('Blog da Carplus Pneus - Dicas Automotivas e Mecânica', blogHubSummary).replace('</main>', editionLink + '</main>')
   });
 
   // High-Intent Specific Search Pages

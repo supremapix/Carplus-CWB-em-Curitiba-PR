@@ -1,5 +1,3 @@
-import PrinxVideo from './PrinxVideo';
-import { isPrinxBrand } from '../lib/prinxVideo';
 import React from 'react';
 import { Tire } from '../types';
 import { getTireSlug } from '../utils/slugify';
@@ -368,8 +366,6 @@ export default function TireDetail({ tire, onBack, onAddToCart }: TireDetailProp
 
           </div>
         </div>
-
-        {isPrinxBrand(tire.brand) && <PrinxVideo />}
 
         {/* COMPATIBLE CARS SECTION */}
         <div className="mt-10 bg-gray-50 border-2 border-black rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm animate-fade-in" id="compat-cars-section">
