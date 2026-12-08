@@ -64,4 +64,6 @@ Atendimento direto no bairro Portão e fácil acesso para moradores de:
 - Matéria - Dúvidas sobre TWI e DOT: https://www.carpluscwb.com.br/blog/duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio
 - Matéria - Auto Center em Curitiba: https://www.carpluscwb.com.br/blog/auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca
 - Matéria - Pneus em Curitiba Guia: https://www.carpluscwb.com.br/blog/pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao
+- Matéria - Pneu Run Flat: https://www.carpluscwb.com.br/blog/pneu-run-flat-o-que-e-quando-vale-a-pena
+- Matéria - Rodízio de Pneus: https://www.carpluscwb.com.br/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer
 - Versão Completa para LLMs: https://www.carpluscwb.com.br/llms-full.txt

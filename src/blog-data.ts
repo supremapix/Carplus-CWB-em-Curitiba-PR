@@ -2587,6 +2587,245 @@ export const BLOG_POSTS: BlogPost[] = [
       "quando-fazer-alinhamento-balanceamento"
     ]
   },
+{
+  "id": "pneu-run-flat-o-que-e-quando-vale-a-pena",
+  "slug": "pneu-run-flat-o-que-e-quando-vale-a-pena",
+  "title": "Pneu run flat: o que é e quando vale a pena",
+  "h1": "Pneu run flat: o que é, como funciona e quando vale a pena em Curitiba",
+  "category": "Pneus",
+  "summary": "O pneu run flat continua rodando mesmo furado, graças às laterais reforçadas. Entenda como ele funciona, quanto dá para andar sem ar, as siglas de cada marca e quando a troca por um pneu comum compensa.",
+  "metaTitle": "Pneu Run Flat: O Que É e Quando Vale a Pena | Carplus",
+  "metaDescription": "Pneu run flat roda mesmo furado: laterais reforçadas, limite de km sem ar, siglas RFT, ZP e SSR e os cuidados na troca. Guia completo da Carplus em Curitiba.",
+  "publishedDate": "8 de dezembro de 2026",
+  "publishedIso": "2026-12-08",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/pneu-run-flat-carplus.svg",
+  "imageAlt": "Troca de pneu em andamento na Carplus Pneus, no Portão, em Curitiba",
+  "imageCaption": "Foto real de trabalho da Carplus Pneus, no Portão, em Curitiba.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Roda mesmo furado",
+    "Laterais reforçadas",
+    "Exige sensor de pressão"
+  ],
+  "intro": "Se o seu carro veio de fábrica sem estepe, é bem provável que ele use pneus run flat. A ideia é simples: mesmo depois de um furo e da perda total do ar, o pneu continua sustentando o peso do carro por um trecho limitado, o suficiente para você sair da via com segurança e chegar a uma loja de pneus sem trocar a roda no acostamento. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica como essa tecnologia funciona, quanto dá para rodar sem ar, como reconhecer um run flat pelas siglas de cada fabricante e em quais situações vale a pena manter o run flat ou migrar para um pneu convencional.",
+  "sections": [
+    {
+      "title": "O que é um pneu run flat",
+      "level": "h2",
+      "paragraphs": [
+        "Run flat, em inglês, significa algo como \"rodar mesmo furado\". É um pneu com as laterais (os flancos) muito mais reforçadas e rígidas do que as de um pneu comum. Num pneu convencional, quem sustenta o peso do carro é o ar sob pressão; quando o ar escapa, a lateral dobra, o aro encosta no asfalto e rodar assim destrói o pneu em poucos metros. No run flat, a estrutura reforçada da lateral assume esse papel temporariamente e mantém o pneu apoiado mesmo sem pressão.",
+        "A tecnologia não é nova: os primeiros conceitos surgiram ainda na década de 1930, mas foi nos anos 2000, com a adoção em larga escala por montadoras europeias de carros premium, que o run flat se popularizou. Hoje ele equipa de fábrica diversos modelos vendidos no Brasil, principalmente sedãs e SUVs de marcas premium, que por isso dispensam o estepe e ganham espaço no porta-malas."
+      ]
+    },
+    {
+      "title": "Quanto dá para andar com o pneu furado",
+      "level": "h2",
+      "paragraphs": [
+        "A referência mais comum dos fabricantes é rodar até cerca de 80 km, a no máximo 80 km/h, depois da perda total de pressão. Esse limite varia conforme a marca, a medida e a carga do veículo, então vale sempre conferir o manual do carro e a recomendação do fabricante do pneu. Rodar além do limite ou em velocidade alta sobrecarrega a lateral reforçada, gera calor excessivo e pode comprometer a estrutura de forma irreversível.",
+        "Outro ponto essencial: como a lateral rígida mascara a sensação de pneu murcho, o motorista pode nem perceber o furo. Por isso, carros com run flat dependem do sensor de pressão dos pneus (TPMS), que acende o alerta no painel quando a pressão cai. Se o alerta acender, reduza a velocidade, evite manobras bruscas e procure uma loja de pneus o quanto antes — o run flat compra tempo e segurança, mas não dispensa a troca."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Alerta de pressão acendeu?",
+        "text": "Não continue a viagem normalmente. Reduza para no máximo 80 km/h, evite buracos e lombadas em velocidade e vá direto a uma loja de pneus. Quanto menos rodar sem ar, maior a chance de preservar a roda e a segurança."
+      }
+    },
+    {
+      "title": "Como reconhecer um pneu run flat pelas siglas",
+      "level": "h2",
+      "paragraphs": [
+        "Cada fabricante usa uma sigla própria gravada na lateral do pneu para identificar a tecnologia run flat. As mais comuns são: RFT na Bridgestone, ZP (Zero Pressure) na Michelin, SSR na Continental, DSST na Dunlop, ROF na Goodyear e HRS na Hankook. Se o seu carro saiu de fábrica com run flat, a medida e a sigla também costumam estar indicadas no manual e na etiqueta da coluna da porta.",
+        "Na hora de repor, o ideal é manter o mesmo tipo de construção nos quatro pneus. Misturar run flat e pneu comum no mesmo eixo altera a resposta de direção e de frenagem de cada lado do carro, o que prejudica a estabilidade. Se a ideia for migrar todos para pneus convencionais, a troca deve ser feita no jogo completo, com avaliação do conjunto."
+      ],
+      "listItems": [
+        "Bridgestone: RFT (Run Flat Technology)",
+        "Michelin: ZP (Zero Pressure)",
+        "Continental: SSR (Self Supporting Runflat)",
+        "Dunlop: DSST (Dunlop Self Supporting Technology)",
+        "Goodyear: ROF (RunOnFlat)",
+        "Hankook: HRS (Hankook Runflat System)"
+      ]
+    },
+    {
+      "title": "Vantagens e desvantagens no uso real",
+      "level": "h2",
+      "paragraphs": [
+        "A maior vantagem é a segurança: um furo em rodovia ou à noite não obriga você a parar no acostamento para trocar a roda, situação perigosa e cada vez mais evitada. Soma-se a isso a dispensa do estepe, que libera espaço e reduz peso. Para quem roda muito em estrada ou não quer lidar com macaco e chave de roda, o run flat entrega tranquilidade real.",
+        "Do outro lado, as laterais rígidas deixam a rodagem mais firme e transmitem mais as irregularidades do asfalto — em ruas com remendos e canaletas, como muitas vias de Curitiba, isso aparece em forma de batidas secas. O run flat também costuma custar mais que um pneu comum equivalente e, depois de rodar sem ar, a recomendação geral dos fabricantes é não reparar o pneu furado, e sim substituí-lo, porque o dano interno na lateral nem sempre é visível por fora."
+      ]
+    },
+    {
+      "title": "Run flat ou pneu comum: quando vale trocar o jogo",
+      "level": "h2",
+      "paragraphs": [
+        "Manter o run flat faz sentido para quem valoriza a segurança de não parar no acostamento, usa o carro em viagens frequentes e quer preservar a configuração original do veículo. Migrar para pneus convencionais pode compensar para quem roda quase só na cidade, busca mais conforto de rodagem e quer reduzir o custo de reposição — desde que a troca seja do jogo completo, respeitando medida, índice de carga e de velocidade homologados, e que o carro passe a contar com uma solução de emergência, como estepe ou kit de reparo, conforme o espaço disponível.",
+        "Em qualquer cenário, a montagem de run flat exige equipamento e técnica adequados, porque a lateral rígida dificulta a desmontagem e pode danificar a roda se for forçada. Na Carplus, no Portão, a montagem é feita com desmontadora pneumática anti-risco, que protege rodas diamantadas, seguida de balanceamento computadorizado e conferência da pressão com o sensor do carro."
+      ],
+      "internalLinks": [
+        {
+          "text": "Guia completo para comprar pneus em Curitiba",
+          "url": "/blog/pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao",
+          "description": "Marcas, aros e instalação no Portão"
+        },
+        {
+          "text": "Dúvidas sobre TWI, validade e calibragem",
+          "url": "/blog/duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+          "description": "Quando trocar e como cuidar dos pneus"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Quantos quilômetros posso andar com um pneu run flat furado?",
+      "answer": "A referência mais comum dos fabricantes é até cerca de 80 km, a no máximo 80 km/h, após a perda total de pressão. O limite exato varia por marca, medida e carga do veículo; confira o manual do carro. O objetivo é chegar com segurança a uma loja de pneus, não continuar a viagem."
+    },
+    {
+      "question": "Posso consertar um pneu run flat depois de furar?",
+      "answer": "Em geral, não é o recomendado. Rodar sem ar sobrecarrega a lateral reforçada e pode causar dano interno invisível por fora. A orientação predominante dos fabricantes é substituir o pneu que rodou furado. A avaliação deve ser feita por um técnico, com o pneu desmontado."
+    },
+    {
+      "question": "Posso misturar pneu run flat com pneu comum?",
+      "answer": "Não é recomendado, principalmente no mesmo eixo: a rigidez diferente das laterais altera direção, frenagem e estabilidade. Se for migrar para pneus convencionais, troque o jogo completo, mantendo medida e índices homologados pelo fabricante do carro."
+    },
+    {
+      "question": "Como sei se meu carro usa pneu run flat?",
+      "answer": "Procure as siglas na lateral do pneu: RFT (Bridgestone), ZP (Michelin), SSR (Continental), DSST (Dunlop), ROF (Goodyear) ou HRS (Hankook). Carros que saem de fábrica com run flat geralmente não têm estepe e contam com sensor de pressão (TPMS) no painel."
+    },
+    {
+      "question": "Onde trocar pneu run flat em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. A montagem é feita com desmontadora anti-risco, balanceamento computadorizado e alinhamento 3D, com pneus novos multimarcas a pronta entrega. Chame no WhatsApp (41) 3082-7282 para confirmar a medida do seu carro."
+    }
+  ],
+  "ctaTitle": "Seu carro usa run flat? Confirme a medida com a Carplus",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e consulte disponibilidade e valores para a medida do seu carro, com montagem técnica e balanceamento no local.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Meu carro usa pneu run flat e gostaria de consultar medidas e valores no Portão.",
+  "relatedSlugs": [
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao",
+    "duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+    "auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca"
+  ]
+},
+{
+  "id": "rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+  "slug": "rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+  "title": "Rodízio de pneus: de quantos em quantos km fazer",
+  "h1": "Rodízio de pneus: de quantos em quantos km fazer e qual o esquema certo",
+  "category": "Manutenção Preventiva",
+  "summary": "O rodízio iguala o desgaste entre os pneus e pode estender a vida útil do jogo. Veja o intervalo recomendado, o esquema para cada tipo de tração e quando o rodízio não deve ser feito.",
+  "metaTitle": "Rodízio de Pneus: Intervalo e Esquema Certo | Carplus",
+  "metaDescription": "Rodízio de pneus a cada quantos km? Esquemas para tração dianteira, traseira e 4x4, pneus direcionais e de medidas diferentes. Guia completo da Carplus.",
+  "publishedDate": "8 de dezembro de 2026",
+  "publishedIso": "2026-12-08",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/rodizio-de-pneus-carplus.svg",
+  "imageAlt": "Montagem técnica de pneu na Carplus Pneus, no Portão, em Curitiba",
+  "imageCaption": "Foto real de trabalho da Carplus Pneus, no Portão, em Curitiba.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "A cada 5 a 10 mil km",
+    "Iguala o desgaste",
+    "Esquema por tração"
+  ],
+  "intro": "Os pneus dianteiros de um carro de tração dianteira trabalham muito mais que os traseiros: eles tracionam, dirigem e recebem a maior parte da frenagem. Sem rodízio, o jogo dianteiro chega ao fim da vida útil enquanto os traseiros ainda têm borracha de sobra — e você troca dois pneus de cada vez, quase sempre pagando mais caro no conjunto. O rodízio, feito no intervalo e no esquema certos, iguala esse desgaste e ajuda o jogo inteiro a durar mais. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, mostra de quantos em quantos quilômetros fazer, qual o desenho de troca para cada tipo de tração e os casos em que o rodízio não é indicado.",
+  "sections": [
+    {
+      "title": "De quantos em quantos quilômetros fazer o rodízio",
+      "level": "h2",
+      "paragraphs": [
+        "A recomendação mais comum dos fabricantes de pneus e das montadoras é fazer o rodízio a cada 5.000 a 10.000 km, ou a cada seis meses para quem roda pouco. Muitos manuais do proprietário indicam 10.000 km; em uso severo — muito trânsito urbano, ruas esburacadas, carga frequente ou rodagem intensa em rodovia — antecipar para perto dos 5.000 km ajuda a manter o desgaste parelho. Uma forma prática de não esquecer é associar o rodízio à troca de óleo ou à revisão periódica.",
+        "Mais importante que o número exato é a regularidade: rodízios feitos sempre no mesmo intervalo produzem desgaste uniforme ao longo de toda a vida do jogo. Se o carro já rodou muito sem rodízio e os dianteiros estão bem mais gastos que os traseiros, ainda vale avaliar: dependendo da diferença de sulco, o técnico pode indicar o rodízio acompanhado de alinhamento, ou a troca do par mais gasto mantendo os melhores pneus atrás, que é onde eles mais contribuem para a estabilidade em piso molhado."
+      ]
+    },
+    {
+      "title": "O esquema certo para cada tipo de tração",
+      "level": "h2",
+      "paragraphs": [
+        "O desenho da troca muda conforme a tração do carro, porque o objetivo é que cada pneu passe por todas as posições ao longo do tempo, alternando também o sentido de giro quando o pneu permite. Nos carros de tração dianteira, o esquema clássico é: os pneus dianteiros descem retos para trás, no mesmo lado, e os traseiros sobem cruzando de lado para a frente. Nos de tração traseira e nos 4x4 com pneus iguais, inverte-se a lógica: os traseiros sobem retos e os dianteiros descem cruzando.",
+        "Dois casos pedem atenção especial. Pneus direcionais, com desenho em forma de seta e a indicação de sentido de rotação na lateral, só podem trocar de posição no mesmo lado do carro — frente e trás do mesmo lado — a menos que sejam desmontados e remontados na roda. E carros com medidas diferentes na frente e atrás, comuns em esportivos e alguns SUVs, não fazem rodízio entre eixos: no máximo, trocam de lado no mesmo eixo se o pneu não for direcional."
+      ],
+      "listItems": [
+        "Tração dianteira: dianteiros descem retos; traseiros sobem cruzando de lado",
+        "Tração traseira e 4x4 (pneus iguais): traseiros sobem retos; dianteiros descem cruzando",
+        "Pneus direcionais: só trocam frente/trás no mesmo lado",
+        "Medidas diferentes frente/atrás: sem rodízio entre eixos",
+        "Estepe de tamanho igual aos demais pode entrar no rodízio de 5 pneus"
+      ]
+    },
+    {
+      "title": "O que conferir junto com o rodízio",
+      "level": "h2",
+      "paragraphs": [
+        "O rodízio é o momento ideal para uma inspeção completa do conjunto: profundidade dos sulcos e o indicador TWI, cortes e bolhas nas laterais, desgaste irregular que denuncia problema de alinhamento ou de pressão, e o estado das válvulas. Depois da troca de posições, a pressão deve ser reajustada para o valor da nova posição — dianteira e traseira costumam ter calibragens diferentes, indicadas na etiqueta da coluna da porta.",
+        "Se o volante vibra depois do rodízio, o balanceamento precisa ser refeito; se o desgaste estava irregular, o alinhamento 3D entra na pauta para não repetir o problema nos pneus que mudaram de posição. Na Carplus, no Portão, o rodízio é feito com inspeção visual do conjunto e conferência da calibragem, e a equipe indica balanceamento ou alinhamento apenas quando a avaliação mostra necessidade."
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "Anote a quilometragem",
+        "text": "Registre a data e o hodômetro de cada rodízio — no manual, no celular ou na etiqueta de revisão. Sem registro, é fácil passar do intervalo e perder o benefício do desgaste parelho."
+      }
+    },
+    {
+      "title": "Quando o rodízio não resolve (e o que fazer)",
+      "level": "h2",
+      "paragraphs": [
+        "Rodízio não corrige pneu gasto além do limite: se os sulcos chegaram ao TWI (1,6 mm), o pneu deve ser substituído, não apenas mudado de posição. Também não compensa rodiziar pneu com bolha, corte profundo na lateral ou deformação — esses são sinais de dano estrutural e pedem troca. E se o desgaste irregular for forte, com um lado do pneu bem mais gasto que o outro, primeiro corrige-se a causa — alinhamento, cambagem, amortecedores ou pressão errada — para o problema não se repetir no jogo seguinte.",
+        "Em Curitiba, onde chuva e asfalto remendado fazem parte da rotina, sulco em bom estado é item de segurança: é ele que escoa a água e mantém a aderência em piso molhado. Manter o rodízio em dia, a calibragem correta e o alinhamento conferido é o trio que mais estende a vida útil dos pneus e a segurança do carro."
+      ],
+      "internalLinks": [
+        {
+          "text": "Quando fazer alinhamento e balanceamento",
+          "url": "/blog/quando-fazer-alinhamento-balanceamento",
+          "description": "Sinais de que a geometria pede atenção"
+        },
+        {
+          "text": "Dúvidas sobre TWI, validade e calibragem",
+          "url": "/blog/duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+          "description": "O guia de cuidados essenciais com os pneus"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "De quantos em quantos km devo fazer o rodízio de pneus?",
+      "answer": "A recomendação mais comum é a cada 5.000 a 10.000 km, ou a cada seis meses para quem roda pouco. Muitos manuais indicam 10.000 km; em uso severo, antecipar para perto de 5.000 km mantém o desgaste mais parelho. Associar o rodízio à troca de óleo ajuda a não esquecer."
+    },
+    {
+      "question": "Qual é o esquema de rodízio para tração dianteira?",
+      "answer": "Os pneus dianteiros descem retos para trás, no mesmo lado, e os traseiros sobem cruzando de lado para a frente. Para tração traseira e 4x4 com pneus iguais, inverte-se: traseiros sobem retos e dianteiros descem cruzando. Pneus direcionais só trocam frente e trás no mesmo lado."
+    },
+    {
+      "question": "Carro com medidas diferentes na frente e atrás faz rodízio?",
+      "answer": "Não entre eixos, porque as medidas são diferentes. No máximo, os pneus trocam de lado no mesmo eixo, e apenas se não forem direcionais. Nesse caso, o acompanhamento do desgaste e do alinhamento ganha ainda mais importância."
+    },
+    {
+      "question": "Preciso balancear e alinhar a cada rodízio?",
+      "answer": "Não obrigatoriamente. O balanceamento é refeito se houver vibração no volante; o alinhamento 3D é indicado quando o desgaste está irregular ou o carro puxa para um lado. O rodízio é um bom momento para inspecionar sulcos, laterais e calibragem do conjunto."
+    },
+    {
+      "question": "Onde fazer rodízio de pneus em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com inspeção do conjunto, conferência da calibragem e, se necessário, balanceamento computadorizado e alinhamento 3D. Agende pelo WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Rodízio em dia, pneu durando mais",
+  "ctaText": "Passe na Carplus Pneus no Portão para fazer o rodízio com inspeção completa do conjunto e calibragem conferida. Chame no WhatsApp e agende o melhor horário.",
+  "ctaButtonText": "Agendar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Gostaria de agendar o rodízio de pneus do meu carro no Portão.",
+  "relatedSlugs": [
+    "duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+    "quando-fazer-alinhamento-balanceamento",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
+}
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {

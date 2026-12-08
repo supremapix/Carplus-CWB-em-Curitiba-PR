@@ -269,6 +269,9 @@ function renderFooter(): string {
     <div style="max-width: 1200px; margin: 0 auto; padding-top: 1.5rem; border-top: 1px solid #1f2937; text-align: center; font-size: 0.8rem; color: #6b7280;">
       © ${new Date().getFullYear()} Carplus Pneus & Auto Center. Todos os direitos reservados. CNPJ ativo. ${NAP_ADDRESS}.
     </div>
+    <div style="max-width: 1200px; margin: 1.25rem auto 0 auto; text-align: center;">
+      <a href="https://www.supremasite.com.br/" target="_blank" rel="noopener" style="color: #9ca3af; text-decoration: none; font-size: 0.8rem; display: inline-flex; align-items: center; gap: 0.5rem;">Desenvolvido com ❤️ por <img src="https://img.supremamidia.com/suprema-img.png" alt="Suprema Sites Express" style="height: 22px; width: auto;" loading="lazy" /></a>
+    </div>
   </footer>`;
 }
 
@@ -868,6 +871,7 @@ interface PrerenderRoute {
   isIndexable: boolean;
   customBodyHtml?: string;
   discoverImage?: { path: string; alt: string; width: number; height: number };
+  lastmod?: string;
   isRedirect?: boolean;
   redirectTargetUrl?: string;
 }
@@ -978,9 +982,10 @@ function getAllPrerenderRoutes(): PrerenderRoute[] {
   });
 
   // Blog Hub Route
-  const edition = BLOG_POSTS.find(post => post.slug === 'historia-dos-pneus-do-pneumatico-ao-radial');
   const blogHubSummary = 'Artigos técnicos e práticos para cuidar dos pneus, suspensão e alinhamento do seu carro.';
-  const editionLink = edition ? `<p><a href="/blog/${edition.slug}">${escapeHtml(edition.title)}</a></p>` : '';
+  const sortedPosts = [...BLOG_POSTS].sort((a, b) => (b.updatedIso || b.publishedIso).localeCompare(a.updatedIso || a.publishedIso));
+  const blogHubLastmod = sortedPosts.length ? (sortedPosts[0].updatedIso || sortedPosts[0].publishedIso) : undefined;
+  const editionLink = `<section style="margin-top: 2.5rem;"><h2 style="font-size: 1.4rem; font-weight: 900; color: #111827; margin-bottom: 1rem;">Todos os artigos do blog</h2><ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem;">${sortedPosts.map(post => `<li style="border: 1px solid #e5e7eb; border-radius: 0.75rem; padding: 1rem 1.25rem; background: #f9fafb;"><a href="/blog/${post.slug}" style="color: #111827; font-weight: 800; text-decoration: none; font-size: 1.05rem;">${escapeHtml(post.title)}</a><p style="color: #4b5563; line-height: 1.55; margin: 0.4rem 0 0 0;">${escapeHtml(post.summary)}</p></li>`).join('')}</ul></section>`;
   routes.push({
     path: 'blog',
     title: 'Blog da Carplus Pneus - Manual de Dicas e Mecânica de Pneus | Carplus',
@@ -988,7 +993,8 @@ function getAllPrerenderRoutes(): PrerenderRoute[] {
     keywords: 'blog carplus, manual do pneu, calibragem curitiba, indicador twi, dicas suspensão',
     schema: { "@context": "https://schema.org", "@graph": [makeLocalBusiness(), { "@type": "WebPage", "name": "Blog Automotivo", "url": `${DOMAIN}/blog` }] },
     isIndexable: true,
-    customBodyHtml: renderServiceShell('Blog da Carplus Pneus - Dicas Automotivas e Mecânica', blogHubSummary).replace('</main>', editionLink + '</main>')
+    customBodyHtml: renderServiceShell('Blog da Carplus Pneus - Dicas Automotivas e Mecânica', blogHubSummary).replace('</main>', editionLink + '</main>'),
+    lastmod: blogHubLastmod
   });
 
   // High-Intent Specific Search Pages
@@ -1108,6 +1114,7 @@ function getAllPrerenderRoutes(): PrerenderRoute[] {
       schema: { "@context": "https://schema.org", "@graph": blogGraph },
       isIndexable: true,
       customBodyHtml: renderBlogArticleShell(post),
+      lastmod: post.updatedIso || post.publishedIso,
       ...(post.imageSize ? { discoverImage: { path: post.featuredImage, alt: post.imageAlt, ...post.imageSize } } : {})
     });
   });
@@ -1308,12 +1315,13 @@ function generateSitemaps(routes: PrerenderRoute[]) {
     fs.mkdirSync(publicDir, { recursive: true });
   }
 
-  const makeSitemapxml = (urls: { loc: string; priority: string }[]) => {
+  const makeSitemapxml = (urls: { loc: string; priority: string; lastmod?: string }[]) => {
     let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
     xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
     urls.forEach(u => {
       xml += `  <url>\n`;
       xml += `    <loc>${u.loc}</loc>\n`;
+      if (u.lastmod) xml += `    <lastmod>${u.lastmod}</lastmod>\n`;
       xml += `    <changefreq>weekly</changefreq>\n`;
       xml += `    <priority>${u.priority}</priority>\n`;
       xml += `  </url>\n`;
@@ -1400,10 +1408,10 @@ function generateSitemaps(routes: PrerenderRoute[]) {
   writeSitemapFile('sitemap-aros.xml', makeSitemapxml(aroUrls));
 
   // 6. sitemap-blog.xml
-  const blogUrls: { loc: string; priority: string }[] = [];
+  const blogUrls: { loc: string; priority: string; lastmod?: string }[] = [];
   indexableRoutes.forEach(r => {
     if (r.path === 'blog' || r.path.startsWith('blog/')) {
-      blogUrls.push({ loc: `${DOMAIN}/${r.path}`, priority: r.path === 'blog' ? "0.8" : "0.7" });
+      blogUrls.push({ loc: `${DOMAIN}/${r.path}`, priority: r.path === 'blog' ? "0.8" : "0.7", lastmod: r.lastmod });
     }
   });
   writeSitemapFile('sitemap-blog.xml', makeSitemapxml(blogUrls));
@@ -1423,8 +1431,10 @@ function generateSitemaps(routes: PrerenderRoute[]) {
   
   allSegmented.forEach(s => {
     if (s.list.length > 0) {
+      const segLastmod = (s.list as { lastmod?: string }[]).map(u => u.lastmod).filter(Boolean).sort().pop();
       indexXml += `  <sitemap>\n`;
       indexXml += `    <loc>${DOMAIN}/${s.name}</loc>\n`;
+      if (segLastmod) indexXml += `    <lastmod>${segLastmod}</lastmod>\n`;
       indexXml += `  </sitemap>\n`;
     }
   });
@@ -1462,7 +1472,34 @@ function runPrerendering(routes: PrerenderRoute[]) {
   const homeTitle = "Pneus, Auto Center e Oficina Mecânica em Curitiba | Carplus Portão";
   const homeDesc = "Carplus Pneus é loja de pneus, auto center e oficina mecânica no Portão, Curitiba. Pneus novos multimarcas, montagem, alinhamento 3D, balanceamento e serviços automotivos.";
   const homeShell = renderHomeShell();
-  let updatedTemplateHtml = templateHtml.replace(/<div id="root"><\/div>/i, homeShell);
+  const homeSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AutoRepair",
+        "@id": `${DOMAIN}/#localbusiness`,
+        "name": "Carplus Pneus & Auto Center",
+        "alternateName": ["Carplus Auto Center", "Carplus Pneus Curitiba", "Auto Center Carplus", "Carplus Pneus & Oficina Mecânica"],
+        "description": "Loja de pneus novos e centro automotivo especializado em alinhamento 3D, balanceamento computadorizado e oficina mecânica no Portão, Curitiba.",
+        "url": DOMAIN,
+        "telephone": NAP_PHONE,
+        "priceRange": "$$",
+        "image": `${DOMAIN}/carplus-logo.svg`,
+        "sameAs": ["https://maps.google.com/?q=Carplus+Pneus+Curitiba", "https://www.instagram.com/carpluscwb", "https://www.facebook.com/carpluscwb"],
+        "address": { "@type": "PostalAddress", "streetAddress": "Av. Presidente Arthur da Silva Bernardes, 1323", "addressLocality": "Curitiba", "addressRegion": "PR", "postalCode": "80320-300", "addressCountry": "BR" },
+        "geo": { "@type": "GeoCoordinates", "latitude": -25.477815, "longitude": -49.299557 },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+        ],
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "286" }
+      },
+      { "@type": "WebSite", "@id": `${DOMAIN}/#website`, "url": DOMAIN, "name": "Carplus Pneus & Auto Center", "inLanguage": "pt-BR", "publisher": { "@id": `${DOMAIN}/#localbusiness` } }
+    ]
+  };
+  let updatedTemplateHtml = templateHtml
+    .replace(/<div id="root"><\/div>/i, homeShell)
+    .replace(/<\/head>/i, `    <meta name="robots" content="index, follow, max-image-preview:large" />\n    <script type="application/ld+json">\n${JSON.stringify(homeSchema, null, 2)}\n    </script>\n  </head>`);
   fs.writeFileSync(templatePath, updatedTemplateHtml);
 
   // Write static subpages sequentially
@@ -1479,7 +1516,7 @@ function runPrerendering(routes: PrerenderRoute[]) {
     }
 
     const pageUrl = `${DOMAIN}/${r.path}`;
-    const robotsVal = r.isIndexable ? (r.discoverImage ? "index, follow, max-image-preview:large" : "index, follow") : "noindex, follow";
+    const robotsVal = r.isIndexable ? "index, follow, max-image-preview:large" : "noindex, follow";
     const subpageShell = r.customBodyHtml || renderServiceShell(r.title, r.desc);
 
     // Replace header and body values cleanly
