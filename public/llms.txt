@@ -70,3 +70,4 @@ Atendimento direto no bairro Portão e fácil acesso para moradores de:
 - Matéria - DOT e Validade do Pneu: https://www.carpluscwb.com.br/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao
 - Canal Oficial no YouTube: https://www.youtube.com/@Carplus-automotiva
 - Versão Completa para LLMs: https://www.carpluscwb.com.br/llms-full.txt
+- Matérias do blog com vídeo incorporado do canal: bloco "Assista no canal CarPlus" com player e link de inscrição @Carplus-automotiva.
