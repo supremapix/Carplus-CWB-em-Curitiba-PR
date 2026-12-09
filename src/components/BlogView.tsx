@@ -34,6 +34,7 @@ export const BlogView: React.FC<BlogViewProps> = ({ currentSlug, onNavigateBlog,
   const [manualShareUrl, setManualShareUrl] = useState('');
   const [linkCopied, setLinkCopied] = useState(false);
   const [nativeShareAvailable, setNativeShareAvailable] = useState(false);
+  const [playingVideoId, setPlayingVideoId] = useState<string | null>(null);
   const manualLinkRef = useRef<HTMLInputElement>(null);
   const currentPost = useMemo(() => currentSlug ? getBlogPostBySlug(currentSlug) : null, [currentSlug]);
 
@@ -195,6 +196,25 @@ export const BlogView: React.FC<BlogViewProps> = ({ currentSlug, onNavigateBlog,
           </nav>
           <div className="blog-prose">
             <p className="blog-paragraph blog-intro">{currentPost.intro}</p>
+            {currentPost.youtube?.id && (
+              <section className="blog-video" aria-label="Vídeo do canal CarPlus no YouTube">
+                <h2 className="blog-video-title">🎥 Assista no canal CarPlus</h2>
+                <div className="blog-video-player">
+                  {playingVideoId === currentPost.youtube.id ? (
+                    <iframe src={`https://www.youtube-nocookie.com/embed/${currentPost.youtube.id}?autoplay=1&rel=0`} title={currentPost.youtube.title} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+                  ) : (
+                    <button type="button" className="blog-video-facade" onClick={() => setPlayingVideoId(currentPost.youtube!.id)} aria-label={`Assistir ao vídeo: ${currentPost.youtube.title}`}>
+                      <img src={`https://i.ytimg.com/vi/${currentPost.youtube.id}/hqdefault.jpg`} alt={currentPost.youtube.title} loading="lazy" decoding="async" width={480} height={360} />
+                      <span className="blog-video-play" aria-hidden="true">▶</span>
+                      <span className="blog-video-caption">{currentPost.youtube.title}</span>
+                    </button>
+                  )}
+                </div>
+                <p className="blog-video-channel">
+                  <a href="https://www.youtube.com/@Carplus-automotiva" target="_blank" rel="noopener noreferrer" data-cta-location="blog-video-canal">▶ Inscreva-se no canal @Carplus-automotiva</a>
+                </p>
+              </section>
+            )}
             {currentPost.sections.map((section, sectionIndex) => {
               const Heading = section.level === 'h3' ? 'h3' : 'h2';
               const CalloutIcon = section.callout?.type === 'warning' ? AlertTriangle : section.callout?.type === 'tip' ? CheckCircle2 : Info;

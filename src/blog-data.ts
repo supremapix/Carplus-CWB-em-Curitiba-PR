@@ -3089,6 +3089,8 @@ export const BLOG_POSTS: BlogPost[] = [
 const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'calibragem-de-pneus-pressao-correta-quando-calibrar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'dot-do-pneu-validade-como-ler-data-de-fabricacao': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'pneu-run-flat-o-que-e-quando-vale-a-pena': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'rodizio-de-pneus-de-quantos-em-quantos-km-fazer': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
   'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
@@ -3096,7 +3098,7 @@ for (const post of BLOG_POSTS) {
   const yt = YOUTUBE_BY_SLUG[post.slug];
   if (yt) {
     post.youtube = yt;
-    if (post.slug === 'sinais-problemas-suspensao' || post.slug === 'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca') {
+    if (['sinais-problemas-suspensao','auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca','pneu-run-flat-o-que-e-quando-vale-a-pena','rodizio-de-pneus-de-quantos-em-quantos-km-fazer'].includes(post.slug)) {
       post.updatedDate = '9 de dezembro de 2026';
       post.updatedIso = '2026-12-09';
     }
