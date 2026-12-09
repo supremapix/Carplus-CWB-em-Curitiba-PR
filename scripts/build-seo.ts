@@ -312,6 +312,18 @@ function renderBlogArticleShell(post: BlogPost): string {
     ${escapeHtml(post.intro)}
   </div>`;
 
+  // YouTube video (canal oficial Carplus Automotiva), embed responsivo lazy, sem autoplay
+  if (post.youtube?.id) {
+    const yt = post.youtube;
+    contentHtml += `<section style="margin: 0 0 2rem 0;">
+      <h2 style="font-size: 1.45rem; font-weight: 800; color: #111827; margin: 0 0 0.75rem 0;">Vídeo do canal Carplus Automotiva</h2>
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 1rem; background: #000;">
+        <iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(yt.id)}" title="${escapeHtml(yt.title)}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
+      </div>
+      <p style="font-size: 0.9rem; color: #4b5563; margin-top: 0.5rem;">${escapeHtml(yt.title)} — canal oficial <a href="https://www.youtube.com/@Carplus-automotiva" target="_blank" rel="noopener" style="color: #2563eb; font-weight: 700;">Carplus Automotiva no YouTube</a>.</p>
+    </section>`;
+  }
+
   // Sections
   post.sections.forEach(sec => {
     if (sec.title) {
@@ -1090,6 +1102,20 @@ function getAllPrerenderRoutes(): PrerenderRoute[] {
       },
       blogSchema
     ];
+
+    if (post.youtube?.id) {
+      blogGraph.push({
+        "@type": "VideoObject",
+        "@id": `${postUrl}#video`,
+        "name": post.youtube.title,
+        "description": post.youtube.description || post.summary,
+        "thumbnailUrl": `https://i.ytimg.com/vi/${post.youtube.id}/hqdefault.jpg`,
+        ...(post.youtube.uploadDate ? { "uploadDate": post.youtube.uploadDate } : {}),
+        "embedUrl": `https://www.youtube-nocookie.com/embed/${post.youtube.id}`,
+        "contentUrl": `https://www.youtube.com/watch?v=${post.youtube.id}`,
+        "publisher": { "@type": "Organization", "name": "Carplus Automotiva", "url": "https://www.youtube.com/@Carplus-automotiva" }
+      });
+    }
 
     if (post.faqs && post.faqs.length > 0) {
       blogGraph.push({

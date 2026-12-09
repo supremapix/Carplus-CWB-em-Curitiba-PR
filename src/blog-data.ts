@@ -58,6 +58,7 @@ export interface BlogPost {
   ctaButtonText?: string;
   whatsappMessage?: string;
   relatedSlugs: string[];
+  youtube?: { id: string; title: string; description?: string; uploadDate?: string };
 }
 
 export const BLOG_CATEGORIES = [
@@ -2825,8 +2826,282 @@ export const BLOG_POSTS: BlogPost[] = [
     "quando-fazer-alinhamento-balanceamento",
     "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
   ]
+},
+{
+  "id": "calibragem-de-pneus-pressao-correta-quando-calibrar",
+  "slug": "calibragem-de-pneus-pressao-correta-quando-calibrar",
+  "title": "Calibragem de pneus: pressão correta e quando calibrar",
+  "h1": "Calibragem de pneus: qual é a pressão correta e de quanto em quanto tempo calibrar",
+  "category": "Manutenção Preventiva",
+  "summary": "A pressão correta do pneu não é um número universal: ela vem da etiqueta do carro. Veja onde encontrar, quando calibrar, o que muda com carga e frio de Curitiba e os sinais de pneu murcho ou cheio demais.",
+  "metaTitle": "Calibragem de Pneus: Pressão Correta e Frequência | Carplus",
+  "metaDescription": "Qual a pressão certa dos pneus e de quanto em quanto tempo calibrar? Etiqueta da porta, pneu frio, carga, estepe e erros comuns. Guia completo da Carplus em Curitiba.",
+  "publishedDate": "9 de dezembro de 2026",
+  "publishedIso": "2026-12-09",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/calibragem-de-pneus-carplus.svg",
+  "imageAlt": "Técnico conferindo a pressão do pneu com manômetro digital em auto center",
+  "imageCaption": "Imagem ilustrativa de conferência de pressão com manômetro digital.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Pressão da etiqueta do carro",
+    "Calibrar com pneu frio",
+    "Não esquecer o estepe"
+  ],
+  "intro": "Calibrar o pneu em 32 libras porque “sempre foi assim” é um dos erros mais comuns de manutenção. A pressão correta não é um número universal: ela é definida pela montadora para cada modelo, medida de pneu e condição de carga, e fica registrada na etiqueta da coluna da porta do motorista, na tampa do tanque ou no manual. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica onde encontrar a pressão certa do seu carro, de quanto em quanto tempo calibrar, por que o frio curitibano derruba a pressão e o que acontece quando o pneu roda murcho ou cheio demais.",
+  "sections": [
+    {
+      "title": "Onde fica a pressão correta do seu carro",
+      "level": "h2",
+      "paragraphs": [
+        "A referência oficial é a etiqueta de pressão afixada na coluna da porta do motorista (no batente), que em alguns modelos fica na parte interna da tampa do tanque de combustível ou no porta-luvas. Ela traz a pressão recomendada para os pneus dianteiros e traseiros, geralmente em duas condições: uso normal e carro carregado (com passageiros e bagagem). O manual do proprietário repete os mesmos valores.",
+        "Não confunda esse número com a pressão máxima gravada na lateral do pneu. Aquele valor, indicado como “max. press.”, é o limite estrutural do pneu, não a pressão de uso do seu carro. Calibrar pelo máximo da lateral deixa o pneu duro demais, reduz a área de contato com o asfalto e piora frenagem e conforto. Quem manda na calibragem é a etiqueta do veículo, não a lateral do pneu."
+      ],
+      "listItems": [
+        "Etiqueta na coluna da porta do motorista: primeira referência",
+        "Manual do proprietário: confirma os valores e as condições de carga",
+        "Pressão máxima na lateral do pneu: é limite estrutural, não é a calibragem de uso",
+        "Unidades: a etiqueta pode trazer psi (libras), bar ou kPa — confira a unidade antes de calibrar"
+      ]
+    },
+    {
+      "title": "De quanto em quanto tempo calibrar",
+      "level": "h2",
+      "paragraphs": [
+        "A recomendação prática é conferir a pressão pelo menos uma vez por mês e sempre antes de viagens longas. Pneus perdem pressão naturalmente com o tempo, mesmo sem furo, porque o ar atravessa lentamente a borracha e as vedações da válvula. Uma perda pequena e contínua é normal; o que não é normal é um pneu perder pressão muito mais rápido que os outros — nesse caso pode haver furo lento, válvula defeituosa ou vazamento entre pneu e roda, e o conjunto precisa de inspeção.",
+        "Calibre sempre com os pneus frios, ou seja, antes de rodar ou após no máximo poucos quilômetros em baixa velocidade. Ao rodar, o pneu esquenta e a pressão interna sobe; se você calibrar com o pneu quente pelo valor da etiqueta, ao esfriar ele ficará abaixo do recomendado. Se só der para calibrar com o pneu quente, não esvazie até o valor da etiqueta: complete apenas o necessário e reconfira a frio na primeira oportunidade."
+      ]
+    },
+    {
+      "title": "O frio de Curitiba e a queda de pressão",
+      "level": "h2",
+      "paragraphs": [
+        "A pressão do ar dentro do pneu acompanha a temperatura ambiente: quando esfria, a pressão cai; quando esquenta, sobe. Em Curitiba, onde a temperatura pode variar bastante entre a manhã gelada e a tarde, é comum o alerta de pressão (TPMS) acender nas primeiras manhãs frias do inverno mesmo sem furo nenhum. Isso não significa que o sensor esteja errado: significa que a pressão real caiu com o frio.",
+        "A conduta correta é conferir e completar a pressão com os pneus frios, na temperatura em que o carro normalmente sai de manhã, seguindo a etiqueta. Se o alerta voltar poucos dias depois, aí sim vale investigar furo lento ou válvula. Ignorar o alerta e rodar com pressão baixa por semanas acelera o desgaste das bordas do pneu e aumenta o consumo de combustível."
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "Alerta de pressão acendeu numa manhã fria?",
+        "text": "Confira os quatro pneus a frio e complete até o valor da etiqueta da porta. Se o alerta retornar em poucos dias, procure uma loja de pneus para investigar furo lento, válvula ou vazamento na roda."
+      }
+    },
+    {
+      "title": "Pneu murcho e pneu cheio demais: o que cada um causa",
+      "level": "h2",
+      "paragraphs": [
+        "Pneu com pressão abaixo do recomendado flexiona demais a cada volta. Isso gera calor, desgasta as duas bordas da banda de rodagem, deixa a direção pesada e imprecisa, aumenta a distância de frenagem — principalmente no asfalto molhado — e eleva o consumo, porque o motor precisa vencer uma resistência maior ao rolamento. Em casos extremos, o superaquecimento pode danificar a estrutura interna do pneu.",
+        "Pneu com pressão acima do recomendado faz o contrário: a banda de rodagem fica abaulada e só o centro encosta de fato no asfalto. O desgaste se concentra no meio do pneu, a aderência cai em curvas e frenagens, o carro fica mais duro e “quicando” em remendos e canaletas, e impactos em buracos são transmitidos com mais violência para roda e suspensão. Pressão certa é equilíbrio: nem murcho, nem estufado."
+      ]
+    },
+    {
+      "title": "Carga, viagem e o estepe esquecido",
+      "level": "h2",
+      "paragraphs": [
+        "A etiqueta de pressão costuma trazer um segundo conjunto de valores para o carro carregado. Antes de viajar com família e bagagem, ajuste a pressão para a condição de carga indicada — normalmente os pneus traseiros pedem mais pressão nessa situação. Ao voltar à rotina, retorne aos valores de uso normal, sempre conferindo a frio.",
+        "E não esqueça do estepe: ele também perde pressão parado no porta-malas e só é lembrado na emergência. Confira a pressão do estepe junto com a dos quatro pneus; estepes temporários (os mais finos) costumam trabalhar com pressão bem mais alta que a dos pneus de uso, conforme indicado na própria lateral e no manual. Um estepe murcho na hora do furo transforma um imprevisto simples em guincho."
+      ],
+      "internalLinks": [
+        {
+          "text": "Rodízio de pneus: de quantos em quantos km fazer",
+          "url": "/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+          "description": "Intervalo e esquema certo para cada tração"
+        },
+        {
+          "text": "Dúvidas sobre TWI, validade e calibragem",
+          "url": "/blog/duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+          "description": "Quando trocar e como cuidar dos pneus"
+        }
+      ]
+    },
+    {
+      "title": "Calibragem na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, a conferência de pressão faz parte do atendimento de montagem, balanceamento computadorizado e alinhamento 3D: o conjunto sai calibrado pela etiqueta do veículo, com válvula conferida e sensor de pressão verificado. Se um pneu do seu carro vive perdendo pressão, a equipe inspeciona furo lento, válvula e vedação da roda antes de qualquer troca.",
+        "Para quem está no Água Verde, no Novo Mundo, no Capão Raso, no Pinheirinho ou em outros bairros da região, o acesso pela Arthur Bernardes é direto. Chame no WhatsApp (41) 3082-7282 para agendar a conferência ou consultar pneus novos multimarcas com montagem técnica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a pressão correta dos pneus do meu carro?",
+      "answer": "É a indicada na etiqueta da coluna da porta do motorista (ou no manual), com valores para pneus dianteiros e traseiros em uso normal e com carga. Não use a pressão máxima gravada na lateral do pneu, que é apenas o limite estrutural dele."
+    },
+    {
+      "question": "De quanto em quanto tempo devo calibrar os pneus?",
+      "answer": "Confira pelo menos uma vez por mês e antes de viagens longas, sempre com os pneus frios. Aproveite para conferir também o estepe, que perde pressão parado no porta-malas."
+    },
+    {
+      "question": "Posso calibrar com o pneu quente?",
+      "answer": "O ideal é calibrar a frio, antes de rodar. Com o pneu quente a pressão sobe e a leitura engana: se calibrar pelo valor da etiqueta com o pneu quente, ao esfriar ele ficará murcho. Nesse caso, complete só o necessário e reconfira a frio."
+    },
+    {
+      "question": "Por que o alerta de pressão acende nas manhãs frias em Curitiba?",
+      "answer": "Porque a pressão do ar cai junto com a temperatura. Nas manhãs geladas a pressão real diminui e o sensor (TPMS) alerta. Complete a pressão a frio até o valor da etiqueta; se o alerta voltar em poucos dias, investigue furo lento ou válvula."
+    },
+    {
+      "question": "Onde conferir a calibragem e os pneus em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. A equipe confere pressão, válvula e sensor, e faz montagem anti-risco, balanceamento computadorizado e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Um pneu vive perdendo pressão? Traga para conferir",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende a inspeção de furo lento, válvula e calibragem do seu carro.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Gostaria de conferir a calibragem e os pneus do meu carro no Portão.",
+  "relatedSlugs": [
+    "rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+    "duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+    "pneu-desgastando-de-um-lado"
+  ]
+}
+,
+{
+  "id": "dot-do-pneu-validade-como-ler-data-de-fabricacao",
+  "slug": "dot-do-pneu-validade-como-ler-data-de-fabricacao",
+  "title": "DOT do pneu: como ler a data de fabricação e a validade",
+  "h1": "DOT do pneu: como ler a data de fabricação, entender a validade e quando trocar",
+  "category": "Pneus",
+  "summary": "Os quatro últimos dígitos do código DOT dizem a semana e o ano em que o pneu foi fabricado. Aprenda a ler, o que a idade faz com a borracha e quando um pneu pouco rodado também precisa ser trocado.",
+  "metaTitle": "DOT do Pneu: Data de Fabricação e Validade | Carplus",
+  "metaDescription": "Como ler o DOT do pneu: semana e ano de fabricação nos 4 últimos dígitos, validade da borracha, sinais de envelhecimento e quando trocar. Guia da Carplus em Curitiba.",
+  "publishedDate": "9 de dezembro de 2026",
+  "publishedIso": "2026-12-09",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/dot-validade-pneu-carplus.svg",
+  "imageAlt": "Close da lateral e da banda de rodagem de um pneu novo em loja de pneus",
+  "imageCaption": "Imagem ilustrativa da lateral de um pneu, onde fica gravado o código DOT.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "4 últimos dígitos: semana e ano",
+    "Borracha envelhece parada",
+    "Inspeção vale mais que o calendário"
+  ],
+  "intro": "Todo pneu carrega gravado na lateral um código que começa com as letras DOT. Os quatro últimos dígitos desse código revelam a semana e o ano em que o pneu foi fabricado — e é a partir daí que se avalia a idade da borracha. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, ensina a ler o DOT em menos de um minuto, explica por que pneu envelhece mesmo rodando pouco, quais sinais de envelhecimento merecem atenção e como decidir a troca sem cair nem no exagero nem no descuido.",
+  "sections": [
+    {
+      "title": "Como ler o código DOT",
+      "level": "h2",
+      "paragraphs": [
+        "Procure na lateral do pneu a sequência que começa com “DOT”, seguida de letras e números. Os quatro últimos dígitos são a data de fabricação: os dois primeiros indicam a semana do ano e os dois últimos, o ano. Um pneu com final “2326”, por exemplo, foi fabricado na 23ª semana de 2026. Um final “4819” indica a 48ª semana de 2019.",
+        "Detalhe importante: em muitos pneus, o código completo com a data aparece em apenas uma das laterais; na outra, a sequência pode vir abreviada, sem os quatro dígitos finais. Se não encontrar a data de um lado, olhe a lateral oposta — em pneu montado, isso pode exigir olhar por baixo do carro ou desmontar a roda. Na compra de pneus novos, confira o DOT dos quatro pneus antes da montagem: é a forma mais simples de saber a idade real do que você está levando."
+      ],
+      "listItems": [
+        "DOT + códigos da fábrica e da medida vêm antes da data",
+        "Dois primeiros dígitos finais: semana de fabricação (01 a 52)",
+        "Dois últimos dígitos: ano de fabricação",
+        "Exemplo: 2326 = 23ª semana de 2026",
+        "A data completa pode estar em uma só lateral do pneu"
+      ]
+    },
+    {
+      "title": "Pneu tem validade? O que a idade faz com a borracha",
+      "level": "h2",
+      "paragraphs": [
+        "Pneu não tem uma data de validade impressa como alimento, mas a borracha envelhece com o tempo, mesmo com o carro parado. Oxigênio, calor, luz do sol e ozônio vão endurecendo o composto e podem gerar microfissuras na lateral e entre os sulcos. Um pneu velho perde elasticidade: adere menos, principalmente no molhado, e fica mais vulnerável a danos em impactos e a falhas estruturais.",
+        "Por isso, fabricantes e entidades do setor recomendam inspeções periódicas conforme o pneu envelhece e a substituição preventiva quando a idade avança, mesmo que a banda de rodagem ainda pareça boa. Carros que rodam pouco — o segundo carro da família, o carro de fim de semana, o estepe que nunca foi usado — são justamente os casos em que a idade chega antes do desgaste. Rodar pouco não congela o relógio da borracha."
+      ]
+    },
+    {
+      "title": "Sinais de envelhecimento que pedem inspeção",
+      "level": "h2",
+      "paragraphs": [
+        "Além da data no DOT, o estado visual e o comportamento do pneu contam a história completa. Fissuras finas na lateral ou na base dos sulcos, borracha com aspecto ressecado ou esbranquiçado, perda de pressão frequente sem furo aparente e vibrações que surgem com o tempo são sinais para procurar uma loja de pneus. Bolhas, cortes profundos ou deformações pedem troca imediata, independentemente da idade.",
+        "Vale lembrar que idade é só um dos critérios: profundidade dos sulcos (o indicador TWI), desgaste irregular, reparos anteriores e o histórico de uso pesam tanto quanto. Um pneu jovem mas careca é tão perigoso quanto um pneu velho com sulco. A avaliação correta combina DOT, TWI e inspeção da estrutura."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Sulco bom não é sinônimo de pneu bom",
+        "text": "Um pneu antigo pode ter banda de rodagem aparentemente nova e ainda assim estar com a borracha ressecada e fissurada. Confira o DOT e peça inspeção da lateral e dos sulcos antes de confiar numa viagem longa."
+      }
+    },
+    {
+      "title": "Comprando pneu novo: confira o DOT antes de montar",
+      "level": "h2",
+      "paragraphs": [
+        "Na hora de comprar, peça para ver o DOT dos pneus que serão montados. Pneus novos de estoque recente têm fabricação próxima da data da compra; um pneu “novo” fabricado há muitos anos já nasce com parte da vida útil consumida na prateleira, principalmente se ficou armazenado com sol e calor. Armazenamento correto, em local coberto e ventilado, preserva muito melhor a borracha.",
+        "Na Carplus, no Portão, os pneus são novos, multimarcas e com garantia de fábrica de 5 anos, e a equipe mostra a medida e o DOT antes da montagem com desmontadora anti-risco, seguida de balanceamento computadorizado e alinhamento 3D. Transparência na data de fabricação faz parte de comprar bem — em qualquer loja."
+      ],
+      "internalLinks": [
+        {
+          "text": "Guia completo para comprar pneus em Curitiba",
+          "url": "/blog/pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao",
+          "description": "Marcas, aros e instalação no Portão"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "Etiqueta da porta, pneu frio e estepe"
+        }
+      ]
+    },
+    {
+      "title": "E o estepe? O pneu mais esquecido do carro",
+      "level": "h2",
+      "paragraphs": [
+        "O estepe costuma ser o pneu mais velho do carro: fica anos no porta-malas sem rodar, envelhecendo no escuro e no calor. Antes de uma viagem, confira o DOT e a pressão do estepe junto com os demais. Se ele estiver muito antigo, ressecado ou murcho, a emergência vira um segundo problema. Em muitos casos, vale incluir o estepe no planejamento de troca do jogo.",
+        "Para quem roda no Portão, no Água Verde, no Santa Quitéria, no Novo Mundo e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com inspeção de pneus, montagem técnica e pneus novos multimarcas a pronta entrega. Chame no WhatsApp (41) 3082-7282 e informe a medida do seu carro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Como leio a data de fabricação no DOT do pneu?",
+      "answer": "Olhe os quatro últimos dígitos do código que começa com DOT na lateral do pneu: os dois primeiros são a semana e os dois últimos são o ano. Exemplo: 2326 significa 23ª semana de 2026. Se um lado não mostrar a data, ela está na lateral oposta."
+    },
+    {
+      "question": "Pneu tem prazo de validade?",
+      "answer": "Não há uma data de validade impressa, mas a borracha envelhece com tempo, calor, sol e ozônio, mesmo rodando pouco. Por isso recomenda-se inspeção periódica com o avanço da idade e troca preventiva quando o pneu fica antigo, ainda que o sulco pareça bom."
+    },
+    {
+      "question": "Meu carro roda pouco. Preciso trocar os pneus mesmo com sulco bom?",
+      "answer": "Possivelmente sim. Carros de pouco uso envelhecem o pneu antes de desgastar a banda. Confira o DOT, procure fissuras e ressecamento na lateral e entre os sulcos e peça uma inspeção para decidir com segurança."
+    },
+    {
+      "question": "Na compra de pneus novos, o que devo conferir no DOT?",
+      "answer": "Peça para ver a data de fabricação dos quatro pneus antes da montagem e prefira fabricação recente, de estoque bem armazenado. Um pneu novo porém antigo já perdeu parte da vida útil na prateleira."
+    },
+    {
+      "question": "Onde avaliar a idade e o estado dos meus pneus em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. A equipe confere DOT, TWI, lateral e pressão, e faz montagem anti-risco, balanceamento e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Não sabe a idade dos seus pneus? A Carplus confere para você",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende a inspeção de DOT, sulcos e calibragem do seu carro.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Gostaria de avaliar a idade e o estado dos pneus do meu carro no Portão.",
+  "relatedSlugs": [
+    "calibragem-de-pneus-pressao-correta-quando-calibrar",
+    "duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
 }
 ];
+
+
+// Vídeos reais do canal oficial Carplus Automotiva (youtube.com/@Carplus-automotiva),
+// incorporados nas matérias tematicamente relacionadas (embed no prerender + VideoObject).
+const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
+  'calibragem-de-pneus-pressao-correta-quando-calibrar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'dot-do-pneu-validade-como-ler-data-de-fabricacao': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
+  'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
+};
+for (const post of BLOG_POSTS) {
+  const yt = YOUTUBE_BY_SLUG[post.slug];
+  if (yt) {
+    post.youtube = yt;
+    if (post.slug === 'sinais-problemas-suspensao' || post.slug === 'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca') {
+      post.updatedDate = '9 de dezembro de 2026';
+      post.updatedIso = '2026-12-09';
+    }
+  }
+}
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   const normalizedSlug = slug.toLowerCase().replace(/^\/blog\/?/, '').replace(/\/$/, '');
