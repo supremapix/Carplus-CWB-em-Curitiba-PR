@@ -3080,6 +3080,251 @@ export const BLOG_POSTS: BlogPost[] = [
     "duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
     "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
   ]
+},
+{
+  "id": "pneus-para-chuva-aquaplanagem-como-evitar",
+  "slug": "pneus-para-chuva-aquaplanagem-como-evitar",
+  "title": "Pneus para chuva: como evitar a aquaplanagem",
+  "h1": "Pneus para chuva em Curitiba: o que causa a aquaplanagem e como evitar perder o controle",
+  "category": "Segurança",
+  "summary": "Na chuva, quem mantém o carro no chão é o sulco do pneu escoando a água. Entenda a aquaplanagem, por que pneu gasto é muito mais perigoso no molhado e o que conferir antes da próxima chuva em Curitiba.",
+  "metaTitle": "Pneus para Chuva e Aquaplanagem: Como Evitar | Carplus",
+  "metaDescription": "Como evitar aquaplanagem: sulcos, TWI, calibragem, velocidade e escolha do pneu para chuva em Curitiba. Guia completo da Carplus Pneus no Portão.",
+  "publishedDate": "11 de dezembro de 2026",
+  "publishedIso": "2026-12-11",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/pneus-chuva-aquaplanagem-carplus.svg",
+  "imageAlt": "Pneu com sulcos profundos escoando água em rua molhada durante chuva forte",
+  "imageCaption": "Imagem ilustrativa de pneu escoando água em asfalto molhado.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Sulco escoa a água",
+    "Pneu gasto aquaplana antes",
+    "Reduza a velocidade na chuva"
+  ],
+  "intro": "Curitiba é cidade de chuva frequente e de asfalto que muda de um bairro para outro: remendos, canaletas e poças fazem parte da rotina de quem dirige no Portão, no Água Verde ou no Pinheirinho. Na pista molhada, o que separa o carro do asfalto é uma camada de água que o pneu precisa escoar pelos sulcos a cada volta. Quando a água não sai a tempo, o pneu sobe sobre ela e o carro perde direção e freio: é a aquaplanagem. Neste guia, a equipe da Carplus Pneus & Auto Center explica como ela acontece, por que pneu gasto multiplica o risco e o que conferir nos seus pneus antes da próxima chuva.",
+  "sections": [
+    {
+      "title": "O que é aquaplanagem, afinal",
+      "level": "h2",
+      "paragraphs": [
+        "Aquaplanagem (ou hidroplanagem) acontece quando o pneu não consegue expulsar a água que está entre ele e o asfalto. Forma-se uma cunha de água na frente da área de contato, o pneu passa a 'flutuar' sobre essa camada e o contato com o piso se perde parcial ou totalmente. Na prática, o volante fica leve de repente, o carro não responde à direção e a frenagem quase desaparece até o pneu voltar a tocar o asfalto.",
+        "Três fatores decidem se isso vai acontecer: a profundidade da lâmina de água, a velocidade do carro e o estado dos pneus — principalmente a profundidade dos sulcos e a calibragem. Quanto mais rápido e mais água acumulada, maior o volume que os sulcos precisam escoar por segundo. É por isso que aquaplanagem é típica de vias rápidas com poças e de pneus já desgastados."
+      ]
+    },
+    {
+      "title": "Sulco gasto: o maior vilão na chuva",
+      "level": "h2",
+      "paragraphs": [
+        "Os sulcos longitudinais e transversais da banda de rodagem funcionam como canais de drenagem. Um pneu novo, com sulcos profundos, escoa um volume grande de água e mantém aderência no molhado. Conforme o pneu desgasta, esses canais ficam rasos: o limite legal no Brasil é 1,6 mm, marcado pelo indicador TWI, mas a capacidade de escoar água já cai muito antes de chegar nesse ponto.",
+        "Na prática, um pneu perto do TWI pode até parecer aceitável no seco, mas na chuva ele aquaplana em velocidade bem menor e freia muito mais longo. Se os seus pneus estão próximos do indicador, a troca não deve esperar o fim absoluto do sulco — principalmente entrando nos meses de chuva forte. Conferir o TWI leva menos de um minuto e pode ser feito em qualquer parada."
+      ],
+      "listItems": [
+        "Sulcos profundos: mais volume de água escoado, mais aderência no molhado",
+        "Perto do TWI (1,6 mm): escoamento fraco e aquaplanagem em baixa velocidade",
+        "Desgaste irregular (só bordas ou só centro): sinal de calibragem ou alinhamento fora do ideal",
+        "Pneus diferentes no mesmo eixo: comportamento imprevisível na chuva"
+      ]
+    },
+    {
+      "title": "Calibragem e alinhamento também contam",
+      "level": "h2",
+      "paragraphs": [
+        "Pneu murcho deforma a área de contato e fecha parcialmente os canais de escoamento, piorando o desempenho no molhado e aumentando o risco de aquaplanagem. Pneu cheio demais reduz a área que toca o asfalto. A pressão certa é a da etiqueta da porta do motorista, conferida com os pneus frios — nem mais, nem menos.",
+        "Alinhamento e balanceamento em dia completam o conjunto: rodas desalinhadas desgastam o pneu de um lado só e fazem o carro 'puxar' justamente quando a aderência já está no limite. Na Carplus, no Portão, a montagem dos pneus novos é seguida de balanceamento computadorizado e alinhamento 3D a laser, para o jogo sair escoando água e desgastando por igual."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Volante ficou leve numa poça? Não freie de uma vez",
+        "text": "Se o carro aquaplanar, segure firme o volante, tire o pé do acelerador e evite frear ou virar bruscamente até sentir o pneu voltar a agarrar o asfalto. Depois, reduza a velocidade e aumente a distância do carro da frente."
+      },
+      "internalLinks": [
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "Etiqueta da porta, pneu frio e estepe"
+        },
+        {
+          "text": "Dúvidas sobre TWI, validade e calibragem",
+          "url": "/blog/duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+          "description": "Quando trocar e como cuidar dos pneus"
+        }
+      ]
+    },
+    {
+      "title": "Como escolher pneu pensando na chuva de Curitiba",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem roda o ano todo em Curitiba, vale priorizar pneus com bom desempenho em pista molhada: desenhos de banda com canais longitudinais largos, sulcos que direcionam a água para fora e composto de borracha que mantém aderência em temperatura mais baixa — a cidade tem manhãs frias boa parte do ano, e borracha muito dura perde aderência no frio molhado.",
+        "A etiqueta de eficiência do pneu (Inmetro) traz a classificação de aderência em pista molhada, que ajuda a comparar modelos da mesma medida. Na Carplus, são mais de 1.900 pneus novos multimarcas em estoque, aros 13 a 23, com garantia de fábrica de 5 anos: informe a medida do seu carro pelo WhatsApp (41) 3082-7282 e a equipe indica as opções com melhor comportamento na chuva para o seu uso, sem empurrar medida ou modelo inadequado."
+      ]
+    },
+    {
+      "title": "Checklist rápido antes da próxima chuva",
+      "level": "h2",
+      "paragraphs": [
+        "Antes de pegar estrada ou enfrentar a semana de chuva, confira: profundidade dos sulcos nos quatro pneus (longe do TWI), calibragem a frio pela etiqueta, idade dos pneus pelo código DOT, e sinais de desgaste irregular que indiquem alinhamento fora. Limpadores de para-brisa e faróis em dia completam a segurança, mas é o pneu que segura o carro no chão.",
+        "Para quem está no Portão, no Novo Mundo, no Capão Raso, no Santa Quitéria ou em outros bairros da região, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com inspeção de pneus, montagem anti-risco, balanceamento computadorizado e alinhamento 3D. Passe para conferir o estado dos seus pneus antes que a chuva confira por você."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "O que causa a aquaplanagem?",
+      "answer": "A combinação de lâmina de água no asfalto, velocidade e pneu sem capacidade de escoar essa água — geralmente por sulcos gastos ou calibragem errada. Forma-se uma camada de água entre o pneu e o piso e o carro perde direção e frenagem até o contato voltar."
+    },
+    {
+      "question": "Pneu perto do TWI é perigoso na chuva?",
+      "answer": "Sim. O TWI marca o limite legal de 1,6 mm, mas a capacidade de escoar água cai muito antes disso. Pneu próximo do indicador aquaplana em velocidade menor e freia bem mais longo no molhado; o ideal é trocar antes de chegar ao limite."
+    },
+    {
+      "question": "Calibragem influencia na aquaplanagem?",
+      "answer": "Influencia. Pneu murcho deforma a área de contato e prejudica o escoamento pelos sulcos; pneu cheio demais reduz a área de contato. Use a pressão da etiqueta da porta, conferida com os pneus frios."
+    },
+    {
+      "question": "O que fazer se o carro aquaplanar?",
+      "answer": "Segure firme o volante, tire o pé do acelerador e evite frear ou esterçar bruscamente até o pneu voltar a agarrar o asfalto. Em seguida, reduza a velocidade e aumente a distância de segurança."
+    },
+    {
+      "question": "Onde conferir ou trocar pneus para chuva em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. São pneus novos multimarcas com montagem anti-risco, balanceamento computadorizado e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Seus pneus estão prontos para a chuva de Curitiba?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e confira sulcos, calibragem e opções de pneus com bom desempenho no molhado para a medida do seu carro.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero conferir os pneus do meu carro para rodar com segurança na chuva.",
+  "relatedSlugs": [
+    "calibragem-de-pneus-pressao-correta-quando-calibrar",
+    "duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+    "dot-do-pneu-validade-como-ler-data-de-fabricacao"
+  ]
+}
+,
+{
+  "id": "suspensao-4x4-caminhonete-kit-altura-conforto",
+  "slug": "suspensao-4x4-caminhonete-kit-altura-conforto",
+  "title": "Suspensão 4x4 para caminhonete: altura, conforto e estabilidade",
+  "h1": "Suspensão 4x4 para caminhonete: o que um kit de suspensão muda em altura, conforto e estabilidade",
+  "category": "Suspensão",
+  "summary": "Kit de suspensão em caminhonete 4x4 não é só estética: muda altura livre, comportamento com carga, conforto e desgaste dos pneus. Entenda o que avaliar antes de mexer e por que alinhamento depois é obrigatório.",
+  "metaTitle": "Suspensão 4x4 para Caminhonete: Kit e Cuidados | Carplus",
+  "metaDescription": "Kit de suspensão 4x4 em caminhonete: altura, conforto, estabilidade, pneus e alinhamento 3D depois da instalação. Guia da Carplus em Curitiba, com vídeo do canal.",
+  "publishedDate": "11 de dezembro de 2026",
+  "publishedIso": "2026-12-11",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/suspensao-4x4-caminhonete-carplus.svg",
+  "imageAlt": "Caminhonete 4x4 elevada no elevador de oficina com mecânico inspecionando molas e amortecedores da suspensão",
+  "imageCaption": "Imagem ilustrativa de inspeção de suspensão de caminhonete 4x4 em oficina.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Altura com critério",
+    "Conforto e carga",
+    "Alinhamento 3D depois"
+  ],
+  "intro": "Quem tem caminhonete 4x4 em Curitiba e região costuma pedir três coisas da suspensão: um pouco mais de altura livre para estrada de chão e lombada, conforto no asfalto do dia a dia e estabilidade quando a caçamba vai carregada. Um kit de suspensão bem escolhido entrega esse equilíbrio; um kit mal dimensionado cobra em desgaste de pneu, direção imprecisa e peças trabalhando fora do ângulo. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, explica o que um kit muda de verdade, o que avaliar antes de instalar e os cuidados depois — e no vídeo do canal oficial Carplus Automotiva você vê um kit Ironman 4x4 apresentado na prática.",
+  "sections": [
+    {
+      "title": "O que um kit de suspensão faz (e o que não faz)",
+      "level": "h2",
+      "paragraphs": [
+        "Um kit de suspensão para caminhonete normalmente combina molas e amortecedores dimensionados para elevar a altura da carroceria em alguns centímetros e controlar melhor os movimentos da carroceria. O ganho prático é altura livre do solo, melhor ângulo para vencer obstáculos e rampas, e comportamento mais firme com carga ou em estrada de chão.",
+        "O que o kit não faz: transformar a caminhonete em outro veículo. Elevação exagerada muda a geometria da suspensão, força homocinéticas, pivôs e buchas, eleva o centro de gravidade e pode piorar a estabilidade em curva. Altura boa é a que o conjunto — molas, amortecedores, pneus e geometria — sustenta com segurança no uso real do dono."
+      ]
+    },
+    {
+      "title": "Conforto, carga e o acerto das molas",
+      "level": "h2",
+      "paragraphs": [
+        "Mola é quem sustenta o peso; amortecedor é quem controla o movimento. Caminhonete que roda vazia na cidade pede acerto diferente da que vive com caçamba carregada, reboque ou acessórios pesados como para-choque de aço e guincho. Kit escolhido sem considerar esse uso ou fica duro demais no dia a dia, ou 'arria' com carga e perde altura justamente quando ela importa.",
+        "Por isso a conversa antes da instalação importa tanto quanto a peça: quanto de carga a caminhonete leva, com que frequência, que medida de pneu pretende usar e quanto de altura quer ganhar. No canal Carplus Automotiva, o vídeo do kit Ironman 4x4 mostra essa proposta de mais altura com conforto e estabilidade para a caminhonete — assista no bloco de vídeo desta matéria e compare com o seu uso."
+      ],
+      "listItems": [
+        "Uso urbano vazio: priorize conforto e altura moderada",
+        "Carga frequente ou reboque: molas dimensionadas para o peso real",
+        "Acessórios pesados (guincho, para-choque de aço): entram na conta da mola dianteira",
+        "Pneu maior: confira espaço na caixa de roda e efeito no velocímetro e na relação"
+      ]
+    },
+    {
+      "title": "Pneus e suspensão trabalham juntos",
+      "level": "h2",
+      "paragraphs": [
+        "Elevar a caminhonete geralmente vem acompanhado de pneus maiores ou mais 'borrachudos' (all-terrain). Pneu maior muda altura livre, conforto, ruído, consumo e a leitura do velocímetro — e exige que a suspensão e a geometria estejam em dia para não desgastar de forma irregular. Suspensão cansada, com buchas ressecadas e amortecedores fracos, destrói pneu novo em poucos meses.",
+        "Na Carplus, no Portão, a inspeção de suspensão faz parte do atendimento: buchas, pivôs, amortecedores e alinhamento são conferidos antes de montar pneus novos multimarcas, com balanceamento computadorizado e alinhamento 3D a laser. É esse conjunto que faz o kit render o que promete."
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "Trocou suspensão ou altura? Alinhamento é obrigatório",
+        "text": "Qualquer mudança de altura ou troca de componentes da suspensão altera cambagem, cáster e convergência. Rode só o necessário até alinhar: pneu desalinhado em caminhonete desgasta rápido e custa mais que o alinhamento."
+      },
+      "internalLinks": [
+        {
+          "text": "Sinais de problemas na suspensão",
+          "url": "/blog/sinais-problemas-suspensao",
+          "description": "Barulhos, balanço e desgaste que pedem inspeção"
+        },
+        {
+          "text": "Quando fazer alinhamento e balanceamento",
+          "url": "/blog/quando-fazer-alinhamento-balanceamento",
+          "description": "Intervalos e sinais de geometria fora do ideal"
+        }
+      ]
+    },
+    {
+      "title": "Sinais de que a suspensão atual já pede atenção",
+      "level": "h2",
+      "paragraphs": [
+        "Antes de pensar em kit, vale saber se a suspensão atual está saudável: caminhonete que balança demais depois da lombada, bate seco em buraco, 'mergulha' ao frear, faz barulho em piso irregular ou desgasta os pneus por dentro está pedindo manutenção, não só elevação. Instalar kit sobre buchas e pivôs gastos só mascara o problema por um tempo.",
+        "A inspeção completa verifica amortecedores, molas, buchas, pivôs, terminais e a geometria no alinhamento 3D. Com esse diagnóstico, dá para decidir entre revisar o conjunto original ou partir para um kit de elevação dimensionado para o seu uso — com orçamento transparente antes de qualquer troca."
+      ]
+    },
+    {
+      "title": "Suspensão e pneus da sua 4x4 na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Novo Mundo, no Pinheirinho e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com inspeção de suspensão, pneus novos multimarcas a pronta entrega, montagem anti-risco, balanceamento computadorizado e alinhamento 3D.",
+        "Chame no WhatsApp (41) 3082-7282, conte como você usa a caminhonete — cidade, estrada de chão, carga, medida de pneu pretendida — e a equipe orienta o caminho certo para altura, conforto e estabilidade, sem vender peça que o seu uso não pede."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kit de suspensão em caminhonete 4x4 serve só para estética?",
+      "answer": "Não. Bem dimensionado, ele aumenta a altura livre do solo, melhora o comportamento com carga e em estrada de chão e pode trazer mais conforto e estabilidade. Elevação exagerada, porém, força a geometria e piora a estabilidade — altura boa é a que o conjunto sustenta com segurança."
+    },
+    {
+      "question": "Preciso alinhar depois de instalar kit ou trocar a suspensão?",
+      "answer": "Sim, é obrigatório. Mudança de altura e troca de componentes alteram cambagem, cáster e convergência. Sem alinhamento 3D, os pneus desgastam de forma irregular e a direção fica imprecisa."
+    },
+    {
+      "question": "Posso colocar pneu maior junto com a elevação?",
+      "answer": "Pode, desde que haja espaço na caixa de roda e se considere o efeito no velocímetro, no consumo e na geometria. Suspensão e buchas precisam estar saudáveis para o pneu maior não desgastar irregularmente."
+    },
+    {
+      "question": "Minha caminhonete balança e bate em lombada. É kit ou manutenção?",
+      "answer": "Balanço excessivo, batida seca e barulho em piso irregular indicam amortecedores, buchas ou pivôs gastos. Primeiro faz-se a inspeção completa; kit sobre peças gastas só mascara o problema."
+    },
+    {
+      "question": "Onde avaliar suspensão e pneus de caminhonete em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com inspeção de suspensão, pneus multimarcas, balanceamento computadorizado e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Quer mais altura e conforto na sua 4x4, sem dor de cabeça?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, conte como você usa a caminhonete e receba a orientação certa de suspensão, pneus e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero avaliar a suspensão e os pneus da minha caminhonete 4x4.",
+  "relatedSlugs": [
+    "sinais-problemas-suspensao",
+    "quando-fazer-alinhamento-balanceamento",
+    "barulho-suspensao-lombadas"
+  ]
 }
 ];
 
@@ -3089,18 +3334,24 @@ export const BLOG_POSTS: BlogPost[] = [
 const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'calibragem-de-pneus-pressao-correta-quando-calibrar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'dot-do-pneu-validade-como-ler-data-de-fabricacao': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
+  'suspensao-4x4-caminhonete-kit-altura-conforto': { id: 'YWQAkM1LjQw', title: 'Kit de Suspensão Ironman 4x4: Mais Altura, Conforto e Estabilidade para sua Caminhonete!', description: 'Kit de suspensão Ironman 4x4 para caminhonete: mais altura, conforto e estabilidade, apresentado no canal oficial Carplus Automotiva.' },
+  'barulho-suspensao-lombadas': { id: '5qao97_1Zs4', title: 'Deixe sua 4x4 Ainda Mais Bruta! Conheça o Kit de Suspensão Ironman 4x4 | Carplus Pneus', description: 'Conheça o kit de suspensão Ironman 4x4 para caminhonetes no canal oficial Carplus Automotiva.' },
   'pneu-run-flat-o-que-e-quando-vale-a-pena': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'rodizio-de-pneus-de-quantos-em-quantos-km-fazer': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
-  'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
 for (const post of BLOG_POSTS) {
   const yt = YOUTUBE_BY_SLUG[post.slug];
   if (yt) {
     post.youtube = yt;
-    if (['sinais-problemas-suspensao','auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca','pneu-run-flat-o-que-e-quando-vale-a-pena','rodizio-de-pneus-de-quantos-em-quantos-km-fazer'].includes(post.slug)) {
+    if (post.slug === 'sinais-problemas-suspensao' || post.slug === 'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca') {
       post.updatedDate = '9 de dezembro de 2026';
       post.updatedIso = '2026-12-09';
+    }
+    if (post.slug === 'barulho-suspensao-lombadas') {
+      post.updatedDate = '11 de dezembro de 2026';
+      post.updatedIso = '2026-12-11';
     }
   }
 }
