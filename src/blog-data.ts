@@ -3325,6 +3325,253 @@ export const BLOG_POSTS: BlogPost[] = [
     "quando-fazer-alinhamento-balanceamento",
     "barulho-suspensao-lombadas"
   ]
+},
+{
+  "id": "pastilhas-de-freio-quando-trocar-sinais-de-desgaste",
+  "slug": "pastilhas-de-freio-quando-trocar-sinais-de-desgaste",
+  "title": "Pastilhas de freio: quando trocar e sinais de desgaste",
+  "h1": "Pastilhas de freio em Curitiba: quando trocar, sinais de desgaste e o que acontece se esperar demais",
+  "category": "Freios",
+  "summary": "Chiado ao frear, pedal mais baixo e luz no painel são avisos, não detalhe. Entenda como a pastilha desgasta, quando a troca é necessária e por que esperar pode condenar o disco de freio.",
+  "metaTitle": "Pastilhas de Freio: Quando Trocar e Sinais | Carplus",
+  "metaDescription": "Quando trocar as pastilhas de freio: chiado, pedal baixo, espessura mínima, disco riscado e revisão de freios em Curitiba. Guia completo da Carplus no Portão.",
+  "publishedDate": "13 de dezembro de 2026",
+  "publishedIso": "2026-12-13",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/pastilhas-freio-carplus.svg",
+  "imageAlt": "Mecânico inspecionando disco e pastilhas de freio com lanterna em oficina, roda removida",
+  "imageCaption": "Imagem ilustrativa de inspeção de freios em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Chiado é aviso",
+    "Não espere o ferro no disco",
+    "Revisão de freios"
+  ],
+  "intro": "Freio é o sistema que mais perdoa descuido no começo e menos perdoa no fim: a pastilha vai afinando em silêncio, o carro continua parando, e de repente o aviso vira chiado, pedal estranho ou distância de frenagem maior. Quem dirige em Curitiba, com lombada, descida e trânsito anda-e-para no Portão, no Água Verde e no Novo Mundo, usa o freio o tempo todo — e pastilha é peça de desgaste, feita para ser trocada antes de acabar. Neste guia, a equipe da Carplus Pneus & Auto Center explica como reconhecer a hora da troca, o que é avaliado junto (disco, fluido e pinça) e por que esperar demais sai mais caro e menos seguro.",
+  "sections": [
+    {
+      "title": "Como a pastilha de freio desgasta",
+      "level": "h2",
+      "paragraphs": [
+        "Ao pisar no pedal, a pinça pressiona as pastilhas contra o disco que gira com a roda. O atrito entre a pastilha e o disco é o que reduz a velocidade — e esse atrito consome o material da pastilha aos poucos. Por isso ela tem uma camada de material de atrito sobre uma base metálica: quando essa camada fica fina demais, a frenagem perde eficiência, o calor aumenta e o risco de a base metálica encostar no disco aparece.",
+        "Não existe uma quilometragem única para todas as pastilhas. Uso urbano com muita frenagem, descidas carregado, câmbio automático segurando o carro no freio e até o estilo de dirigir mudam a vida útil. O critério seguro não é o calendário nem um número mágico: é a inspeção da espessura restante e do estado do conjunto, feita com a roda removida ou por janela de inspeção quando o modelo permite."
+      ]
+    },
+    {
+      "title": "Sinais de que a pastilha está no fim",
+      "level": "h2",
+      "paragraphs": [
+        "O sinal mais conhecido é o chiado ou apito ao frear em baixa velocidade. Muitas pastilhas têm um indicador metálico de desgaste que encosta no disco justamente para avisar pelo som quando o material está acabando. Chiado que aparece só de manhã, com umidade, e some depois de algumas freadas pode ser superficial; chiado persistente, que acompanha toda frenagem, pede inspeção sem demora.",
+        "Outros avisos: pedal mais baixo ou mais 'borrachudo' que o habitual, carro puxando para um lado ao frear, vibração no pedal ou no volante durante a frenagem, luz de freio acesa no painel e nível do fluido de freio baixando no reservatório (conforme a pastilha afina, o pistão da pinça avança e o nível desce). Nenhum desses sinais deve ser 'testado por mais uma semana': freio é item de segurança, não de conveniência."
+      ],
+      "listItems": [
+        "Chiado ou apito persistente ao frear: indicador de desgaste atuando",
+        "Pedal mais baixo, macio ou com curso maior que o normal",
+        "Carro puxando para um lado ou vibrando ao frear",
+        "Luz de freio no painel ou fluido abaixo do nível",
+        "Ruído de ferro raspando: desgaste já passou do limite"
+      ]
+    },
+    {
+      "title": "Esperar demais condena o disco",
+      "level": "h2",
+      "paragraphs": [
+        "Quando o material de atrito acaba, a base metálica da pastilha passa a raspar direto no disco. Em pouco tempo o disco fica riscado, com sulcos profundos, superaquece e pode empenar. Aí a conta muda: em vez de trocar só as pastilhas, pode ser necessário retificar ou substituir os discos também — e a frenagem, até lá, fica mais longa e imprevisível, principalmente na chuva.",
+        "Na revisão de freios, o conjunto é avaliado por completo: espessura das pastilhas dos dois lados do eixo, estado e espessura dos discos, funcionamento das pinças e guias, mangueiras e nível e condição do fluido de freio. Pastilha se troca sempre em par no mesmo eixo, para os dois lados frearem por igual. É esse diagnóstico honesto — mostrar a peça gasta e explicar o que precisa e o que não precisa — que a Carplus mostra no canal oficial Carplus Automotiva, no bloco de vídeo desta matéria."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Barulho de ferro ao frear? Pare de adiar",
+        "text": "Ruído metálico de raspagem significa que a pastilha provavelmente acabou e o metal está no disco. Rode o mínimo possível, com cautela redobrada, e faça a inspeção de freios imediatamente."
+      },
+      "internalLinks": [
+        {
+          "text": "Freio fazendo barulho: causas e o que fazer",
+          "url": "/blog/freio-fazendo-barulho",
+          "description": "Chiado, raspagem e vibração ao frear"
+        },
+        {
+          "text": "Revisão do carro antes de viajar",
+          "url": "/blog/revisao-carro-antes-de-viajar",
+          "description": "Checklist de segurança antes da estrada"
+        }
+      ]
+    },
+    {
+      "title": "Pastilha nova pede assentamento e pneus em dia",
+      "level": "h2",
+      "paragraphs": [
+        "Depois da troca, as pastilhas novas precisam de um período de assentamento: freadas suaves e progressivas nos primeiros quilômetros, evitando frenagens bruscas e prolongadas até o material se adaptar à superfície do disco. Esse cuidado evita vidrificação da pastilha (superfície brilhante e escorregadia) e chiados futuros.",
+        "E lembrete que muita gente esquece: quem para o carro de verdade é o pneu, em contato com o asfalto. Freio revisado com pneu gasto, murcho ou desalinhado continua freando longo, principalmente no molhado. Na Carplus, no Portão, a revisão de freios conversa com a inspeção de pneus, suspensão e alinhamento 3D — o conjunto que decide se o carro para onde você mandou."
+      ]
+    },
+    {
+      "title": "Revisão de freios na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com revisão de freios (pastilhas e discos), inspeção de suspensão, pneus novos multimarcas, montagem anti-risco, balanceamento computadorizado e alinhamento 3D.",
+        "Notou chiado, pedal diferente ou luz no painel? Chame no WhatsApp (41) 3082-7282, descreva o sintoma e agende a inspeção. Freio em dia não aparece no dia a dia — ele aparece justamente no dia em que você mais precisa dele."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "De quantos em quantos quilômetros troca a pastilha de freio?",
+      "answer": "Não há uma quilometragem única: depende do uso urbano, descidas, carga e estilo de dirigir. O critério seguro é inspecionar a espessura restante e o estado do disco periodicamente, e trocar antes de o material de atrito acabar."
+    },
+    {
+      "question": "Chiado ao frear significa pastilha gasta?",
+      "answer": "Chiado persistente costuma ser o indicador metálico de desgaste avisando que a pastilha está no fim. Chiado só de manhã, com umidade, que some após algumas freadas, pode ser superficial — mas, na dúvida, a inspeção confirma em minutos."
+    },
+    {
+      "question": "Posso trocar a pastilha de um lado só?",
+      "answer": "Não. Pastilhas são trocadas em par no mesmo eixo, para os dois lados frearem com a mesma força. Trocar um lado só faz o carro puxar ao frear e desgasta o conjunto de forma irregular."
+    },
+    {
+      "question": "O que acontece se eu esperar a pastilha acabar?",
+      "answer": "A base metálica passa a raspar no disco, riscando e podendo empenar a peça. Além de a frenagem ficar mais longa e perigosa, a troca passa a incluir o disco — custo e risco maiores do que trocar a pastilha na hora certa."
+    },
+    {
+      "question": "Onde fazer revisão de freios em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com revisão de pastilhas e discos, inspeção de suspensão e pneus, balanceamento e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Seu freio está avisando alguma coisa?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, descreva o chiado ou o pedal diferente e agende a inspeção de freios do seu carro.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero revisar as pastilhas e os freios do meu carro.",
+  "relatedSlugs": [
+    "freio-fazendo-barulho",
+    "revisao-carro-antes-de-viajar",
+    "pneus-para-chuva-aquaplanagem-como-evitar"
+  ]
+}
+,
+{
+  "id": "amortecedores-quando-trocar-sinais-de-desgaste",
+  "slug": "amortecedores-quando-trocar-sinais-de-desgaste",
+  "title": "Amortecedores: quando trocar e sinais de desgaste",
+  "h1": "Amortecedores em Curitiba: quando trocar, sinais de desgaste e por que eles decidem a vida dos pneus",
+  "category": "Suspensão",
+  "summary": "Carro balançando depois da lombada, mergulhando ao frear e gastando pneu em ondas: o amortecedor cansado cobra em segurança e em pneu. Saiba reconhecer os sinais e quando trocar.",
+  "metaTitle": "Amortecedores: Quando Trocar e Sinais | Carplus",
+  "metaDescription": "Quando trocar os amortecedores: balanço após lombada, vazamento de óleo, desgaste ondulado do pneu, frenagem mais longa e inspeção de suspensão em Curitiba.",
+  "publishedDate": "13 de dezembro de 2026",
+  "publishedIso": "2026-12-13",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/amortecedores-carplus.svg",
+  "imageAlt": "Mecânico inspecionando amortecedor e mola da suspensão com lanterna em oficina, roda removida",
+  "imageCaption": "Imagem ilustrativa de inspeção de suspensão e amortecedor em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Balanço após a lombada",
+    "Óleo vazando é troca",
+    "Amortecedor gasto gasta pneu"
+  ],
+  "intro": "O amortecedor não sustenta o carro — quem sustenta é a mola. O trabalho dele é controlar o movimento: impedir que a roda fique quicando depois do buraco e que a carroceria balance sem parar depois da lombada. Quando ele cansa, o carro continua andando, mas cada frenagem fica mais longa, cada curva mais instável e cada pneu novo dura menos. Nas ruas de Curitiba, com remendo, lombada e paralelepípedo em bairros como o Portão, o Novo Mundo e o Boqueirão, amortecedor trabalha dobrado. Neste guia, a equipe da Carplus Pneus & Auto Center explica os sinais de desgaste, o que a inspeção verifica e por que amortecedor e pneu precisam ser pensados juntos.",
+  "sections": [
+    {
+      "title": "O que o amortecedor faz (e o que acontece sem ele)",
+      "level": "h2",
+      "paragraphs": [
+        "A mola absorve o impacto e tende a devolver a energia oscilando: comprime, estica, comprime de novo. O amortecedor, com óleo e válvulas internas, freia esse movimento e faz a roda voltar ao chão rápido e ficar lá. É esse contato constante do pneu com o asfalto que permite frear, acelerar e fazer curva com previsibilidade.",
+        "Com o amortecedor gasto, a roda passa mais tempo 'no ar' ou com pouca carga sobre o piso. Resultado: distância de frenagem maior, carro mergulhando de frente ao frear, traseira levantando e balançando, instabilidade em curva e em troca de faixa, e desgaste ondulado (em escamas) na banda do pneu — o pneu quica e gasta em ondas, mesmo com alinhamento em dia."
+      ]
+    },
+    {
+      "title": "Sinais de amortecedor cansado",
+      "level": "h2",
+      "paragraphs": [
+        "O teste clássico de empurrar o para-lama e soltar dá uma pista — se o carro balançar várias vezes antes de parar, há desgaste — mas ele não substitui a inspeção no elevador. Os sinais no uso real são mais confiáveis: balanço que continua depois da lombada, batida seca em buraco, mergulho ao frear, balanço lateral em curva, barulhos na suspensão em piso irregular e pneus com desgaste ondulado ou irregular sem explicação de alinhamento.",
+        "Na inspeção, verifica-se vazamento de óleo no corpo do amortecedor (óleo escorrendo é sinal direto de troca), estado das buchas, batentes e coifas, folgas em pivôs e terminais, e o comportamento do conjunto. Buchas ressecadas ou rasgadas, por exemplo, mudam a geometria e fazem barulho mesmo com amortecedor bom — é o tema do vídeo do canal oficial Carplus Automotiva incorporado nesta matéria."
+      ],
+      "listItems": [
+        "Balanço que continua depois da lombada ou do buraco",
+        "Carro mergulhando de frente ao frear e balançando em curva",
+        "Óleo vazando no corpo do amortecedor",
+        "Pneu com desgaste ondulado, em escamas, mesmo alinhado",
+        "Batidas secas e barulhos em piso irregular"
+      ]
+    },
+    {
+      "title": "Trocar em par, revisar o conjunto e alinhar depois",
+      "level": "h2",
+      "paragraphs": [
+        "Amortecedor se troca em par no mesmo eixo: um novo de um lado e um cansado do outro fazem o carro se comportar diferente em cada curva e em cada frenagem. Na mesma intervenção, avaliam-se batentes, coifas, buchas e o prato superior — peças baratas perto da mão de obra de desmontar de novo depois, e que protegem o amortecedor novo.",
+        "E, como em qualquer mexida na suspensão, o alinhamento 3D depois da troca é obrigatório: desmontar e remontar altera cambagem, cáster e convergência. Na Carplus, no Portão, a inspeção de suspensão e o alinhamento 3D a laser fazem parte do mesmo atendimento, junto com balanceamento computadorizado e a conferência dos pneus — para o conjunto sair trabalhando junto, não um contra o outro."
+      ],
+      "callout": {
+        "type": "tip",
+        "title": "Pneu novo com amortecedor gasto é dinheiro jogado fora",
+        "text": "Amortecedor cansado faz o pneu quicar e desgastar em ondas, encurtando muito a vida de um jogo novo. Antes de montar pneus, peça a inspeção da suspensão: é ela que protege o investimento."
+      },
+      "internalLinks": [
+        {
+          "text": "Sinais de problemas na suspensão",
+          "url": "/blog/sinais-problemas-suspensao",
+          "description": "Barulhos, balanço e desgaste que pedem inspeção"
+        },
+        {
+          "text": "Barulho na suspensão em lombadas",
+          "url": "/blog/barulho-suspensao-lombadas",
+          "description": "O que bate, por que bate e quando preocupar"
+        }
+      ]
+    },
+    {
+      "title": "Amortecedor, pneu e freio: o trio da segurança",
+      "level": "h2",
+      "paragraphs": [
+        "Segurança ativa é conjunto: o freio reduz a velocidade, o pneu agarra o asfalto e o amortecedor mantém esse pneu no chão. Um elo fraco alonga a frenagem e tira a previsibilidade justamente na emergência — desvio rápido, frenagem na chuva, curva com piso irregular. Por isso a revisão periódica da suspensão entra no mesmo checklist de freios e pneus, e não como item opcional 'quando sobrar tempo'.",
+        "Para quem roda o ano todo em Curitiba, com chuva frequente e asfalto variado, manter amortecedores, buchas e alinhamento em dia é o que faz o carro responder igual no seco e no molhado. Na Carplus são mais de 1.900 pneus novos multimarcas a pronta entrega, com montagem anti-risco — e a inspeção da suspensão antes da montagem evita que pneu novo pague pela suspensão cansada."
+      ]
+    },
+    {
+      "title": "Inspeção de suspensão na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Pinheirinho e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com inspeção de suspensão (amortecedores, molas, buchas, batentes e pivôs), revisão de freios, pneus novos multimarcas, balanceamento computadorizado e alinhamento 3D.",
+        "Seu carro balança, bate ou está gastando pneu de forma estranha? Chame no WhatsApp (41) 3082-7282, conte o sintoma e agende a inspeção. Diagnóstico primeiro, troca só do que realmente precisa — é assim que a suspensão volta a trabalhar a seu favor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Quais são os sinais de amortecedor gasto?",
+      "answer": "Balanço que continua depois da lombada, mergulho ao frear, instabilidade em curva, batidas secas em buraco, óleo vazando no corpo do amortecedor e pneu com desgaste ondulado mesmo com alinhamento em dia."
+    },
+    {
+      "question": "Amortecedor vazando óleo precisa trocar mesmo?",
+      "answer": "Sim. Vazamento de óleo indica que a vedação interna falhou e o amortecedor perdeu a capacidade de controlar a mola. Ele não se recupera: a troca, em par no eixo, é a correção."
+    },
+    {
+      "question": "Posso trocar um amortecedor só?",
+      "answer": "O correto é trocar em par no mesmo eixo. Um amortecedor novo de um lado e um cansado do outro desequilibram o comportamento do carro em curvas e frenagens e aceleram o desgaste dos pneus."
+    },
+    {
+      "question": "Preciso alinhar depois de trocar amortecedores?",
+      "answer": "Sim. A desmontagem da suspensão altera a geometria das rodas. O alinhamento 3D após a troca garante desgaste uniforme dos pneus e direção precisa."
+    },
+    {
+      "question": "Onde inspecionar suspensão e amortecedores em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com inspeção de suspensão, pneus multimarcas, balanceamento computadorizado e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Seu carro balança, bate ou gasta pneu estranho?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende a inspeção de suspensão e amortecedores do seu carro.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero inspecionar os amortecedores e a suspensão do meu carro.",
+  "relatedSlugs": [
+    "sinais-problemas-suspensao",
+    "barulho-suspensao-lombadas",
+    "quando-fazer-alinhamento-balanceamento"
+  ]
 }
 ];
 
@@ -3339,6 +3586,9 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'barulho-suspensao-lombadas': { id: '5qao97_1Zs4', title: 'Deixe sua 4x4 Ainda Mais Bruta! Conheça o Kit de Suspensão Ironman 4x4 | Carplus Pneus', description: 'Conheça o kit de suspensão Ironman 4x4 para caminhonetes no canal oficial Carplus Automotiva.' },
   'pneu-run-flat-o-que-e-quando-vale-a-pena': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'rodizio-de-pneus-de-quantos-em-quantos-km-fazer': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
+  'pastilhas-de-freio-quando-trocar-sinais-de-desgaste': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'amortecedores-quando-trocar-sinais-de-desgaste': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
+  'freio-fazendo-barulho': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
 for (const post of BLOG_POSTS) {
@@ -3352,6 +3602,10 @@ for (const post of BLOG_POSTS) {
     if (post.slug === 'barulho-suspensao-lombadas') {
       post.updatedDate = '11 de dezembro de 2026';
       post.updatedIso = '2026-12-11';
+    }
+    if (post.slug === 'freio-fazendo-barulho') {
+      post.updatedDate = '13 de dezembro de 2026';
+      post.updatedIso = '2026-12-13';
     }
   }
 }
