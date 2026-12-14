@@ -3572,6 +3572,252 @@ export const BLOG_POSTS: BlogPost[] = [
     "barulho-suspensao-lombadas",
     "quando-fazer-alinhamento-balanceamento"
   ]
+},
+{
+  "id": "trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+  "slug": "trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+  "title": "Trocar 2 ou 4 pneus? Onde colocar os pneus novos",
+  "h1": "Trocar 2 ou 4 pneus em Curitiba: onde colocar os pneus novos e quando o par basta",
+  "category": "Pneus",
+  "summary": "Nem sempre precisa trocar os quatro de uma vez — mas, quando troca só o par, os pneus novos vão para trás. Entenda o porquê, os riscos de misturar desgastes e o que avaliar antes de decidir.",
+  "metaTitle": "Trocar 2 ou 4 Pneus? Onde Vão os Novos | Carplus",
+  "metaDescription": "Trocar 2 ou 4 pneus: os novos vão no eixo traseiro, mesmo com tração dianteira. Entenda aquaplanagem, desgaste e quando trocar o jogo todo em Curitiba.",
+  "publishedDate": "14 de dezembro de 2026",
+  "publishedIso": "2026-12-14",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/trocar-dois-ou-quatro-pneus-carplus.svg",
+  "imageAlt": "Mecânico segurando pneu novo ao lado de carro no elevador, com par de pneus novos empilhados em loja de pneus",
+  "imageCaption": "Imagem ilustrativa de troca de pneus em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Novos vão atrás",
+    "Par ou jogo todo?",
+    "Segurança na chuva"
+  ],
+  "intro": "Dois pneus acabaram e os outros dois ainda têm borracha: troca o par ou o jogo todo? E, trocando só o par, os novos vão na frente — onde fica a tração na maioria dos carros — ou atrás? A resposta contraria o senso comum e é uma das recomendações mais importantes de segurança em pneus: quando se troca apenas um par, os pneus novos devem ir para o eixo traseiro, mesmo em carro de tração dianteira. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica o motivo, quando o par resolve, quando o jogo de quatro é o caminho e o que mais entra na decisão.",
+  "sections": [
+    {
+      "title": "Por que os pneus novos vão atrás",
+      "level": "h2",
+      "paragraphs": [
+        "Quem segura o carro na trajetória é o eixo traseiro. Se os pneus de trás estão mais gastos que os da frente, numa curva com piso molhado — ou numa frenagem de emergência desviando de um obstáculo — a traseira perde aderência primeiro e o carro gira, o famoso efeito de sair de traseira. É a situação mais difícil de corrigir no volante, principalmente para quem não tem treinamento de direção defensiva.",
+        "Com os pneus novos atrás, o comportamento se inverte: quem tende a perder aderência primeiro é a frente, o carro sai de frente de forma progressiva e a reação natural de aliviar o acelerador e reduzir a velocidade ajuda a recuperar a trajetória. Em aquaplanagem acontece o mesmo raciocínio: sulcos mais profundos atrás escoam melhor a água e mantêm a traseira plantada. Por isso fabricantes de pneus e montadoras recomendam, de forma consistente, o par novo no eixo traseiro."
+      ],
+      "listItems": [
+        "Par novo atrás: traseira com mais aderência, carro estável na chuva",
+        "Par novo na frente e gastos atrás: risco de sair de traseira em curva molhada",
+        "Tração dianteira não muda a regra: quem estabiliza é o eixo traseiro",
+        "Os dois pneus do mesmo eixo devem ser iguais em medida, desenho e desgaste"
+      ]
+    },
+    {
+      "title": "Quando trocar só o par resolve",
+      "level": "h2",
+      "paragraphs": [
+        "Trocar dois pneus é perfeitamente aceitável quando os outros dois ainda têm sulco saudável, idade dentro do razoável, desgaste uniforme e são da mesma medida e de desenho compatível. É o cenário comum de quem faz rodízio em dia: um eixo chega ao fim um pouco antes do outro, troca-se o par, os novos vão para trás e os que estavam atrás — ainda bons — passam para a frente.",
+        "O que não combina com segurança é misturar pneu novo com pneu no limite do TWI, pneu de medida diferente no mesmo eixo ou desenhos muito distintos entre os eixos, como um par direcional esportivo com outro de uso misto gasto. Diferenças grandes de aderência entre frente e trás mudam o comportamento do carro justamente na hora do imprevisto. Na dúvida, a inspeção mede a profundidade dos sulcos dos quatro e mostra o quadro real antes da decisão."
+      ]
+    },
+    {
+      "title": "Quando o jogo de quatro é o caminho",
+      "level": "h2",
+      "paragraphs": [
+        "Se os quatro estão próximos do fim, com idade avançada, ressecamento, desgaste irregular ou histórico de rodízio atrasado, trocar só o par apenas empurra o problema por poucos meses — e o carro roda esse período com dois pneus fracos. Em veículos com tração integral, a atenção é ainda maior: diferenças de diâmetro entre pneus novos e gastos podem forçar o sistema de tração, e o manual do fabricante costuma orientar a troca do conjunto ou limites bem estreitos de diferença.",
+        "Também pesa o uso: quem pega estrada com frequência, viaja com a família ou roda muito em dia de chuva em Curitiba ganha, com o jogo novo, aderência uniforme nos quatro cantos, frenagem mais curta e a chance de recomeçar o ciclo de rodízio e calibragem do zero, com desgaste parelho por muito mais tempo."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Pneu gasto atrás é o risco silencioso",
+        "text": "Muita gente coloca o par novo na frente porque 'é onde traciona e freia mais'. Na chuva, é justamente o pneu gasto atrás que faz a traseira escapar sem aviso. Par novo, sempre atrás."
+      },
+      "internalLinks": [
+        {
+          "text": "Pneus para chuva e aquaplanagem: como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco, velocidade e escoamento de água"
+        },
+        {
+          "text": "Rodízio de pneus: de quantos em quantos km fazer",
+          "url": "/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+          "description": "Como igualar o desgaste dos quatro"
+        }
+      ]
+    },
+    {
+      "title": "O que acompanha a troca: balanceamento e alinhamento",
+      "level": "h2",
+      "paragraphs": [
+        "Pneu novo entra sempre com balanceamento computadorizado do conjunto roda-pneu, válvula nova e calibragem na pressão do manual. E vale conferir o alinhamento 3D: se o par que saiu desgastou de um lado só, em diagonal ou muito mais rápido que o outro eixo, há geometria ou suspensão pedindo atenção — montar pneu novo sem corrigir a causa é repetir o desgaste no pneu novo.",
+        "Aproveite a troca para inspecionar freios e suspensão com as rodas fora: pastilhas, discos, amortecedores e buchas aparecem nessa hora sem custo de desmontagem extra. É o diagnóstico completo que a Carplus mostra no canal oficial Carplus Automotiva, no bloco de vídeo desta matéria."
+      ]
+    },
+    {
+      "title": "Troca de pneus na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com pneus novos multimarcas, montagem anti-risco, balanceamento computadorizado, alinhamento 3D e inspeção de suspensão e freios.",
+        "Não sabe se o seu caso é par ou jogo todo? Chame no WhatsApp (41) 3082-7282, informe a medida do pneu e como está o desgaste, e a equipe orienta com base no estado real dos quatro — sem empurrar troca que o carro não precisa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Trocando só dois pneus, os novos vão na frente ou atrás?",
+      "answer": "Atrás, sempre — mesmo em carro de tração dianteira. Pneus novos no eixo traseiro mantêm a traseira aderente na chuva e evitam que o carro saia de traseira em curva ou frenagem de emergência."
+    },
+    {
+      "question": "Posso trocar um pneu só?",
+      "answer": "Só em situação pontual, como um dano irreparável num pneu ainda novo e com o par do mesmo eixo praticamente sem desgaste, usando pneu idêntico em medida e desenho. Fora isso, pneus se trocam em par no mesmo eixo, para os dois lados terem a mesma aderência."
+    },
+    {
+      "question": "Quando vale trocar os quatro pneus de uma vez?",
+      "answer": "Quando os quatro estão próximos do limite de desgaste, com idade avançada, ressecamento ou desgaste irregular — e, em carros com tração integral, conforme a orientação do manual sobre diferença de diâmetro entre os pneus."
+    },
+    {
+      "question": "Posso misturar marcas ou desenhos diferentes?",
+      "answer": "No mesmo eixo, não: medida, desenho e desgaste devem ser iguais dos dois lados. Entre eixos, evite diferenças grandes de tipo e de desgaste, porque a aderência desigual muda o comportamento do carro na chuva e na frenagem."
+    },
+    {
+      "question": "Onde trocar pneus em Curitiba com orientação honesta?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas, montagem anti-risco, balanceamento computadorizado e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Par ou jogo todo no seu carro?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, informe a medida e o estado dos pneus e receba a orientação certa para o seu caso.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero saber se troco dois ou quatro pneus do meu carro.",
+  "relatedSlugs": [
+    "pneus-para-chuva-aquaplanagem-como-evitar",
+    "rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+    "calibragem-de-pneus-pressao-correta-quando-calibrar"
+  ]
+}
+,
+{
+  "id": "pneu-furado-o-que-fazer-estepe-conserto",
+  "slug": "pneu-furado-o-que-fazer-estepe-conserto-seguro",
+  "title": "Pneu furado: o que fazer, estepe e conserto seguro",
+  "h1": "Pneu furado em Curitiba: o que fazer na hora, limites do estepe e quando o conserto é seguro",
+  "category": "Pneus",
+  "summary": "Furou o pneu: pare em local seguro, sinalize, monte o estepe respeitando os limites dele e saiba quais furos têm conserto seguro — e quais condenam o pneu.",
+  "metaTitle": "Pneu Furado: O Que Fazer e Conserto | Carplus",
+  "metaDescription": "Pneu furado: como trocar pelo estepe com segurança, velocidade e distância do estepe temporário, e quais furos podem ser consertados. Guia da Carplus.",
+  "publishedDate": "14 de dezembro de 2026",
+  "publishedIso": "2026-12-14",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/pneu-furado-estepe-carplus.svg",
+  "imageAlt": "Motorista trocando pneu furado pelo estepe no acostamento, com macaco e triângulo de sinalização",
+  "imageCaption": "Imagem ilustrativa de troca de pneu furado pelo estepe.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Pare com segurança",
+    "Estepe tem limite",
+    "Nem todo furo conserta"
+  ],
+  "intro": "Pneu furado quase nunca avisa: é o volante puxando, o barulho ritmado ou o carro 'mole' de um lado. O que você faz nos primeiros minutos decide se é só um transtorno ou um risco — rodar com pneu murcho destrói a estrutura interna em poucos metros e pode transformar um furo simples em pneu condenado. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, mostra o passo a passo seguro, os limites do estepe temporário e, depois, quais furos têm conserto seguro e quais não têm.",
+  "sections": [
+    {
+      "title": "Na hora do furo: parar bem é metade do conserto",
+      "level": "h2",
+      "paragraphs": [
+        "Ao perceber o pneu murcho ou furado, reduza a velocidade sem freadas bruscas, segure firme o volante — o carro tende a puxar para o lado do pneu vazio — e procure um local plano, firme e fora do fluxo: acostamento largo, rua lateral, posto ou estacionamento. Nunca troque pneu em curva, em subida forte ou com o carro parcialmente na pista. Ligue o pisca-alerta, coloque o triângulo a uma distância segura atrás do carro e, se houver passageiros, todos saem pelo lado oposto ao tráfego e aguardam longe da via.",
+        "Se o local não for seguro — via expressa sem acostamento, noite em trecho isolado — a decisão certa é não trocar ali: rode devagar, o mínimo necessário, até um ponto seguro, aceitando que o pneu pode não ter mais conserto, ou acione socorro. Pneu se compra de novo; segurança, não."
+      ],
+      "listItems": [
+        "Reduza sem frear bruscamente e segure o volante firme",
+        "Pare em local plano, firme e fora do fluxo de veículos",
+        "Pisca-alerta ligado e triângulo posicionado atrás do carro",
+        "Passageiros fora do carro, longe da pista",
+        "Local inseguro: não troque ali — busque ponto seguro ou socorro"
+      ]
+    },
+    {
+      "title": "Montando o estepe sem erro",
+      "level": "h2",
+      "paragraphs": [
+        "Com o carro em local seguro, puxe o freio de mão, engate a marcha (ou o P no automático) e calce uma roda do lado oposto. Solte as porcas da roda furada ainda com o pneu no chão, só o suficiente para quebrar o aperto. Posicione o macaco no ponto indicado no manual — nunca em qualquer parte da lataria — e levante até a roda sair do chão. Retire as porcas, guarde-as juntas, tire a roda furada e monte o estepe, apertando as porcas em cruz, de forma progressiva. Desça o carro e só então dê o aperto final, também em cruz.",
+        "Dois detalhes salvam o dia: conferir a calibragem do estepe (estepe murcho é clássico de quem nunca verifica — ele deve ser calibrado nas revisões, na pressão indicada no manual, geralmente maior que a dos pneus de rodagem) e guardar a roda furada no lugar do estepe para levar ao conserto. Se o carro tem kit reparo com compressor e selante em vez de estepe, siga o manual: o selante é solução temporária para furos pequenos na banda de rodagem e exige rodar com cautela até a loja de pneus."
+      ]
+    },
+    {
+      "title": "Estepe temporário tem limite de velocidade e de distância",
+      "level": "h2",
+      "paragraphs": [
+        "O estepe temporário, aquele mais fino, existe para levar você até a loja de pneus — não para continuar a rotina. Ele tem limite de velocidade e de distância gravados na lateral e no manual do carro, geralmente em torno de 80 km/h, e muda o comportamento do carro em curvas e frenagens: dirija devagar, com distância maior do veículo da frente e sem manobras bruscas. Estepe de tamanho normal, igual aos demais, não tem essa limitação, mas também merece conferência de pressão e aperto após os primeiros quilômetros.",
+        "E o pneu furado não pode esperar na mala por semanas: quanto antes for avaliado, maior a chance de conserto seguro, e você volta a rodar com o jogo completo e o estepe pronto para a próxima emergência."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Rodou murcho? Avise na loja",
+        "text": "Se você rodou com o pneu vazio, mesmo por poucos metros, conte na hora da avaliação. Por fora ele pode parecer inteiro, mas por dentro a estrutura pode estar danificada — e pneu assim não deve voltar para a rua."
+      },
+      "internalLinks": [
+        {
+          "text": "Bolha, furo e desgaste: quando o pneu condena",
+          "url": "/blog/bolha-furo-desgaste-pneu-eletrico-hibrido",
+          "description": "Danos que não têm conserto seguro"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "Inclua o estepe na rotina de calibragem"
+        }
+      ]
+    },
+    {
+      "title": "Quais furos têm conserto seguro",
+      "level": "h2",
+      "paragraphs": [
+        "Conserto seguro é o feito por dentro, com o pneu desmontado da roda: a loja inspeciona a parte interna, confirma que não houve dano de rodagem murcho e aplica o reparo combinado de plugue e manchão (o chamado conserto cogumelo) em furos na banda de rodagem, dentro de limites de tamanho e afastamento da lateral. Furo na lateral ou no ombro do pneu, corte, bolha, dano na estrutura interna ou pneu já no limite de desgaste não têm conserto seguro — a lateral flexiona o tempo todo e nenhum reparo ali é confiável.",
+        "Desconfie de conserto feito só por fora, sem desmontar, como solução definitiva: sem ver a parte interna, ninguém sabe se o pneu rodou murcho e está comprometido. Na Carplus, a avaliação mostra o dano e explica, com o pneu na mão, se o conserto é seguro ou se a troca é o caminho — o mesmo diagnóstico honesto do canal oficial Carplus Automotiva, no bloco de vídeo desta matéria."
+      ]
+    },
+    {
+      "title": "Furou em Curitiba? A Carplus avalia no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com avaliação do pneu furado, pneus novos multimarcas, montagem anti-risco, balanceamento computadorizado e alinhamento 3D.",
+        "Está rodando com o estepe? Chame no WhatsApp (41) 3082-7282, conte como foi o furo e agende a avaliação. Voltar ao jogo completo, com o estepe calibrado e pronto, é o que transforma o próximo furo de emergência em simples transtorno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Posso rodar com o pneu furado até em casa?",
+      "answer": "Não é o recomendado: rodar murcho destrói a estrutura interna do pneu em poucos metros e pode condenar um pneu que tinha conserto, além de comprometer a estabilidade. Pare em local seguro e monte o estepe; só rode o mínimo indispensável se o local for inseguro para a troca."
+    },
+    {
+      "question": "Qual o limite de velocidade do estepe temporário?",
+      "answer": "O limite está gravado na lateral do estepe e no manual do carro, geralmente em torno de 80 km/h, e ele deve ser usado só até chegar à loja de pneus. Dirija devagar, com mais distância e sem manobras bruscas."
+    },
+    {
+      "question": "Todo furo de pneu tem conserto?",
+      "answer": "Não. Furos pequenos na banda de rodagem, sem dano interno, têm conserto seguro feito por dentro, com o pneu desmontado. Furo na lateral ou no ombro, corte, bolha, dano por rodagem murcho ou pneu no limite de desgaste condenam o pneu."
+    },
+    {
+      "question": "Conserto por fora, sem desmontar, é seguro?",
+      "answer": "Como solução definitiva, não: sem desmontar, não dá para inspecionar a parte interna nem confirmar se o pneu rodou murcho. O conserto seguro é interno, com plugue e manchão, após inspeção completa."
+    },
+    {
+      "question": "Onde avaliar um pneu furado em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com avaliação do dano, pneus novos multimarcas, montagem anti-risco, balanceamento e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Está rodando com o estepe?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, conte como foi o furo e agende a avaliação do pneu furado.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Furou um pneu do meu carro e quero avaliar o conserto.",
+  "relatedSlugs": [
+    "bolha-furo-desgaste-pneu-eletrico-hibrido",
+    "calibragem-de-pneus-pressao-correta-quando-calibrar",
+    "trocar-dois-ou-quatro-pneus-onde-colocar-os-novos"
+  ]
 }
 ];
 
@@ -3589,6 +3835,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'pastilhas-de-freio-quando-trocar-sinais-de-desgaste': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'amortecedores-quando-trocar-sinais-de-desgaste': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
   'freio-fazendo-barulho': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'trocar-dois-ou-quatro-pneus-onde-colocar-os-novos': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'pneu-furado-o-que-fazer-estepe-conserto-seguro': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
+  'pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'revisao-carro-antes-de-viajar': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
 for (const post of BLOG_POSTS) {
@@ -3606,6 +3856,10 @@ for (const post of BLOG_POSTS) {
     if (post.slug === 'freio-fazendo-barulho') {
       post.updatedDate = '13 de dezembro de 2026';
       post.updatedIso = '2026-12-13';
+    }
+    if (post.slug === 'pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao' || post.slug === 'revisao-carro-antes-de-viajar') {
+      post.updatedDate = '14 de dezembro de 2026';
+      post.updatedIso = '2026-12-14';
     }
   }
 }

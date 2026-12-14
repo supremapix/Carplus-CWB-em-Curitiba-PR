@@ -312,20 +312,15 @@ function renderBlogArticleShell(post: BlogPost): string {
     ${escapeHtml(post.intro)}
   </div>`;
 
-  // YouTube video (canal oficial Carplus Automotiva): bloco BEM VISÍVEL com miniatura
-  // real + play grande; o clique carrega o iframe (facade lazy, sem autoplay inicial).
+  // YouTube video (canal oficial Carplus Automotiva), embed responsivo lazy, sem autoplay
   if (post.youtube?.id) {
     const yt = post.youtube;
-    contentHtml += `<section style="margin: 0 0 2rem 0; background: #111827; border-radius: 1rem; padding: 1.25rem;">
-      <h2 style="font-size: 1.45rem; font-weight: 800; color: #ffffff; margin: 0 0 1rem 0;">🎥 Assista no canal CarPlus</h2>
-      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 0.75rem; background: #000;">
-        <button type="button" aria-label="Assistir ao vídeo: ${escapeHtml(yt.title)}" onclick="this.outerHTML='<iframe src=\'https://www.youtube-nocookie.com/embed/${escapeHtml(yt.id)}?autoplay=1&rel=0\' title=\'${escapeHtml(yt.title)}\' allow=\'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\' allowfullscreen style=\'position:absolute;top:0;left:0;width:100%;height:100%;border:0;\'></iframe>'" style="position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer; background: #000; display: block;">
-          <img src="https://i.ytimg.com/vi/${escapeHtml(yt.id)}/hqdefault.jpg" alt="${escapeHtml(yt.title)}" loading="lazy" decoding="async" width="480" height="360" style="width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0.92;" />
-          <span aria-hidden="true" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 84px; height: 84px; border-radius: 50%; background: #e62117; color: #fff; font-size: 2.2rem; line-height: 84px; text-align: center; box-shadow: 0 8px 32px rgba(0,0,0,.55);">▶</span>
-          <span style="position: absolute; left: 0; right: 0; bottom: 0; padding: 2rem 1rem 0.8rem; color: #fff; font-weight: 700; font-size: 1rem; text-align: left; background: linear-gradient(transparent, rgba(0,0,0,.85));">${escapeHtml(yt.title)}</span>
-        </button>
+    contentHtml += `<section style="margin: 0 0 2rem 0;">
+      <h2 style="font-size: 1.45rem; font-weight: 800; color: #111827; margin: 0 0 0.75rem 0;">Vídeo do canal Carplus Automotiva</h2>
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 1rem; background: #000;">
+        <iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(yt.id)}" title="${escapeHtml(yt.title)}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
       </div>
-      <p style="margin: 1rem 0 0 0; text-align: center;"><a href="https://www.youtube.com/@Carplus-automotiva" target="_blank" rel="noopener" style="display: inline-block; background: #e62117; color: #fff; font-weight: 800; font-size: 1.05rem; padding: 0.8rem 1.4rem; border-radius: 999px; text-decoration: none;">▶ Inscreva-se no canal @Carplus-automotiva</a></p>
+      <p style="font-size: 0.9rem; color: #4b5563; margin-top: 0.5rem;">${escapeHtml(yt.title)} — canal oficial <a href="https://www.youtube.com/@Carplus-automotiva" target="_blank" rel="noopener" style="color: #2563eb; font-weight: 700;">Carplus Automotiva no YouTube</a>.</p>
     </section>`;
   }
 
@@ -1480,6 +1475,34 @@ function generateSitemaps(routes: PrerenderRoute[]) {
   }
 }
 
+// Gera, no build, os gemeos JPG das capas editoriais SVG (og:image p/ WhatsApp)
+// e os icones web-app-manifest a partir do favicon oficial ja publicado.
+function ensureSocialAssets(distPath: string) {
+  try {
+    const editorialDir = path.join(distPath, 'images', 'editorial');
+    if (fs.existsSync(editorialDir)) {
+      for (const file of fs.readdirSync(editorialDir)) {
+        if (!file.endsWith('.svg')) continue;
+        const svg = fs.readFileSync(path.join(editorialDir, file), 'utf8');
+        const m = svg.match(/data:image\/jpeg;base64,([A-Za-z0-9+/=]+)/);
+        if (m) fs.writeFileSync(path.join(editorialDir, file.replace(/\.svg$/i, '.jpg')), Buffer.from(m[1], 'base64'));
+      }
+    }
+    const fav512 = path.join(distPath, 'favicon-512x512.png');
+    if (fs.existsSync(fav512)) {
+      for (const name of ['web-app-manifest-192x192.png', 'web-app-manifest-512x512.png']) {
+        const dest = path.join(distPath, name);
+        if (!fs.existsSync(dest)) fs.copyFileSync(fav512, dest);
+      }
+    }
+    const apple = path.join(distPath, 'apple-touch-icon.png');
+    const fav180 = path.join(distPath, 'favicon-180x180.png');
+    if (!fs.existsSync(apple) && fs.existsSync(fav180)) fs.copyFileSync(fav180, apple);
+  } catch (err) {
+    console.warn('ensureSocialAssets:', err);
+  }
+}
+
 function runPrerendering(routes: PrerenderRoute[]) {
   console.log("Starting Real Semantic Static HTML Prerendering...");
   
@@ -1492,9 +1515,9 @@ function runPrerendering(routes: PrerenderRoute[]) {
   }
 
   const templateHtml = fs.readFileSync(templatePath, 'utf8');
+  ensureSocialAssets(distPath);
   // Keep the electric-tire campaign preview on home; retain existing subpage previews.
   const subpageTemplateHtml = templateHtml
-    .replaceAll(HOME_SOCIAL_IMAGE_URL, `${DOMAIN}/og-carplus.webp`)
     .replace(/\s*<meta\s+data-carplus-social-fallback="true"\s+(?:property="og:image:(?:secure_url|type|alt)"|name="twitter:[^"]+")\s+content="[^"]*"\s*\/?>/gi, '');
 
   console.log(`Writing pre-rendered static HTML for ${routes.length} paths...`);
@@ -1564,13 +1587,19 @@ function runPrerendering(routes: PrerenderRoute[]) {
 
     if (r.discoverImage) {
       const image = r.discoverImage;
-      const imageUrl = new URL(image.path, DOMAIN).href;
+      // WhatsApp nao exibe og:image em SVG: capas editoriais .svg tem gemeo .jpg
+      // gerado no build (ensureSocialAssets) a partir da foto embutida.
+      const isSvgCover = /\.svg$/i.test(image.path);
+      const ogPath = isSvgCover ? image.path.replace(/\.svg$/i, '.jpg') : image.path;
+      const ogWidth = isSvgCover ? 1200 : image.width;
+      const ogHeight = isSvgCover ? 585 : image.height;
+      const imageUrl = new URL(ogPath, DOMAIN).href;
       rewritten = rewritten
         .replace(/(<meta\s+[^>]*property="og:type"\s+content=")[^"]*/i, '$1article')
         .replace(/\s*<meta\s+[^>]*property="og:image(?::[^"]+)?"[^>]*>/gi, '')
         .replace(/<\/head>/i, `<meta data-carplus-social-fallback="true" property="og:image" content="${escapeHtml(imageUrl)}" />
-    <meta data-carplus-social-fallback="true" property="og:image:width" content="${image.width}" />
-    <meta data-carplus-social-fallback="true" property="og:image:height" content="${image.height}" />
+    <meta data-carplus-social-fallback="true" property="og:image:width" content="${ogWidth}" />
+    <meta data-carplus-social-fallback="true" property="og:image:height" content="${ogHeight}" />
     <meta data-carplus-social-fallback="true" property="og:image:alt" content="${escapeHtml(image.alt)}" />
     <meta data-carplus-social-fallback="true" name="twitter:card" content="summary_large_image" />
     <meta data-carplus-social-fallback="true" name="twitter:image" content="${escapeHtml(imageUrl)}" />
