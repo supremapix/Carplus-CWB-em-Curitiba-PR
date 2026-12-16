@@ -3818,6 +3818,253 @@ export const BLOG_POSTS: BlogPost[] = [
     "calibragem-de-pneus-pressao-correta-quando-calibrar",
     "trocar-dois-ou-quatro-pneus-onde-colocar-os-novos"
   ]
+},
+{
+  "id": "desgaste-irregular-dos-pneus-o-que-cada-padrao-revela",
+  "slug": "desgaste-irregular-dos-pneus-o-que-cada-padrao-revela",
+  "title": "Desgaste irregular dos pneus: o que cada padrão revela",
+  "h1": "Desgaste irregular dos pneus em Curitiba: centro, bordas, um lado só e escama — o que cada padrão revela",
+  "category": "Pneus",
+  "summary": "Pneu não gasta por acaso: centro gasto, bordas gastas, um lado só ou desgaste em escama apontam causas diferentes — calibragem, alinhamento, balanceamento ou suspensão. Aprenda a ler o padrão antes de trocar.",
+  "metaTitle": "Desgaste Irregular dos Pneus: Causas | Carplus",
+  "metaDescription": "Desgaste irregular dos pneus: centro, bordas, um lado só e escama revelam calibragem, alinhamento, balanceamento ou suspensão. Guia da Carplus em Curitiba.",
+  "publishedDate": "16 de dezembro de 2026",
+  "publishedIso": "2026-12-16",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/desgaste-irregular-pneus-carplus.svg",
+  "imageAlt": "Mecânico medindo a profundidade dos sulcos de um pneu com desgaste irregular em auto center",
+  "imageCaption": "Imagem ilustrativa de inspeção de desgaste de pneu em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Leia o padrão",
+    "Centro x bordas",
+    "Um lado só?"
+  ],
+  "intro": "Dois pneus da mesma marca, no mesmo carro, podem durar tempos bem diferentes — e a diferença quase sempre está escrita na banda de rodagem. Desgaste irregular não é só estética: é o carro contando, em borracha, que algo na calibragem, na geometria, no balanceamento ou na suspensão saiu do ponto. Trocar o pneu sem corrigir a causa é repetir o mesmo desgaste no pneu novo. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, mostra como ler cada padrão de desgaste e o que verificar em cada caso.",
+  "sections": [
+    {
+      "title": "Centro gasto e bordas boas: pressão alta demais",
+      "level": "h2",
+      "paragraphs": [
+        "Quando o meio da banda de rodagem está visivelmente mais gasto que os ombros, o pneu rodou tempo demais com pressão acima da recomendada: inflado demais, ele apoia mais o centro no asfalto e poupa as bordas. Além de encurtar a vida útil, pressão excessiva reduz a área de contato, piora a aderência na chuva e deixa o carro mais duro e 'quicante' em piso irregular.",
+        "A correção é simples: calibrar sempre na pressão do manual ou da etiqueta da porta — nunca no número máximo gravado na lateral do pneu, que é o limite estrutural, não a pressão de uso. E calibrar com o pneu frio, antes de rodar, porque pneu quente marca pressão maior e engana a leitura."
+      ],
+      "listItems": [
+        "Centro gasto: excesso de pressão por tempo prolongado",
+        "Bordas gastas dos dois lados: pressão baixa demais",
+        "Um ombro só gasto: geometria (alinhamento/cambagem) ou curva repetida",
+        "Escama ou 'dentes de serra': balanceamento, amortecedor ou buchas",
+        "Desgaste em manchas: balanceamento, roda empenada ou freio travando"
+      ]
+    },
+    {
+      "title": "Bordas gastas dos dois lados: pressão baixa",
+      "level": "h2",
+      "paragraphs": [
+        "O padrão inverso — os dois ombros gastos e o centro com mais borracha — é a assinatura clássica de rodar murcho. Com pressão baixa, o pneu flexiona demais, apoia as bordas, esquenta, aumenta o consumo de combustível e perde precisão nas curvas. Em casos extremos, o calor gerado pela flexão excessiva danifica a estrutura interna e pode levar a uma falha repentina, mesmo com sulco ainda visível.",
+        "Pressão baixa nem sempre é furo: pneu perde ar naturalmente com o tempo, válvula ressecada vaza devagar e variação de temperatura derruba a leitura. Por isso a calibragem entra na rotina — conferir regularmente, incluindo o estepe, é o cuidado mais barato para fazer o pneu durar o que ele pode durar."
+      ]
+    },
+    {
+      "title": "Um lado só gasto: geometria pedindo atenção",
+      "level": "h2",
+      "paragraphs": [
+        "Se apenas o ombro interno ou apenas o externo está gasto — às vezes até aparecendo a lona de um lado enquanto o outro ainda tem sulco — a causa mais comum está na geometria da suspensão: convergência fora do especificado 'arrasta' o pneu de lado a cada metro rodado, e cambagem fora do ângulo concentra o apoio num ombro só. Buraco forte, guia, troca de peça de suspensão ou simplesmente o tempo podem tirar esses ângulos do ponto.",
+        "Esse é o desgaste que mais engana: olhando o pneu de frente, ele parece bom, porque o lado gasto fica escondido por dentro. A inspeção completa gira a roda, mede os sulcos em vários pontos da largura e, havendo padrão de um lado só, confere o alinhamento 3D antes de montar pneu novo — senão o novo nasce condenado ao mesmo destino."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Sulco bom de um lado não salva o pneu",
+        "text": "Pneu gasto até a lona em um ombro está condenado, mesmo que o resto da banda tenha borracha. O ponto mais gasto é o que define a segurança — e é ele que pode falhar."
+      },
+      "internalLinks": [
+        {
+          "text": "Pneu desgastando de um lado: causas e solução",
+          "url": "/blog/pneu-desgastando-de-um-lado",
+          "description": "Geometria, cambagem e convergência explicadas"
+        },
+        {
+          "text": "Quando fazer alinhamento e balanceamento",
+          "url": "/blog/quando-fazer-alinhamento-balanceamento",
+          "description": "Sinais e intervalos de cada serviço"
+        }
+      ]
+    },
+    {
+      "title": "Escama, manchas e vibração: balanceamento e suspensão",
+      "level": "h2",
+      "paragraphs": [
+        "Desgaste em escama — blocos da banda gastos em degrau, que você sente passando a mão sobre o pneu — costuma apontar para conjunto roda-pneu desbalanceado, amortecedor cansado que deixa a roda 'quicar' ou buchas com folga. Desgaste em manchas localizadas, em pontos isolados da circunferência, também conversa com balanceamento, roda empenada ou até freio que trava parcialmente e arrasta o pneu.",
+        "Esses padrões quase sempre vêm acompanhados de sintoma no volante ou no banco: vibração em determinada faixa de velocidade, ruído ritmado que aumenta com a velocidade, carro 'flutuando' em ondulações. Pneu, balanceamento e suspensão trabalham juntos — diagnosticar um sem olhar os outros é tratar o sintoma e manter a causa. É o diagnóstico completo que a Carplus mostra no canal oficial Carplus Automotiva, no bloco de vídeo desta matéria."
+      ]
+    },
+    {
+      "title": "Diagnóstico do desgaste na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com inspeção de suspensão, alinhamento 3D a laser, balanceamento computadorizado, montagem anti-risco e pneus novos multimarcas.",
+        "Notou desgaste estranho nos seus pneus? Chame no WhatsApp (41) 3082-7282, conte como está o padrão — centro, bordas, um lado só — e agende a avaliação. Corrigir a causa junto com a troca é o que faz o pneu novo durar de verdade."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "O que significa o pneu gastar mais no centro?",
+      "answer": "Geralmente, rodar por tempo prolongado com pressão acima da recomendada. O pneu inflado demais apoia mais o centro da banda de rodagem e poupa as bordas. Calibre sempre na pressão do manual ou da etiqueta da porta, com o pneu frio."
+    },
+    {
+      "question": "E quando gastam as duas bordas do pneu?",
+      "answer": "É o padrão típico de pressão baixa: o pneu murcho flexiona demais, apoia os ombros, esquenta e gasta as bordas. Além de encurtar a vida útil, rodar murcho aumenta o consumo e pode danificar a estrutura interna do pneu."
+    },
+    {
+      "question": "Pneu gastando de um lado só é alinhamento?",
+      "answer": "Na maioria dos casos, sim: convergência ou cambagem fora do especificado concentra o desgaste num ombro só. Buracos, guias e peças de suspensão gastas tiram a geometria do ponto. O correto é conferir o alinhamento 3D e a suspensão antes de montar pneu novo."
+    },
+    {
+      "question": "Desgaste em escama tem conserto?",
+      "answer": "O desgaste já feito não se desfaz, mas a causa tem correção: balanceamento do conjunto roda-pneu, amortecedores e buchas devem ser verificados. Se a escama estiver avançada e gerando vibração ou ruído, a troca do pneu pode ser necessária junto com a correção da causa."
+    },
+    {
+      "question": "Onde avaliar desgaste irregular de pneus em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com inspeção de suspensão, alinhamento 3D, balanceamento computadorizado e pneus novos multimarcas. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Seu pneu está gastando torto?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, descreva o padrão de desgaste e agende a avaliação completa.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Meus pneus estão com desgaste irregular e quero avaliar a causa.",
+  "relatedSlugs": [
+    "pneu-desgastando-de-um-lado",
+    "quando-fazer-alinhamento-balanceamento",
+    "calibragem-de-pneus-pressao-correta-quando-calibrar"
+  ]
+}
+,
+{
+  "id": "pneus-para-suv-e-caminhonete-como-escolher",
+  "slug": "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+  "title": "Pneus para SUV e caminhonete: como escolher (HT, AT e carga)",
+  "h1": "Pneus para SUV e caminhonete em Curitiba: HT ou AT, índice de carga e o que realmente importa na escolha",
+  "category": "Pneus",
+  "summary": "SUV e caminhonete pedem pneu com índice de carga e estrutura certos — não é só a medida. Entenda a diferença entre HT e AT, o papel do índice de carga e como o seu uso real define a escolha.",
+  "metaTitle": "Pneus para SUV e Caminhonete: HT ou AT | Carplus",
+  "metaDescription": "Pneus para SUV e caminhonete: diferença entre HT e AT, índice de carga, medida correta e uso real. Guia completo da Carplus Pneus em Curitiba, no Portão.",
+  "publishedDate": "16 de dezembro de 2026",
+  "publishedIso": "2026-12-16",
+  "readingTime": "7 min de leitura",
+  "featuredImage": "/images/editorial/pneus-suv-caminhonete-carplus.svg",
+  "imageAlt": "SUV e caminhonete em loja de pneus com pilhas de pneus novos para SUV e picape",
+  "imageCaption": "Imagem ilustrativa de troca de pneus de SUV e caminhonete em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "HT ou AT?",
+    "Índice de carga",
+    "Uso real manda"
+  ],
+  "intro": "Quem tem SUV ou caminhonete descobre rápido: pneu desse porte não se escolhe só pela medida. Um pneu de passeio comum pode até ter o mesmo aro, mas não foi feito para o peso, o centro de gravidade e o uso de um veículo alto e pesado. Índice de carga, tipo de desenho — HT, AT ou MT — e o seu uso real, cidade, estrada ou terra, mudam completamente a escolha. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica o que olhar antes de fechar o jogo novo.",
+  "sections": [
+    {
+      "title": "Índice de carga: o número que não pode baixar",
+      "level": "h2",
+      "paragraphs": [
+        "Ao lado da medida, na lateral do pneu, vêm dois códigos: o índice de carga, um número, e o índice de velocidade, uma letra. Em SUV e caminhonete, o índice de carga é crítico: ele indica o peso máximo que cada pneu suporta, e o conjunto precisa sustentar o veículo com passageiros e carga com margem. Montar pneu com índice abaixo do especificado pelo fabricante compromete segurança, estabilidade e a própria estrutura do pneu, que passa a trabalhar sobrecarregado e esquentar mais.",
+        "A regra prática é simples: nunca abaixo do que veio de fábrica — igual ou acima. Quem carrega peso com frequência, reboca ou roda com a caçamba cheia deve conversar sobre isso na hora da escolha, porque o uso real pode pedir um pneu reforçado, identificado por marcações como XL ou LT, conforme o veículo."
+      ],
+      "listItems": [
+        "Nunca monte índice de carga abaixo do especificado de fábrica",
+        "Uso com carga ou reboque frequente pode pedir pneu reforçado (XL/LT)",
+        "Medida igual não significa pneu igual: estrutura e carga mudam",
+        "Os quatro pneus devem ser iguais em medida, tipo e desgaste",
+        "Estepe também precisa acompanhar o conjunto em medida e carga"
+      ]
+    },
+    {
+      "title": "HT: o pneu de asfalto para quem vive na cidade e na estrada",
+      "level": "h2",
+      "paragraphs": [
+        "O desenho HT, de highway terrain, é o pneu pensado para asfalto: sulcos mais fechados, ombros contínuos e foco em silêncio, conforto, frenagem no molhado e durabilidade em uso urbano e rodoviário. Para a maioria dos SUV que rodam em Curitiba e pegam estrada no fim de semana, é a escolha mais racional: roda macio, faz menos ruído e costuma durar mais que um desenho misto no asfalto.",
+        "A limitação aparece fora do asfalto: em lama, areia fofa ou estrada de terra molhada, o HT enche os sulcos e perde tração rápido. Se o seu uso é 95% asfalto, essa limitação raramente aparece — e você ganha em conforto todos os dias."
+      ]
+    },
+    {
+      "title": "AT: o misto para quem sai do asfalto de verdade",
+      "level": "h2",
+      "paragraphs": [
+        "O AT, all terrain, é o desenho misto: blocos maiores e mais espaçados, ombros reforçados e sulcos que se limpam melhor na terra, na brita e na lama leve. É o pneu de quem usa a caminhonete no trabalho rural, pega estrada de chão com frequência, vai para sítio, praia ou trilha leve — e também de quem gosta do visual mais parrudo no SUV.",
+        "O preço dessa versatilidade é conhecido: um pouco mais de ruído em velocidade de estrada, consumo levemente maior e, em geral, desgaste mais rápido no asfalto que um HT equivalente. Não é defeito, é troca consciente: quem precisa da tração fora do asfalto ganha muito; quem nunca sai do asfalto paga o custo sem usar o benefício. Desenhos ainda mais agressivos, os MT de lama, fazem sentido em uso off-road pesado e cobram ainda mais em ruído e comportamento no asfalto molhado — escolha de nicho, não de rotina."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Visual não é critério técnico",
+        "text": "Pneu AT ou MT só pelo visual, em SUV que nunca sai do asfalto, significa mais ruído, mais consumo e troca mais cedo. Escolha pelo uso real dos próximos anos, não pela foto."
+      },
+      "internalLinks": [
+        {
+          "text": "Suspensão 4x4 para caminhonete: kit, altura e conforto",
+          "url": "/blog/suspensao-4x4-caminhonete-kit-altura-conforto",
+          "description": "Quando o projeto 4x4 pede mais que o pneu"
+        },
+        {
+          "text": "Pneus para chuva e aquaplanagem: como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco, velocidade e segurança no molhado"
+        }
+      ]
+    },
+    {
+      "title": "Medida, aro e o erro de 'aumentar' o pneu sem critério",
+      "level": "h2",
+      "paragraphs": [
+        "Trocar a medida original por uma maior ou mais larga muda mais do que a aparência: altera o diâmetro total do conjunto, o que afeta velocímetro, relação de marchas, consumo e, em veículos com tração integral, pode forçar o sistema se os quatro não forem idênticos. Medidas alternativas homologadas pelo fabricante, previstas no manual, são outro assunto — fora disso, a mudança pede avaliação técnica, conferência de espaço na caixa de roda e atenção ao índice de carga da nova medida.",
+        "Também vale lembrar o básico que decide a vida útil em veículo pesado: calibragem na pressão do manual para a condição de uso, rodízio em dia para igualar o desgaste dos quatro, alinhamento conferido e balanceamento a cada troca. SUV e caminhonete gastam pneu mais rápido que carro leve por natureza — manutenção em dia é o que separa um jogo que dura bem de um que acaba cedo. Veja a rotina da oficina no canal oficial Carplus Automotiva, no bloco de vídeo desta matéria."
+      ]
+    },
+    {
+      "title": "Pneus para SUV e caminhonete na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com pneus novos multimarcas para SUV, crossover e caminhonete, montagem anti-risco, balanceamento computadorizado, alinhamento 3D e inspeção de suspensão.",
+        "Não sabe se o seu caso é HT ou AT? Chame no WhatsApp (41) 3082-7282, informe o veículo, a medida atual e como você usa o carro, e a equipe indica o desenho e o índice de carga certos para o seu uso real."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a diferença entre pneu HT e AT?",
+      "answer": "HT é desenho de asfalto: mais silencioso, confortável e durável na cidade e na estrada. AT é desenho misto, com blocos maiores para tração em terra, brita e lama leve, ao custo de um pouco mais de ruído e desgaste no asfalto. A escolha certa depende do seu uso real."
+    },
+    {
+      "question": "Posso montar pneu com índice de carga menor no meu SUV?",
+      "answer": "Não. O índice de carga indica o peso máximo que o pneu suporta e nunca deve ficar abaixo do especificado pelo fabricante do veículo. Igual ou acima é a regra; uso frequente com carga ou reboque pode pedir pneu reforçado."
+    },
+    {
+      "question": "Pneu AT faz muito barulho na estrada?",
+      "answer": "Um AT moderno faz um pouco mais de ruído que um HT equivalente em velocidade de estrada, mas longe do barulho de um MT de lama. Quem roda quase só no asfalto costuma preferir o HT pelo silêncio e pela durabilidade."
+    },
+    {
+      "question": "Posso colocar uma medida maior que a original na caminhonete?",
+      "answer": "Medidas alternativas previstas no manual são o caminho seguro. Fora disso, aumentar o pneu altera diâmetro total, velocímetro, consumo e pode exigir conferência de espaço e de índice de carga — avaliação técnica antes, nunca só pelo visual."
+    },
+    {
+      "question": "Onde trocar pneus de SUV e caminhonete em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas, montagem anti-risco, balanceamento computadorizado e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "HT ou AT para o seu SUV ou caminhonete?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, informe veículo, medida e uso, e receba a indicação certa.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero pneus novos para meu SUV/caminhonete e preciso de orientação HT ou AT.",
+  "relatedSlugs": [
+    "suspensao-4x4-caminhonete-kit-altura-conforto",
+    "pneus-para-chuva-aquaplanagem-como-evitar",
+    "trocar-dois-ou-quatro-pneus-onde-colocar-os-novos"
+  ]
 }
 ];
 
@@ -3839,6 +4086,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'pneu-furado-o-que-fazer-estepe-conserto-seguro': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
   'pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'revisao-carro-antes-de-viajar': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
+  'desgaste-irregular-dos-pneus-o-que-cada-padrao-revela': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga': { id: '5qao97_1Zs4', title: 'Deixe sua 4x4 Ainda Mais Bruta! Conheça o Kit de Suspensão Ironman 4x4 | Carplus Pneus', description: 'Conheça o kit de suspensão Ironman 4x4 para caminhonetes no canal oficial Carplus Automotiva.' },
+  'pneu-desgastando-de-um-lado': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'quando-fazer-alinhamento-balanceamento': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
 for (const post of BLOG_POSTS) {
@@ -3860,6 +4111,10 @@ for (const post of BLOG_POSTS) {
     if (post.slug === 'pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao' || post.slug === 'revisao-carro-antes-de-viajar') {
       post.updatedDate = '14 de dezembro de 2026';
       post.updatedIso = '2026-12-14';
+    }
+    if (post.slug === 'pneu-desgastando-de-um-lado' || post.slug === 'quando-fazer-alinhamento-balanceamento') {
+      post.updatedDate = '16 de dezembro de 2026';
+      post.updatedIso = '2026-12-16';
     }
   }
 }
