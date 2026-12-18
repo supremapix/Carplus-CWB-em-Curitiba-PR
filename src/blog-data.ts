@@ -4065,6 +4065,237 @@ export const BLOG_POSTS: BlogPost[] = [
     "pneus-para-chuva-aquaplanagem-como-evitar",
     "trocar-dois-ou-quatro-pneus-onde-colocar-os-novos"
   ]
+},
+{
+  "id": "valvula-do-pneu-bico-quando-trocar",
+  "slug": "valvula-do-pneu-bico-quando-trocar-vazamento-lento",
+  "title": "Válvula do pneu: quando trocar o bico e evitar vazamento lento",
+  "h1": "Válvula do pneu em Curitiba: quando trocar o bico, por que ele vaza e como evitar o pneu murchando toda semana",
+  "category": "Pneus",
+  "summary": "Pneu que murcha devagar nem sempre está furado: a válvula (o bico) resseca, racha e vaza com o tempo. Entenda os sinais, por que a troca do bico acompanha a troca do pneu e como diagnosticar o vazamento lento.",
+  "metaTitle": "Válvula do Pneu: Quando Trocar o Bico | Carplus",
+  "metaDescription": "Válvula do pneu ressecada causa vazamento lento e pneu murchando. Sinais, quando trocar o bico e diagnóstico na Carplus Pneus em Curitiba, no Portão.",
+  "publishedDate": "18 de dezembro de 2026",
+  "publishedIso": "2026-12-18",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/valvula-pneu-carplus.svg",
+  "imageAlt": "Mecânico conferindo a válvula de um pneu com calibrador em auto center",
+  "imageCaption": "Imagem ilustrativa de inspeção da válvula do pneu em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Murcha toda semana?",
+    "Bico ressecado",
+    "Troca junto com o pneu"
+  ],
+  "intro": "Você calibra, roda dois ou três dias e o pneu já está murcho de novo — sem prego, sem furo visível. O culpado frequente é pequeno, barato e quase sempre esquecido: a válvula, o bico por onde o ar entra e deveria ficar. A válvula é uma peça de borracha e metal que envelhece como qualquer borracha do carro: resseca, racha na base, perde a vedação e passa a vazar devagar. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica como reconhecer o problema e por que a troca do bico faz parte de toda troca de pneu bem feita.",
+  "sections": [
+    {
+      "title": "O que a válvula faz — e por que ela falha",
+      "level": "h2",
+      "paragraphs": [
+        "A válvula tem duas funções: permitir encher o pneu e impedir que o ar saia. Por dentro, um núcleo com mola veda a passagem; por fora, o corpo de borracha veda contra o furo da roda. Com anos de sol, calor, ozônio e flexão a cada giro da roda, a borracha perde elasticidade, surgem microfissuras na base do bico e a vedação começa a escapar — primeiro só sob pressão e movimento, depois de forma contínua.",
+        "O resultado é o vazamento lento clássico: o pneu perde um pouco de pressão por dia, sem estouro e sem furo na banda de rodagem. Rodar assim, mesmo sem perceber, cobra o preço conhecido do pneu murcho: bordas gastas, consumo maior, calor excessivo e risco à estrutura do pneu."
+      ],
+      "listItems": [
+        "Ressecamento e rachaduras na base do bico de borracha",
+        "Núcleo interno da válvula com vedação cansada",
+        "Tampinha do bico faltando: sujeira entra e danifica o núcleo",
+        "Válvula metálica ou com sensor TPMS pede inspeção do anel de vedação",
+        "Dano na montagem antiga: bico cortado ou mal assentado na roda"
+      ]
+    },
+    {
+      "title": "Sinais de que o problema é a válvula, não um furo",
+      "level": "h2",
+      "paragraphs": [
+        "O padrão mais revelador é a regularidade: um pneu só murcha, sempre o mesmo, numa velocidade parecida de perda, enquanto os outros três mantêm a pressão. Outro teste simples, feito na loja, é aplicar água com sabão na base do bico e no núcleo: bolhas denunciam o vazamento na hora. Dobrar levemente o bico e ver rachaduras na base também entrega a idade da peça.",
+        "Vale não confundir: vazamento também pode vir do talão (a vedação entre pneu e roda, por sujeira ou corrosão no aro), de trinca na roda ou de furo pequeno na banda. Por isso o diagnóstico correto mergulha o conjunto em água ou usa espuma em todo o perímetro — trocar o bico sem procurar o vazamento real é chute, não reparo."
+      ]
+    },
+    {
+      "title": "Por que o bico novo acompanha todo pneu novo",
+      "level": "h2",
+      "paragraphs": [
+        "A válvula tem vida útil parecida com a de um ciclo de pneu. Montar pneu novo com bico velho é economizar justamente na peça que pode murchar o conjunto inteiro e, no limite, causar a perda do pneu novo por rodar sem pressão. Por isso, a montagem técnica inclui a substituição das válvulas de borracha — é um dos serviços de base da Carplus, junto da montagem anti-risco, do balanceamento computadorizado e do alinhamento 3D.",
+        "Exceção importante: rodas com sensor de pressão (TPMS) usam válvula metálica integrada ao sensor. Nesse caso não se troca o conjunto a cada pneu, mas inspecionam-se anel de vedação, porca e núcleo, substituindo o kit de vedação quando necessário — e nunca se força um bico comum no lugar do sensor."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Tampinha do bico não é enfeite",
+        "text": "A tampa da válvula protege o núcleo contra água e sujeira. Rodar sem ela acelera a corrosão e o travamento do núcleo — e um núcleo travado pode vazar ou impedir a calibragem justamente na emergência."
+      },
+      "internalLinks": [
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa do manual, com pneu frio"
+        },
+        {
+          "text": "Pneu furado: o que fazer, estepe e conserto seguro",
+          "url": "/blog/pneu-furado-o-que-fazer-estepe-conserto-seguro",
+          "description": "Quando o conserto é seguro e quando não é"
+        }
+      ]
+    },
+    {
+      "title": "Diagnóstico de vazamento lento na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com substituição de válvulas, montagem anti-risco, balanceamento computadorizado, alinhamento 3D a laser, inspeção de suspensão e pneus novos multimarcas. Veja a rotina da oficina no canal oficial Carplus Automotiva, no bloco de vídeo desta matéria.",
+        "Seu pneu murcha toda semana sem furo aparente? Chame no WhatsApp (41) 3082-7282 e agende o teste de vazamento — válvula, talão e banda conferidos antes de qualquer troca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Toda troca de pneu precisa trocar a válvula?",
+      "answer": "Nas válvulas comuns de borracha, sim: a peça envelhece junto com o pneu e montar pneu novo com bico ressecado é a causa clássica de vazamento lento no conjunto novo. Em rodas com sensor TPMS, inspeciona-se a vedação e troca-se o kit de vedação quando necessário."
+    },
+    {
+      "question": "Como saber se o vazamento é na válvula ou um furo?",
+      "answer": "O teste com água e sabão na base do bico e no núcleo mostra bolhas se o vazamento for na válvula. O diagnóstico completo também confere talão, roda e banda de rodagem, porque vazamento lento tem várias causas possíveis."
+    },
+    {
+      "question": "Pneu murchando toda semana pode ser só a válvula?",
+      "answer": "Pode. É o padrão típico do vazamento lento pela válvula ressecada: um pneu só perde pressão, numa velocidade parecida, sem furo visível. Mas talão sujo, roda trincada e furo pequeno produzem o mesmo sintoma e precisam ser descartados no teste."
+    },
+    {
+      "question": "A tampinha do bico faz diferença mesmo?",
+      "answer": "Faz. Ela protege o núcleo da válvula contra água e sujeira, que causam corrosão, travamento e vazamento. É uma peça simples que prolonga a vida da válvula inteira."
+    },
+    {
+      "question": "Onde resolver vazamento lento de pneu em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com teste de vazamento, substituição de válvulas, montagem anti-risco e balanceamento computadorizado. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Pneu murchando sem furo aparente?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende o teste de vazamento completo do conjunto.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Meu pneu murcha toda semana e quero fazer o teste de vazamento.",
+  "relatedSlugs": [
+    "calibragem-de-pneus-pressao-correta-quando-calibrar",
+    "pneu-furado-o-que-fazer-estepe-conserto-seguro",
+    "desgaste-irregular-dos-pneus-o-que-cada-padrao-revela"
+  ]
+}
+,
+{
+  "id": "luz-pressao-pneu-painel-tpms",
+  "slug": "luz-pressao-pneu-painel-tpms-o-que-significa",
+  "title": "Luz da pressão do pneu acesa no painel: TPMS, o que significa e o que fazer",
+  "h1": "Luz da pressão do pneu acesa no painel em Curitiba: o que é o TPMS, por que acende e o que fazer sem ignorar o alerta",
+  "category": "Pneus",
+  "summary": "Aquela luz amarela em formato de ferradura com exclamação é o TPMS avisando que um pneu perdeu pressão — ou que o próprio sistema falhou. Aprenda a diferenciar, o que fazer na hora e por que calibrar e apagar a luz sem corrigir a causa não resolve.",
+  "metaTitle": "Luz da Pressão do Pneu Acesa: TPMS | Carplus",
+  "metaDescription": "Luz da pressão do pneu acesa no painel: o que é o TPMS, causas (pressão baixa, sensor, temperatura) e o que fazer. Guia da Carplus em Curitiba.",
+  "publishedDate": "18 de dezembro de 2026",
+  "publishedIso": "2026-12-18",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/tpms-luz-painel-carplus.svg",
+  "imageAlt": "Painel de carro com luz de pressão dos pneus acesa e mecânico calibrando pneu com medidor digital",
+  "imageCaption": "Imagem ilustrativa de alerta de pressão dos pneus (TPMS) e calibragem em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Ferradura no painel?",
+    "Não ignore o alerta",
+    "Calibrar e diagnosticar"
+  ],
+  "intro": "Uma luz amarela que parece uma ferradura com um ponto de exclamação no meio acendeu no painel — e muita gente roda meses com ela acesa. Essa luz é do TPMS, o sistema de monitoramento da pressão dos pneus: ele existe para avisar, antes do sintoma aparecer na direção, que um ou mais pneus perderam pressão de forma relevante, ou que o próprio sistema precisa de atenção. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica como o sistema funciona, por que a luz acende mesmo sem furo e qual é a resposta certa para cada situação.",
+  "sections": [
+    {
+      "title": "Como o TPMS funciona: direto e indireto",
+      "level": "h2",
+      "paragraphs": [
+        "Existem dois tipos de sistema. O TPMS direto usa um sensor dentro de cada roda, junto à válvula, que mede a pressão real e envia o valor por rádio ao painel — muitos carros mostram a pressão de cada pneu na tela. O TPMS indireto não tem sensor de pressão: ele usa os sensores do ABS para comparar a velocidade de giro das rodas, porque pneu murcho tem diâmetro menor e gira mais rápido que os outros.",
+        "Nos dois casos, o alerta costuma disparar quando a pressão cai de forma significativa em relação ao valor de referência — em geral, na faixa de um quarto abaixo do recomendado. Ou seja: quando a luz acende, o pneu já está bem abaixo do ideal, não apenas 'um pouquinho' murcho."
+      ],
+      "listItems": [
+        "Luz fixa ao rodar: pressão baixa em um ou mais pneus (ou referência desatualizada)",
+        "Luz piscando ao ligar e depois fixa: falha no próprio sistema ou sensor",
+        "Queda de temperatura ambiente pode derrubar a pressão e disparar o alerta",
+        "Estepe também pode ter sensor — e também murcha parado",
+        "Após rodízio ou troca, alguns sistemas pedem recalibração da referência"
+      ]
+    },
+    {
+      "title": "Acendeu a luz: o que fazer, na ordem certa",
+      "level": "h2",
+      "paragraphs": [
+        "Primeiro, reduza a velocidade e evite manobras bruscas: pneu com pressão muito baixa compromete a estabilidade e esquenta rápido. Depois, na primeira parada segura, inspecione visualmente os quatro pneus — se algum estiver visivelmente murcho ou houver dano, não force a rodagem: use o estepe ou chame ajuda. Sem dano visível, vá a um posto ou loja e calibre os quatro pneus, com eles frios, exatamente na pressão do manual ou da etiqueta da porta, incluindo a conferência do estepe.",
+        "Se a luz apagar após calibrar e não voltar, provavelmente era perda natural de pressão ou variação de temperatura. Se a luz voltar em dias ou semanas, existe vazamento ativo — furo pequeno, válvula, talão ou roda — e o caminho é o diagnóstico, não calibrar de novo em ciclo infinito. E se a luz piscar ao ligar o carro antes de ficar fixa, o problema tende a estar no sistema: sensor com bateria esgotada, sensor danificado em montagem ou falha de comunicação."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Apagar a luz não é o reparo",
+        "text": "Recalibrar a referência do TPMS com o pneu murcho ensina ao sistema que a pressão errada é a certa — o alerta some e o problema fica. Primeiro a pressão correta e a causa resolvida; depois, se o modelo pedir, a recalibração."
+      },
+      "internalLinks": [
+        {
+          "text": "Válvula do pneu: quando trocar o bico e evitar vazamento lento",
+          "url": "/blog/valvula-do-pneu-bico-quando-trocar-vazamento-lento",
+          "description": "A causa esquecida do pneu que murcha toda semana"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "Pressão do manual, pneu frio e rotina de conferência"
+        }
+      ]
+    },
+    {
+      "title": "Curitiba fria derruba a pressão: o efeito temperatura",
+      "level": "h2",
+      "paragraphs": [
+        "Pressão de pneu conversa diretamente com temperatura: manhãs frias — rotina conhecida de Curitiba, uma das capitais mais frias do país — fazem o ar dentro do pneu se contrair e a pressão cair. É comum a luz acender numa manhã gelada e o motorista encontrar os pneus apenas um pouco abaixo do ideal, sem nenhum furo: bastou a soma da perda natural dos últimos meses com a queda de temperatura da noite.",
+        "A conduta é a mesma: calibrar na pressão correta com o pneu frio e acompanhar. Se o alerta vira rotina a cada semana, frio nenhum explica — aí é vazamento ou sensor pedindo diagnóstico. Veja como a Carplus avalia pressão, válvulas e pneus no canal oficial Carplus Automotiva, no bloco de vídeo desta matéria."
+      ]
+    },
+    {
+      "title": "Diagnóstico de TPMS e pressão na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com calibragem e conferência de pressão, teste de vazamento, substituição de válvulas e kits de vedação de sensores, montagem anti-risco que protege os sensores na desmontagem, balanceamento computadorizado e alinhamento 3D.",
+        "A luz da pressão acendeu no seu painel? Chame no WhatsApp (41) 3082-7282, conte se ela pisca ao ligar ou fica fixa, e agende a avaliação — pressão, vazamento e sensor conferidos de uma vez."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "O que significa a luz em formato de ferradura no painel?",
+      "answer": "É o alerta do TPMS, o sistema de monitoramento da pressão dos pneus. Luz fixa indica pressão significativamente baixa em um ou mais pneus; se ela pisca ao ligar o carro e depois fica fixa, indica falha no próprio sistema ou em algum sensor."
+    },
+    {
+      "question": "Posso continuar rodando com a luz da pressão acesa?",
+      "answer": "Só até a primeira parada segura, em velocidade reduzida. O alerta dispara quando a pressão já caiu de forma relevante, e rodar murcho compromete estabilidade, gasta o pneu e pode danificar sua estrutura. Calibre e, se a luz voltar, diagnostique o vazamento."
+    },
+    {
+      "question": "Calibrei e a luz não apagou. Por quê?",
+      "answer": "Alguns sistemas apagam após rodar alguns minutos com a pressão correta; outros pedem recalibração da referência pelo botão ou menu do carro, sempre DEPOIS de calibrar corretamente. Se a luz piscar ao ligar, a causa pode ser sensor com bateria esgotada ou danificado."
+    },
+    {
+      "question": "O frio pode acender a luz do TPMS sem furo?",
+      "answer": "Pode. A queda de temperatura contrai o ar do pneu e derruba a pressão; somada à perda natural dos meses, pode cruzar o limite do alerta — situação comum nas manhãs frias de Curitiba. Calibre com o pneu frio e acompanhe: se voltar toda semana, há vazamento ou problema de sensor."
+    },
+    {
+      "question": "Onde avaliar o TPMS e a pressão dos pneus em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com conferência de pressão, teste de vazamento, válvulas e vedação de sensores e montagem anti-risco. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "A luz da pressão acendeu no painel?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende a avaliação de pressão, vazamento e sensor.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! A luz da pressão do pneu acendeu no meu painel e quero avaliar.",
+  "relatedSlugs": [
+    "valvula-do-pneu-bico-quando-trocar-vazamento-lento",
+    "calibragem-de-pneus-pressao-correta-quando-calibrar",
+    "pneus-pressao-autonomia-carro-eletrico"
+  ]
 }
 ];
 
@@ -4090,6 +4321,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga': { id: '5qao97_1Zs4', title: 'Deixe sua 4x4 Ainda Mais Bruta! Conheça o Kit de Suspensão Ironman 4x4 | Carplus Pneus', description: 'Conheça o kit de suspensão Ironman 4x4 para caminhonetes no canal oficial Carplus Automotiva.' },
   'pneu-desgastando-de-um-lado': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'quando-fazer-alinhamento-balanceamento': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'valvula-do-pneu-bico-quando-trocar-vazamento-lento': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'luz-pressao-pneu-painel-tpms-o-que-significa': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'pneus-pressao-autonomia-carro-eletrico': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
 for (const post of BLOG_POSTS) {
@@ -4115,6 +4350,10 @@ for (const post of BLOG_POSTS) {
     if (post.slug === 'pneu-desgastando-de-um-lado' || post.slug === 'quando-fazer-alinhamento-balanceamento') {
       post.updatedDate = '16 de dezembro de 2026';
       post.updatedIso = '2026-12-16';
+    }
+    if (post.slug === 'duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio' || post.slug === 'pneus-pressao-autonomia-carro-eletrico') {
+      post.updatedDate = '18 de dezembro de 2026';
+      post.updatedIso = '2026-12-18';
     }
   }
 }
