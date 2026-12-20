@@ -542,7 +542,28 @@ export const BLOG_POSTS: BlogPost[] = [
       ]
     }
   ],
-  "faqs": [],
+  "faqs": [
+  {
+    "question": "Pressão baixa do pneu reduz a autonomia do carro elétrico?",
+    "answer": "Reduz. Pneu murcho aumenta a resistência ao rolamento, o motor elétrico trabalha mais para manter o mesmo ritmo e a autonomia por carga cai. Manter a pressão indicada pelo fabricante do veículo é a medida mais simples para não perder alcance."
+  },
+  {
+    "question": "Posso calibrar acima do recomendado para ganhar autonomia?",
+    "answer": "Não é recomendado. Pressão acima da especificação reduz a área de contato e a aderência, gasta o centro da banda de rodagem e compromete a frenagem. O ganho teórico de rolamento não compensa a perda de segurança e de vida útil do pneu."
+  },
+  {
+    "question": "De quanto em quanto tempo conferir a pressão dos pneus do elétrico?",
+    "answer": "A conferência quinzenal, sempre com os pneus frios, e antes de viagens é uma boa rotina: a perda natural de pressão e as variações de temperatura — comuns nas manhãs frias de Curitiba — afetam elétricos e carros a combustão da mesma forma."
+  },
+  {
+    "question": "Pneu de baixa resistência ao rolamento faz diferença no elétrico?",
+    "answer": "Pode ajudar na eficiência, desde que medida, índice de carga e índice de velocidade sejam os corretos para o modelo. Elétricos são mais pesados e têm torque imediato, então a especificação certa do pneu pesa mais do que o selo de eficiência isolado."
+  },
+  {
+    "question": "Onde conferir pressão e pneus de carro elétrico em Curitiba?",
+    "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com calibragem e conferência de pressão, balanceamento computadorizado, alinhamento 3D e pneus para elétricos e híbridos. WhatsApp (41) 3082-7282."
+  }
+]
   "ctaTitle": "Converse com a Carplus no Portão",
   "ctaText": "Precisa conferir a medida ou conversar sobre pneus para seu elétrico? Consulte a Carplus. Se houver alerta persistente de sistema eletrônico, siga também a orientação do fabricante do veículo.",
   "ctaButtonText": "Consultar aplicação e atendimento",
@@ -4296,6 +4317,258 @@ export const BLOG_POSTS: BlogPost[] = [
     "calibragem-de-pneus-pressao-correta-quando-calibrar",
     "pneus-pressao-autonomia-carro-eletrico"
   ]
+},
+{
+  "id": "cambagem-e-caster-o-que-sao",
+  "slug": "cambagem-e-caster-o-que-sao-quando-ajustar",
+  "title": "Cambagem e caster: o que são, sinais de geometria errada e quando ajustar",
+  "h1": "Cambagem e caster em Curitiba: o que são esses ângulos, quais sinais denunciam geometria fora do padrão e quando o ajuste é possível",
+  "category": "Pneus",
+  "summary": "Alinhamento não é só convergência: cambagem e caster decidem como o pneu encosta no chão e como a direção se comporta. Entenda cada ângulo, os sinais de geometria fora do padrão e por que, em muitos carros, ângulo errado é sintoma de peça danificada — não de falta de ajuste.",
+  "metaTitle": "Cambagem e Caster: O Que São e Quando Ajustar | Carplus",
+  "metaDescription": "Cambagem e caster explicados: o que são, sinais de geometria errada (desgaste de um lado, carro puxando, volante torto) e quando há ajuste. Carplus em Curitiba, no Portão.",
+  "publishedDate": "20 de dezembro de 2026",
+  "publishedIso": "2026-12-20",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/cambagem-caster-geometria-carplus.svg",
+  "imageAlt": "Carro sobre equipamento de alinhamento 3D com alvos nas rodas e técnico conferindo os ângulos de geometria na tela",
+  "imageCaption": "Imagem ilustrativa de medição de geometria (alinhamento 3D) em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Além da convergência",
+    "Desgaste de um lado?",
+    "Medição 3D primeiro"
+  ],
+  "intro": "Quando se fala em alinhamento, quase todo mundo pensa só na convergência — as rodas apontando levemente para dentro ou para fora. Mas a geometria da suspensão tem outros dois ângulos decisivos: a cambagem, que é a inclinação vertical da roda, e o caster, que é a inclinação do eixo de direção. São eles que explicam muitos casos de pneu gastando só de um lado, carro puxando para um lado e direção que não volta direito depois da curva. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica cada ângulo em linguagem simples, os sinais de que algo saiu do padrão e a verdade que pouca oficina conta: em muitos carros, cambagem e caster não têm regulagem de fábrica — e ângulo fora da faixa costuma ser sintoma de peça danificada, não de falta de ajuste.",
+  "sections": [
+    {
+      "title": "Os três ângulos da geometria: convergência, cambagem e caster",
+      "level": "h2",
+      "paragraphs": [
+        "Convergência (o famoso alinhamento) é o ângulo das rodas vistas de cima: apontando para dentro (convergente) ou para fora (divergente). É o ajuste mais comum e o que mais influencia o desgaste em forma de serra e a estabilidade em linha reta.",
+        "Cambagem é a inclinação da roda vista de frente: topo inclinado para dentro (cambagem negativa) ou para fora (positiva). Ela define quanto da banda de rodagem encosta no chão em linha reta e nas curvas. Caster é a inclinação do eixo de direção vista de lado: é ele que faz o volante voltar sozinho ao centro depois da curva e dá estabilidade direcional em velocidade. Os três ângulos trabalham juntos — e o equipamento de alinhamento 3D mede todos eles, roda por roda, comparando com a faixa especificada pelo fabricante do veículo."
+      ],
+      "listItems": [
+        "Convergência: rodas vistas de cima — ajuste clássico do alinhamento",
+        "Cambagem: inclinação vertical da roda vista de frente — contato do pneu com o chão",
+        "Caster: inclinação do eixo de direção vista de lado — retorno do volante e estabilidade",
+        "Cada modelo tem faixas próprias de fábrica para os três ângulos"
+      ]
+    },
+    {
+      "title": "Sinais de que a cambagem ou o caster saiu do padrão",
+      "level": "h2",
+      "paragraphs": [
+        "Cambagem fora da faixa gasta o pneu de um lado só: cambagem negativa em excesso come a borda interna; positiva em excesso, a externa — o mesmo sintoma do guia de desgaste irregular, mas com causa geométrica. Já o caster desigual entre os lados faz o carro puxar para o lado de menor caster, mesmo com a convergência certa e os pneus calibrados. Volante que não retorna ao centro, direção pesada de um lado e instabilidade em linha reta também entram na lista.",
+        "As causas mais comuns não são mistério: impacto forte em buraco ou meio-fio, troca de componentes da suspensão (amortecedores, bandejas, pivôs) sem medição depois, molas cansadas que rebaixam um lado do carro e, nos casos mais sérios, peça empenada ou estrutura afetada por batida. Por isso, geometria fora do padrão é um diagnóstico para investigar — não um número para 'acertar no parafuso' a qualquer custo."
+      ],
+      "internalLinks": [
+        {
+          "text": "Desgaste irregular dos pneus: o que cada padrão revela",
+          "url": "/blog/desgaste-irregular-dos-pneus-o-que-cada-padrao-revela",
+          "description": "Cada desenho de desgaste aponta uma causa"
+        },
+        {
+          "text": "Carro puxando para o lado: causas e diagnóstico",
+          "url": "/blog/carro-puxando-para-o-lado",
+          "description": "Pressão, freio, suspensão ou geometria?"
+        }
+      ]
+    },
+    {
+      "title": "A verdade sobre o ajuste: nem todo carro regula cambagem e caster",
+      "level": "h2",
+      "paragraphs": [
+        "Muitos modelos saem de fábrica apenas com regulagem de convergência. Nesses carros, cambagem e caster são fixos por projeto: se a medição 3D mostra um deles fora da faixa, algo está errado no conjunto — amortecedor empenado, bandeja torta, pivô ou bucha com folga, mola quebrada ou cansada. A correção honesta é trocar ou reparar a peça causadora e medir de novo, não forçar o ângulo.",
+        "Em modelos que preveem correção, ela é feita com parafusos excêntricos, calços ou furos oblongos previstos pelo fabricante, sempre dentro do procedimento do modelo. Desconfie de promessas de 'desempenar no macaco hidráulico' ou aquecer peças para entortar de volta: isso compromete a estrutura do componente e a segurança do conjunto."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Ângulo fora nem sempre é falta de ajuste",
+        "text": "Se a cambagem ou o caster está fora da faixa num carro sem regulagem, existe uma causa mecânica por trás. Ajustar sem corrigir a causa é esconder o sintoma — o desgaste e a puxada voltam, agora com o pneu novo."
+      },
+      "internalLinks": [
+        {
+          "text": "Quando fazer alinhamento e balanceamento",
+          "url": "/blog/quando-fazer-alinhamento-balanceamento",
+          "description": "Prazos, sinais e a ordem certa dos serviços"
+        }
+      ]
+    },
+    {
+      "title": "A ordem correta: inspecionar, medir, corrigir a causa, ajustar",
+      "level": "h2",
+      "paragraphs": [
+        "Geometria séria segue uma ordem. Primeiro, inspeção de suspensão e direção (buchas, pivôs, terminais, amortecedores), conferência dos pneus e da pressão — pneu murcho ou gasto torto distorce a leitura. Depois, a medição completa no alinhamento 3D, com o relatório de ângulos por roda. Só então vêm a correção da causa (peça, quando houver) e o ajuste dos ângulos reguláveis, fechando com a conferência final dos valores dentro da faixa do fabricante.",
+        "É esse processo que você acompanha no canal oficial Carplus Automotiva, no bloco de vídeo desta matéria: a loja por dentro, com medição e transparência no diagnóstico antes de qualquer troca de peça."
+      ]
+    },
+    {
+      "title": "Geometria e alinhamento 3D na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com alinhamento 3D a laser, balanceamento computadorizado, inspeção de suspensão e direção, montagem anti-risco e pneus novos multimarcas.",
+        "Seu carro puxa para um lado ou o pneu está gastando só de um lado? Chame no WhatsApp (41) 3082-7282 e agende a medição de geometria completa — ângulos medidos e causa explicada antes de qualquer ajuste."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "O que é cambagem do carro?",
+      "answer": "Cambagem é a inclinação vertical da roda vista de frente: topo para dentro (negativa) ou para fora (positiva). Ela define como o pneu encosta no chão. Fora da faixa do fabricante, gasta a borda interna ou externa do pneu e prejudica a aderência em curvas."
+    },
+    {
+      "question": "O que é caster e para que serve?",
+      "answer": "Caster é a inclinação do eixo de direção vista de lado. É ele que faz o volante voltar ao centro depois das curvas e dá estabilidade em linha reta. Caster desigual entre os lados é causa clássica de carro puxando para um lado mesmo com o alinhamento de convergência correto."
+    },
+    {
+      "question": "Todo carro tem regulagem de cambagem e caster?",
+      "answer": "Não. Muitos modelos só regulam a convergência; cambagem e caster são fixos por projeto. Nesses carros, ângulo fora da faixa indica peça danificada ou desgastada (amortecedor, bandeja, pivô, bucha ou mola) e a correção é reparar a causa e medir de novo — não forçar o ajuste."
+    },
+    {
+      "question": "Cambagem errada gasta o pneu de que jeito?",
+      "answer": "Cambagem negativa em excesso gasta a borda interna do pneu; positiva em excesso, a borda externa. É um desgaste liso e contínuo em um lado só da banda de rodagem, diferente do desgaste em serra da convergência errada."
+    },
+    {
+      "question": "Onde medir cambagem, caster e fazer alinhamento 3D em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com alinhamento 3D a laser, inspeção de suspensão e direção e balanceamento computadorizado. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Pneu gastando de um lado ou carro puxando?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende a medição completa de geometria no alinhamento 3D.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Meu carro puxa para um lado / o pneu gasta de um lado e quero medir a geometria.",
+  "relatedSlugs": [
+    "quando-fazer-alinhamento-balanceamento",
+    "pneu-desgastando-de-um-lado",
+    "carro-puxando-para-o-lado"
+  ]
+}
+,
+{
+  "id": "disco-de-freio-quando-trocar",
+  "slug": "disco-de-freio-quando-trocar-espessura-minima-empenamento",
+  "title": "Disco de freio: quando trocar, espessura mínima, empenamento e sinais",
+  "h1": "Disco de freio em Curitiba: quando trocar, o que é a espessura mínima, como o empenamento aparece no pedal e quais sinais não ignorar",
+  "category": "Pneus",
+  "summary": "Pastilha não trabalha sozinha: quem recebe o atrito é o disco, e ele também desgasta, afinando até a espessura mínima gravada pelo fabricante. Entenda como se mede o disco, o que é empenamento, quando a retífica é possível e quando a troca é a única saída segura.",
+  "metaTitle": "Disco de Freio: Quando Trocar, Espessura Mínima | Carplus",
+  "metaDescription": "Disco de freio gasto, fino ou empenado: como medir a espessura mínima, sinais de troca, retífica ou substituição e revisão de freios na Carplus em Curitiba, no Portão.",
+  "publishedDate": "20 de dezembro de 2026",
+  "publishedIso": "2026-12-20",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/disco-de-freio-carplus.svg",
+  "imageAlt": "Mecânico medindo a espessura de um disco de freio com paquímetro digital, com pastilhas novas ao lado",
+  "imageCaption": "Imagem ilustrativa de medição da espessura do disco de freio em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Tem medida mínima",
+    "Vibra ao frear?",
+    "Pastilha nova pede disco bom"
+  ],
+  "intro": "Na hora de revisar o freio, a estrela costuma ser a pastilha — mas quem recebe o atrito dela, freada após freada, é o disco. E disco também é peça de desgaste: ele afina com o uso, ganha sulcos, pode empenar com o calor e tem um limite oficial de uso gravado pelo próprio fabricante. Rodar com disco abaixo da espessura mínima ou empenado significa pedal vibrando, frenagem mais longa e pastilha nova gastando torto. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica como se avalia um disco de verdade — com medição, não no olhômetro — e quais sinais indicam que a hora dele chegou.",
+  "sections": [
+    {
+      "title": "Como o disco de freio desgasta",
+      "level": "h2",
+      "paragraphs": [
+        "A cada frenagem, a pastilha aperta o disco e o atrito transforma movimento em calor. Esse atrito consome os dois lados da parceria: a pastilha gasta o material de fricção e o disco perde espessura aos poucos, além de ganhar sulcos na superfície. Discos ventilados (com canais internos de ar) dissipam melhor o calor e são comuns no eixo dianteiro, onde o esforço de frenagem é maior; discos sólidos aparecem em eixos e modelos de menor demanda.",
+        "O ritmo de desgaste varia com o uso: trânsito urbano de para-e-anda, descidas longas de serra, carga e estilo de condução aceleram o processo. Por isso não existe quilometragem única para trocar disco — existe medição."
+      ]
+    },
+    {
+      "title": "Espessura mínima: o limite gravado no próprio disco",
+      "level": "h2",
+      "paragraphs": [
+        "Todo disco tem uma espessura mínima de uso definida pelo fabricante, normalmente gravada na própria peça (a sigla MIN TH, de minimum thickness) e listada no manual de serviço do modelo. A avaliação correta mede a espessura com paquímetro ou micrômetro em vários pontos da pista de frenagem, fugindo da borda externa (o degrau que se forma na beirada não conta como material útil).",
+        "Abaixo desse mínimo, o disco perde capacidade de dissipar calor e resistência mecânica: superaquece com facilidade, pode trincar e alonga a frenagem justamente quando ela é mais exigida. Disco no limite ou abaixo dele não recebe pastilha nova — recebe substituição."
+      ],
+      "listItems": [
+        "Espessura mínima gravada no disco (MIN TH) ou no manual do modelo",
+        "Medição em vários pontos da pista, sem contar o degrau da borda",
+        "Sulcos profundos e degrau acentuado indicam desgaste avançado",
+        "Trincas, manchas azuladas de superaquecimento e corrosão na pista condenam a peça",
+        "Disco fino superaquece, trinca e alonga a distância de frenagem"
+      ]
+    },
+    {
+      "title": "Empenamento: a vibração que aparece no pedal e no volante",
+      "level": "h2",
+      "paragraphs": [
+        "O sintoma clássico do disco empenado (com variação de espessura ou empeno lateral) é a trepidação ao frear: o pedal pulsa sob o pé e o volante vibra, principalmente em frenagens a partir de velocidade mais alta. As causas incluem superaquecimento seguido de resfriamento brusco, aperto irregular dos parafusos da roda, cubo de roda sujo ou com corrosão no assentamento e o próprio desgaste desigual da pista.",
+        "Existe conserto? Em alguns casos, a retífica (o passe no torno) recupera a planicidade — mas só quando, depois do passe, a espessura continua acima do mínimo do fabricante e a peça não tem trincas nem superaquecimento severo. Se o passe deixaria o disco abaixo do limite, a troca é a única saída segura. Veja a relação com os sintomas no guia de freio fazendo barulho, linkado nesta matéria."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pastilhas de freio: quando trocar e sinais de desgaste",
+          "url": "/blog/pastilhas-de-freio-quando-trocar-sinais-de-desgaste",
+          "description": "A outra metade do conjunto de frenagem"
+        },
+        {
+          "text": "Freio fazendo barulho: causas e o que fazer",
+          "url": "/blog/freio-fazendo-barulho",
+          "description": "Chiado, rangido e vibração explicados"
+        }
+      ]
+    },
+    {
+      "title": "Pastilha nova em disco condenado é dinheiro jogado fora",
+      "level": "h2",
+      "paragraphs": [
+        "Pastilha nova assentando em disco sulcado, fino ou empenado gasta de forma irregular, faz barulho, vibra e dura menos — e o conjunto continua freando mal. A revisão correta avalia o par: pastilha e disco medidos juntos, além de fluido, pinças e flexíveis. Quando disco e pastilha do mesmo eixo são trocados, a troca é feita dos dois lados do eixo, para manter a frenagem equilibrada."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Freio não aceita economia no item errado",
+        "text": "Disco abaixo da espessura mínima pode trincar sob calor. É um dos componentes em que a medição manda: se o número está abaixo do gravado pelo fabricante, a peça cumpriu a vida útil — independentemente de 'ainda parecer boa'."
+      }
+    },
+    {
+      "title": "Revisão de freios na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com revisão de freios com medição de discos e pastilhas, inspeção de suspensão, alinhamento 3D a laser, balanceamento computadorizado e pneus novos multimarcas. No canal oficial Carplus Automotiva, no bloco de vídeo desta matéria, você vê como a loja trabalha com diagnóstico medido e transparência.",
+        "O pedal vibra ao frear ou a revisão de freios está vencida? Chame no WhatsApp (41) 3082-7282 e agende a avaliação — discos e pastilhas medidos e mostrados antes de qualquer troca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Como saber se o disco de freio precisa ser trocado?",
+      "answer": "Pela medição: quando a espessura chega à mínima gravada pelo fabricante (MIN TH), ou quando há trincas, sulcos profundos, superaquecimento (manchas azuladas) ou empenamento que a retífica não resolve sem passar do limite. Vibração no pedal ao frear é o sinal prático mais comum de disco empenado."
+    },
+    {
+      "question": "O que é a espessura mínima do disco de freio?",
+      "answer": "É o limite de desgaste definido pelo fabricante do disco, gravado na própria peça (MIN TH) e indicado no manual do veículo. Abaixo dele, o disco perde capacidade de dissipar calor e resistência, podendo trincar e alongar a frenagem. A medição é feita com paquímetro ou micrômetro em vários pontos da pista."
+    },
+    {
+      "question": "Disco de freio empenado tem conserto ou só troca?",
+      "answer": "Depende da medição após a retífica: o passe no torno só é válido se a espessura final continuar acima da mínima do fabricante e não houver trincas ou superaquecimento severo. Se o passe deixaria o disco abaixo do limite, a troca é a única opção segura."
+    },
+    {
+      "question": "Precisa trocar disco e pastilha juntos?",
+      "answer": "Nem sempre, mas os dois são avaliados juntos. Pastilha nova em disco fino, sulcado ou empenado gasta torto, faz barulho e freia mal. Quando a troca é necessária, ela é feita nos dois lados do mesmo eixo, para manter a frenagem equilibrada."
+    },
+    {
+      "question": "Onde revisar discos e pastilhas de freio em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com revisão de freios com medição de discos e pastilhas, inspeção de suspensão e alinhamento 3D. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Pedal vibrando ou freio no fim da vida?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende a revisão de freios com medição de discos e pastilhas.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero revisar os freios (discos e pastilhas) do meu carro.",
+  "relatedSlugs": [
+    "pastilhas-de-freio-quando-trocar-sinais-de-desgaste",
+    "freio-fazendo-barulho",
+    "revisao-carro-antes-de-viajar"
+  ]
 }
 ];
 
@@ -4325,6 +4598,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'luz-pressao-pneu-painel-tpms-o-que-significa': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'pneus-pressao-autonomia-carro-eletrico': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'cambagem-e-caster-o-que-sao-quando-ajustar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'disco-de-freio-quando-trocar-espessura-minima-empenamento': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'carro-puxando-para-o-lado': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'volante-vibrando-causas': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
 for (const post of BLOG_POSTS) {
@@ -4354,6 +4631,10 @@ for (const post of BLOG_POSTS) {
     if (post.slug === 'duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio' || post.slug === 'pneus-pressao-autonomia-carro-eletrico') {
       post.updatedDate = '18 de dezembro de 2026';
       post.updatedIso = '2026-12-18';
+    }
+    if (post.slug === 'carro-puxando-para-o-lado' || post.slug === 'volante-vibrando-causas' || post.slug === 'pneus-pressao-autonomia-carro-eletrico') {
+      post.updatedDate = '20 de dezembro de 2026';
+      post.updatedIso = '2026-12-20';
     }
   }
 }
