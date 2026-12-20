@@ -563,7 +563,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "question": "Onde conferir pressão e pneus de carro elétrico em Curitiba?",
     "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com calibragem e conferência de pressão, balanceamento computadorizado, alinhamento 3D e pneus para elétricos e híbridos. WhatsApp (41) 3082-7282."
   }
-]
+],
   "ctaTitle": "Converse com a Carplus no Portão",
   "ctaText": "Precisa conferir a medida ou conversar sobre pneus para seu elétrico? Consulte a Carplus. Se houver alerta persistente de sistema eletrônico, siga também a orientação do fabricante do veículo.",
   "ctaButtonText": "Consultar aplicação e atendimento",
