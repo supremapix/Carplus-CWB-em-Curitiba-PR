@@ -409,7 +409,28 @@ export const BLOG_POSTS: BlogPost[] = [
       ]
     }
   ],
-  "faqs": [],
+  "faqs": [
+  {
+    "question": "Por que o pneu do carro elétrico desgasta mais rápido?",
+    "answer": "Pelo peso maior das baterias e pelo torque instantâneo do motor elétrico, que exige mais da banda de rodagem em arrancadas. Em média, o desgaste tende a ser mais rápido que num carro a combustão equivalente — por isso calibragem em dia e rodízio no prazo pesam ainda mais no elétrico."
+  },
+  {
+    "question": "Rodízio em carro elétrico é no mesmo prazo?",
+    "answer": "A lógica é a mesma — igualar o desgaste entre os eixos —, mas como o desgaste costuma ser mais acelerado, atrasar o rodízio custa mais caro no elétrico. Siga o plano do manual do veículo e antecipe a conferência se notar desgaste visível de um eixo em relação ao outro."
+  },
+  {
+    "question": "Pneu gasto de um lado no elétrico é normal?",
+    "answer": "Não. Desgaste só na borda interna ou externa indica geometria fora da faixa (cambagem) ou pressão incorreta, em qualquer tipo de carro. No elétrico, com mais peso sobre o conjunto, o problema evolui mais rápido e pede medição no alinhamento 3D."
+  },
+  {
+    "question": "Calibragem errada gasta mais o pneu do elétrico?",
+    "answer": "Gasta — e também reduz a autonomia, porque pneu murcho aumenta a resistência ao rolamento. Pressão acima da especificação gasta o centro da banda. A conferência quinzenal com os pneus frios é a rotina mínima para quem roda de elétrico ou híbrido."
+  },
+  {
+    "question": "Onde cuidar dos pneus do carro elétrico em Curitiba?",
+    "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com calibragem e conferência de pressão, rodízio, balanceamento computadorizado, alinhamento 3D e pneus para elétricos e híbridos. WhatsApp (41) 3082-7282."
+  }
+],
   "ctaTitle": "Converse com a Carplus no Portão",
   "ctaText": "Notou desgaste diferente nos pneus do elétrico? Fale com a Carplus no Portão e consulte a avaliação indicada para seu veículo.",
   "ctaButtonText": "Consultar aplicação e atendimento",
@@ -476,7 +497,28 @@ export const BLOG_POSTS: BlogPost[] = [
       ]
     }
   ],
-  "faqs": [],
+  "faqs": [
+  {
+    "question": "Carro híbrido precisa de pneu especial?",
+    "answer": "Precisa de pneu na especificação certa para o peso e o torque do modelo — índice de carga e de velocidade iguais ou superiores aos de fábrica. Linhas de baixa resistência ao rolamento ajudam na eficiência, mas nunca à custa dos índices ou da aderência em piso molhado."
+  },
+  {
+    "question": "Posso usar pneu comum no meu híbrido?",
+    "answer": "Se 'comum' significa um pneu de passeio dentro da medida e dos índices originais do carro, sim. O que não pode é instalar pneu com índice de carga inferior ao especificado: híbridos são mais pesados que os equivalentes a combustão e o pneu precisa suportar essa carga."
+  },
+  {
+    "question": "Pneu de baixa resistência ao rolamento vale a pena no híbrido?",
+    "answer": "Pode ajudar no consumo, que é parte da proposta do híbrido. A escolha deve equilibrar eficiência, aderência no molhado e durabilidade — e sempre dentro da medida homologada. Um pneu eficiente com índice errado não é economia, é risco."
+  },
+  {
+    "question": "O desgaste do pneu do híbrido é igual ao do carro a combustão?",
+    "answer": "Tende a ser um pouco maior pelo peso extra do conjunto bateria + motor, mas menor que o de um elétrico puro em muitos casos. Rodízio no prazo, calibragem quinzenal e alinhamento em dia mantêm o desgaste uniforme nos dois sistemas."
+  },
+  {
+    "question": "Onde trocar os pneus do carro híbrido em Curitiba?",
+    "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus para híbridos e elétricos, montagem anti-risco, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+  }
+],
   "ctaTitle": "Converse com a Carplus no Portão",
   "ctaText": "Está escolhendo pneus para seu híbrido? Envie os dados à Carplus para consultar opções e confirmar a aplicação antes da compra. Preço e disponibilidade dependem do atendimento.",
   "ctaButtonText": "Consultar aplicação e atendimento",
@@ -630,7 +672,28 @@ export const BLOG_POSTS: BlogPost[] = [
       ]
     }
   ],
-  "faqs": [],
+  "faqs": [
+  {
+    "question": "Por que o ruído do pneu aparece mais no carro elétrico?",
+    "answer": "Porque o motor elétrico é muito silencioso: sem o som do motor a combustão mascarando, o ruído de rolamento dos pneus e do vento vira o som dominante na cabine. Não significa que o pneu esteja com defeito — significa que a escolha do pneu pesa mais no conforto acústico."
+  },
+  {
+    "question": "Vibração no elétrico é sempre pneu?",
+    "answer": "Não. Vibração que cresce com a velocidade costuma ser balanceamento ou pneu/roda com problema; vibração em frenagem aponta para os freios; e ruído que muda em curvas pode ser rolamento de roda. No elétrico, a ausência de ruído do motor só torna tudo mais perceptível — o diagnóstico continua o mesmo."
+  },
+  {
+    "question": "Pneu com espuma interna reduz mesmo o ruído?",
+    "answer": "As linhas com camada de espuma acústica interna foram desenvolvidas para reduzir a ressonância da cavidade do pneu e são usadas por várias montadoras em elétricos. Elas ajudam no conforto sonoro, desde que a medida e os índices sejam os corretos para o modelo."
+  },
+  {
+    "question": "Desenho da banda de rodagem influencia o ruído?",
+    "answer": "Influencia: sulcos e blocos são uma das principais fontes do som de rolamento, e pneus pensados para elétricos costumam otimizar o desenho também para ruído. Pressão correta e rodízio em dia evitam o desgaste em serra, que é uma causa comum de ronco progressivo."
+  },
+  {
+    "question": "Onde investigar ruído e vibração de pneu em Curitiba?",
+    "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com balanceamento computadorizado, alinhamento 3D, inspeção de suspensão e pneus para elétricos e híbridos. WhatsApp (41) 3082-7282."
+  }
+],
   "ctaTitle": "Converse com a Carplus no Portão",
   "ctaText": "Seu elétrico ou híbrido começou a vibrar ou apresentar ruído diferente? Conte à Carplus quando acontece e consulte a avaliação do conjunto.",
   "ctaButtonText": "Consultar aplicação e atendimento",
@@ -703,7 +766,28 @@ export const BLOG_POSTS: BlogPost[] = [
       ]
     }
   ],
-  "faqs": [],
+  "faqs": [
+  {
+    "question": "Bolha na lateral do pneu tem conserto?",
+    "answer": "Não. A bolha é a ruptura interna da carcaça (lonas) após impacto em buraco ou meio-fio: a estrutura cedeu e o pneu perdeu a resistência naquele ponto. O risco é de estouro, principalmente em velocidade e com o peso de um elétrico ou híbrido. A conduta segura é trocar o pneu."
+  },
+  {
+    "question": "Furo em pneu de elétrico ou híbrido pode ser reparado?",
+    "answer": "Depende de onde e do tamanho: furos pequenos na banda de rodagem, dentro dos limites do reparo técnico, costumam ser reparáveis. Furo ou corte na lateral e no ombro do pneu não têm reparo seguro — nesses casos, a troca é a única saída. A avaliação é feita com o pneu desmontado, olhando por dentro."
+  },
+  {
+    "question": "Kit de reparo com compressor substitui o estepe?",
+    "answer": "Ele resolve temporariamente furos pequenos da banda de rodagem para rodar até a loja, com velocidade e distância limitadas pelo fabricante do kit. Não resolve corte lateral, bolha nem rasgo — e o selante tem validade. Quem tem kit no lugar do estepe deve conhecer essas limitações antes da emergência."
+  },
+  {
+    "question": "Impacto em buraco pode danificar mais que o pneu?",
+    "answer": "Pode: roda empenada ou riscada, desalinhamento imediato e dano em componentes da suspensão entram na mesma conta. Depois de um impacto forte, mesmo sem furo aparente, vale conferir geometria, balanceamento e a lateral interna do pneu, onde a bolha pode estar nascendo."
+  },
+  {
+    "question": "Onde avaliar bolha, furo e desgaste de pneu em Curitiba?",
+    "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com avaliação do pneu desmontado, conserto técnico quando seguro, pneus novos para elétricos e híbridos e alinhamento 3D. WhatsApp (41) 3082-7282."
+  }
+],
   "ctaTitle": "Converse com a Carplus no Portão",
   "ctaText": "Precisa consultar a troca de um pneu danificado? Fale com a Carplus e informe modelo, versão, ano e medida. Não se desloque com o pneu comprometido apenas para chegar à loja; organize a assistência adequada.",
   "ctaButtonText": "Consultar aplicação e atendimento",
@@ -4569,6 +4653,264 @@ export const BLOG_POSTS: BlogPost[] = [
     "freio-fazendo-barulho",
     "revisao-carro-antes-de-viajar"
   ]
+},
+{
+  "id": "fluido-de-freio-quando-trocar",
+  "slug": "fluido-de-freio-quando-trocar-higroscopico-pedal-esponjoso",
+  "title": "Fluido de freio: quando trocar, por que ele absorve água e o que é o pedal esponjoso",
+  "h1": "Fluido de freio em Curitiba: quando trocar, por que ele absorve umidade com o tempo, o que significam DOT 3, DOT 4 e DOT 5.1 e quais sinais denunciam fluido vencido",
+  "category": "Pneus",
+  "summary": "O fluido de freio é o item mais esquecido da revisão — e um dos mais críticos: ele absorve umidade do ar com o tempo, o ponto de ebulição cai e, numa descida de serra, o pedal pode afundar. Entenda os prazos de troca, a diferença entre DOT 3, 4 e 5.1 e os sinais de fluido vencido.",
+  "metaTitle": "Fluido de Freio: Quando Trocar e Sinais | Carplus Curitiba",
+  "metaDescription": "Fluido de freio vencido absorve água, ferve e deixa o pedal esponjoso. Prazos de troca, DOT 3, 4 e 5.1 e revisão de freios na Carplus em Curitiba, no Portão.",
+  "publishedDate": "21 de dezembro de 2026",
+  "publishedIso": "2026-12-21",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/fluido-de-freio-carplus.svg",
+  "imageAlt": "Mecânico fazendo a sangria e a troca do fluido de freio junto à pinça e ao disco de freio de um carro no elevador",
+  "imageCaption": "Imagem ilustrativa de troca e sangria do fluido de freio em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Absorve água com o tempo",
+    "Pedal esponjoso é sinal",
+    "Troca por prazo, não por cor"
+  ],
+  "intro": "Pastilha e disco todo mundo lembra de revisar. O fluido de freio, quase ninguém — ele fica anos no reservatório, sem barulho, sem luz no painel na maioria dos carros, até o dia em que o freio é exigido de verdade. O problema é que o fluido de freio é higroscópico: absorve a umidade do ar continuamente, mesmo com o sistema fechado. Com água misturada, o ponto de ebulição despenca e, numa descida longa de serra ou numa sequência de frenagens fortes, o fluido pode ferver dentro da pinça, formar bolhas de vapor e deixar o pedal esponjoso — ou afundando. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, explica quando trocar, o que muda entre DOT 3, DOT 4 e DOT 5.1 e como a avaliação é feita na revisão de freios.",
+  "sections": [
+    {
+      "title": "O que o fluido de freio faz e por que ele vence",
+      "level": "h2",
+      "paragraphs": [
+        "Quando você pisa no pedal, a força é transmitida às pinças por pressão hidráulica — e quem transmite essa pressão é o fluido. Líquido não se comprime; vapor, sim. Por isso o sistema inteiro depende de um fluido limpo, sem água e sem bolhas de ar: qualquer coisa compressível no circuito vira curso morto de pedal.",
+        "Os fluidos das famílias DOT 3, DOT 4 e DOT 5.1 são à base de glicol e absorvem umidade do ar pelos respiros do reservatório e pelas próprias mangueiras ao longo dos anos. É um processo lento e invisível: o fluido continua com a mesma aparência por muito tempo, mas a água acumulada reduz o ponto de ebulição e acelera a corrosão interna de cilindros, pinças e do módulo do ABS."
+      ],
+      "listItems": [
+        "Transmite a pressão do pedal às pinças e aos cilindros de roda",
+        "É higroscópico: absorve umidade do ar com o passar do tempo",
+        "Água no fluido derruba o ponto de ebulição e corrói o sistema por dentro",
+        "Fluido vencido não avisa com barulho — o sinal aparece na hora da exigência"
+      ]
+    },
+    {
+      "title": "DOT 3, DOT 4 e DOT 5.1: o que muda entre eles",
+      "level": "h2",
+      "paragraphs": [
+        "A sigla DOT classifica o fluido pelo ponto de ebulição mínimo (seco e já com umidade) e pela viscosidade. De forma resumida: DOT 3 é a especificação mais antiga, comum em carros mais simples e antigos; DOT 4 tem ponto de ebulição maior e é hoje o mais usado, inclusive em carros com ABS e controle de estabilidade; DOT 5.1 eleva ainda mais o ponto de ebulição e tem viscosidade menor, indicada para sistemas modernos de ABS/ESP de atuação rápida. Atenção à exceção: o DOT 5 (sem o .1) é à base de silicone, tem outra química e NÃO pode ser misturado com os demais — ele é raro e específico.",
+        "A regra prática é simples: use a especificação indicada no manual do veículo ou na tampa do reservatório. Subir um nível (de DOT 3 para DOT 4, por exemplo) costuma ser tecnicamente possível, mas misturar especificações diferentes no mesmo sistema não é boa prática — na troca, o circuito é renovado por completo, com a especificação certa."
+      ],
+      "internalLinks": [
+        {
+          "text": "Disco de freio: quando trocar, espessura mínima e empenamento",
+          "url": "/blog/disco-de-freio-quando-trocar-espessura-minima-empenamento",
+          "description": "A outra metade do sistema de frenagem"
+        },
+        {
+          "text": "Pastilhas de freio: quando trocar e sinais de desgaste",
+          "url": "/blog/pastilhas-de-freio-quando-trocar-sinais-de-desgaste",
+          "description": "O item de desgaste mais lembrado da revisão"
+        }
+      ]
+    },
+    {
+      "title": "Quando trocar: prazo do manual e teste de umidade",
+      "level": "h2",
+      "paragraphs": [
+        "A maioria dos fabricantes indica a troca do fluido de freio por tempo — em geral a cada 2 anos, alguns com intervalos entre 1 e 3 anos ou por quilometragem equivalente no plano de manutenção. O motivo de ser por tempo, e não por aparência, é justamente a absorção contínua de umidade: carro que roda pouco também vence o fluido parado na garagem.",
+        "Na revisão, a avaliação não é no olhômetro: existem testadores eletrônicos que medem o percentual de água e o ponto de ebulição estimado do fluido, além de canetas de teste. Fluido escurecido demais também denuncia contaminação e idade avançada, mas fluido claro não é garantia de fluido bom — quem decide é a medição e o prazo do manual."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Completar o nível não é trocar o fluido",
+        "text": "Se o nível baixou, houve consumo de pastilha ou existe vazamento — completar sem investigar esconde o problema. E fluido novo só no reservatório não renova o que está nas pinças e nos cilindros: a troca correta renova o circuito inteiro, com sangria em todas as rodas."
+      }
+    },
+    {
+      "title": "Sinais de fluido vencido ou de ar no sistema",
+      "level": "h2",
+      "paragraphs": [
+        "O sinal clássico é o pedal esponjoso: o curso aumenta, a sensação fica borrachuda e é preciso pisar mais fundo para frear. Em descidas longas, o quadro pode evoluir para a perda temporária de eficiência (o fading por fervura): o pedal afunda e o carro freia muito menos, voltando parcialmente ao esfriar. Pedal que desce devagar com o pé parado no semáforo, por outro lado, aponta mais para cilindro mestre ou vazamento — também urgente.",
+        "Luz de freio acesa no painel, nível abaixo do mínimo e fluido muito escuro completam a lista de alertas. Freio é sistema de segurança sem margem para 'esperar até a próxima revisão': qualquer um desses sinais pede avaliação imediata."
+      ]
+    },
+    {
+      "title": "Troca do fluido e revisão de freios na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com revisão de freios completa: medição de discos e pastilhas, avaliação e troca do fluido com sangria do circuito, inspeção de suspensão, alinhamento 3D a laser, balanceamento computadorizado e pneus novos multimarcas. No canal oficial Carplus Automotiva, no bloco de vídeo desta matéria, você vê como a loja trabalha com diagnóstico transparente antes de qualquer troca.",
+        "Não lembra quando foi a última troca do fluido de freio do seu carro? Chame no WhatsApp (41) 3082-7282 e agende a revisão — fluido testado, discos e pastilhas medidos e tudo explicado antes do serviço."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "De quanto em quanto tempo trocar o fluido de freio?",
+      "answer": "A maioria dos fabricantes indica a troca por tempo, em geral a cada 2 anos (alguns planos variam entre 1 e 3 anos ou quilometragem equivalente). O prazo é por tempo porque o fluido absorve umidade do ar continuamente, mesmo com o carro parado — quem manda é o manual do veículo e o teste de umidade na revisão."
+    },
+    {
+      "question": "Por que o fluido de freio absorve água?",
+      "answer": "Os fluidos DOT 3, DOT 4 e DOT 5.1 são à base de glicol, uma química higroscópica: ela atrai e absorve a umidade do ar pelos respiros do reservatório e pelas mangueiras ao longo dos anos. Com água misturada, o ponto de ebulição cai e o fluido pode ferver em frenagens fortes, formando bolhas de vapor e deixando o pedal esponjoso."
+    },
+    {
+      "question": "Qual a diferença entre DOT 3, DOT 4 e DOT 5.1?",
+      "answer": "É o nível de especificação: ponto de ebulição mínimo e viscosidade. O DOT 4 suporta mais calor que o DOT 3 e é o mais comum hoje, inclusive em carros com ABS. O DOT 5.1 tem ebulição ainda maior e menor viscosidade, para sistemas modernos de ABS/ESP. Já o DOT 5 (sem .1) é de silicone, outra química, e não pode ser misturado. Use sempre o indicado no manual ou na tampa do reservatório."
+    },
+    {
+      "question": "Pedal de freio esponjoso é fluido vencido?",
+      "answer": "É um dos sinais mais típicos: pedal borrachudo e com curso maior indica fluido com umidade/ar no circuito ou fervura em frenagens exigentes. Mas pedal que desce com o pé parado pode ser cilindro mestre ou vazamento. Nos dois casos, é item de segurança: pede avaliação imediata, sem esperar a próxima revisão."
+    },
+    {
+      "question": "Onde trocar o fluido de freio e revisar os freios em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com revisão de freios completa — fluido testado e trocado com sangria, discos e pastilhas medidos —, alinhamento 3D e balanceamento computadorizado. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Pedal esponjoso ou fluido vencido?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende a revisão de freios com teste e troca do fluido.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero testar e trocar o fluido de freio do meu carro.",
+  "relatedSlugs": [
+    "disco-de-freio-quando-trocar-espessura-minima-empenamento",
+    "pastilhas-de-freio-quando-trocar-sinais-de-desgaste",
+    "freio-fazendo-barulho"
+  ]
+}
+,
+{
+  "id": "pneu-aro-15-medidas-como-escolher",
+  "slug": "pneu-aro-15-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 15: medidas mais comuns, como ler a lateral e como escolher o certo",
+  "h1": "Pneu aro 15 em Curitiba: as medidas mais comuns dos carros compactos, como ler largura, perfil e índices na lateral e o que conferir antes de trocar",
+  "category": "Pneus",
+  "summary": "175/65 R15, 185/60 R15, 185/65 R15, 195/55 R15, 195/60 R15, 195/65 R15: o aro 15 equipa a maioria dos hatches e sedãs compactos do Brasil. Aprenda a ler a medida na lateral do pneu, o que são índice de carga e de velocidade e por que a medida original do carro manda na escolha.",
+  "metaTitle": "Pneu Aro 15: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 15: medidas mais comuns (185/65 R15, 195/55 R15 e outras), como ler a lateral, índices de carga e velocidade e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "21 de dezembro de 2026",
+  "publishedIso": "2026-12-21",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-15-carplus.svg",
+  "imageAlt": "Prateleira de pneus aro 15 novos em auto center, com técnico conferindo as medidas ao lado de um hatch compacto branco",
+  "imageCaption": "Imagem ilustrativa de pneus aro 15 novos em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Medida está na lateral",
+    "Índice de carga importa",
+    "Original do carro manda"
+  ],
+  "intro": "Se o seu carro é um hatch ou sedã compacto, a chance de ele usar pneu aro 15 é grande: é o aro mais comum da frota brasileira, presente em modelos como Onix, HB20, Argo, Polo, Gol, Voyage, Ka, Fiesta, Sandero, Logan, Prisma, Cobalt, Etios, Yaris e muitos outros. Mas aro é só o começo da conversa — dentro do aro 15 existem várias medidas de largura e perfil, e cada carro tem a sua de fábrica. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, lista as medidas mais comuns, ensina a ler tudo o que está escrito na lateral do pneu e mostra o que conferir antes de trocar para não errar na escolha.",
+  "sections": [
+    {
+      "title": "As medidas de aro 15 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "A medida completa do pneu combina largura (em milímetros), perfil (altura da lateral como percentual da largura) e o aro. No aro 15, as medidas que mais aparecem nos carros vendidos no Brasil são 175/65 R15, 185/60 R15, 185/65 R15, 195/55 R15, 195/60 R15 e 195/65 R15 — além de medidas de utilitários e picapes leves com construção reforçada, como 205/60 R15 e 205/70 R15 em versões de uso misto.",
+        "Cada modelo e versão de carro sai de fábrica com uma medida homologada, indicada no manual, na etiqueta da porta do motorista ou da tampa do combustível e na lateral do pneu atual. É essa medida — e não a do carro do vizinho, ainda que parecido — que deve orientar a troca."
+      ],
+      "listItems": [
+        "175/65 R15 — hatches compactos de entrada",
+        "185/60 R15 e 185/65 R15 — hatches e sedãs compactos (as mais comuns)",
+        "195/55 R15 — versões com apelo mais esportivo, perfil mais baixo",
+        "195/60 R15 e 195/65 R15 — sedãs compactos e versões mais confortáveis",
+        "205/60 R15 e 205/70 R15 — utilitários e picapes leves (conferir construção e carga)"
+      ]
+    },
+    {
+      "title": "Como ler a lateral do pneu: 185/65 R15 88H decifrado",
+      "level": "h2",
+      "paragraphs": [
+        "Tome como exemplo a medida 185/65 R15 88H. O 185 é a largura da banda de rodagem em milímetros. O 65 é o perfil: a altura da lateral equivale a 65% da largura. O R indica construção radial (a estrutura praticamente universal dos pneus de passeio atuais) e o 15 é o diâmetro do aro em polegadas. Depois vêm dois códigos que muita gente ignora: 88 é o índice de carga (a carga máxima suportada por pneu, 560 kg nesse índice) e H é o índice de velocidade (velocidade máxima sustentada do pneu, 210 km/h nessa letra).",
+        "Na mesma lateral você encontra ainda o DOT com a data de fabricação, o TWI dos indicadores de desgaste e as marcações de rotação ou lado externo (outside) nos modelos direcionais ou assimétricos. O guia completo de validade e DOT está linkado nesta matéria."
+      ],
+      "internalLinks": [
+        {
+          "text": "DOT do pneu e validade: como ler a data de fabricação",
+          "url": "/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao",
+          "description": "Semana e ano de fabricação na lateral do pneu"
+        },
+        {
+          "text": "Dúvidas sobre pneus: quando trocar, TWI, validade, calibragem e rodízio",
+          "url": "/blog/duvidas-sobre-pneus-quando-trocar-twi-validade-calibragem-rodizio",
+          "description": "As perguntas mais comuns sobre pneus respondidas"
+        }
+      ]
+    },
+    {
+      "title": "Posso mudar a medida do pneu aro 15?",
+      "level": "h2",
+      "paragraphs": [
+        "Pequenas variações de medida existem e são usadas por alguns motoristas, mas mudar a medida altera diâmetro externo, leitura do velocímetro e do hodômetro, comportamento do carro e pode esbarrar na caixa de roda. A troca segura mantém o diâmetro externo total muito próximo do original e respeita os índices de carga e velocidade iguais ou superiores aos de fábrica.",
+        "Na prática: a recomendação é manter a medida original do veículo. Se a ideia é mudar por estética ou disponibilidade, a equivalência precisa ser calculada e conferida caso a caso — nunca apenas 'o mesmo aro serve'. Pneu com índice de carga menor que o especificado, em especial, não deve ser instalado em hipótese alguma."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Índice de carga e velocidade não são detalhe",
+        "text": "Eles definem quanto peso cada pneu suporta e a velocidade máxima sustentada. Instalar pneu com índice inferior ao de fábrica compromete a segurança e pode gerar problema em vistoria e no seguro. Na dúvida, confira a etiqueta da porta e o manual — ou peça a conferência na loja."
+      }
+    },
+    {
+      "title": "O que conferir na hora de trocar os pneus aro 15",
+      "level": "h2",
+      "paragraphs": [
+        "Medida certa definida, a troca completa inclui: DOT recente dos pneus novos, montagem com cuidado para não riscar as rodas, troca das válvulas (bicos), balanceamento computadorizado das quatro rodas e, na sequência, a conferência do alinhamento — pneu novo em carro desalinhado começa a gastar torto desde o primeiro dia. É também a hora de decidir entre trocar dois ou quatro pneus e onde instalar os novos, tema do guia linkado nesta matéria.",
+        "E o estepe? Se ele também é aro 15 de medida igual, pode entrar no rodízio; se é temporário (mais fino), é só para emergência e velocidade reduzida. Confira a calibragem dele junto — estepe murcho não ajuda quando o furo acontece."
+      ],
+      "internalLinks": [
+        {
+          "text": "Trocar dois ou quatro pneus? Onde colocar os novos",
+          "url": "/blog/trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+          "description": "A regra do eixo traseiro explicada"
+        },
+        {
+          "text": "Rodízio de pneus: de quantos em quantos km fazer",
+          "url": "/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+          "description": "Como igualar o desgaste dos quatro pneus"
+        }
+      ]
+    },
+    {
+      "title": "Pneus aro 15 na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com pneus novos multimarcas nos aros 13 a 23 — incluindo as medidas mais comuns do aro 15 —, montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. No canal oficial Carplus Automotiva, no bloco de vídeo desta matéria, você conhece a loja por dentro.",
+        "Quer confirmar a medida certa para o seu carro? Chame no WhatsApp (41) 3082-7282 com o modelo e o ano do veículo — a equipe confere a medida original e os índices antes de indicar o pneu."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Quais são as medidas de pneu aro 15 mais comuns?",
+      "answer": "As que mais aparecem nos carros brasileiros são 175/65 R15, 185/60 R15, 185/65 R15, 195/55 R15, 195/60 R15 e 195/65 R15, além de 205/60 R15 e 205/70 R15 em utilitários e picapes leves. A medida certa é a homologada para o seu modelo e versão, indicada no manual e na etiqueta da porta do motorista."
+    },
+    {
+      "question": "O que significa 185/65 R15 88H na lateral do pneu?",
+      "answer": "185 é a largura em milímetros; 65 é o perfil (a altura da lateral é 65% da largura); R é a construção radial; 15 é o aro em polegadas; 88 é o índice de carga (560 kg por pneu); e H é o índice de velocidade (210 km/h). Os índices instalados devem ser iguais ou superiores aos especificados pelo fabricante do veículo."
+    },
+    {
+      "question": "Posso colocar uma medida diferente de pneu aro 15 no meu carro?",
+      "answer": "A recomendação é manter a medida original de fábrica. Variações mudam o diâmetro externo, a leitura do velocímetro e o comportamento do carro, e só devem ser feitas com cálculo de equivalência e conferência da caixa de roda, mantendo índices de carga e velocidade iguais ou superiores. Pneu com índice de carga menor que o especificado não deve ser instalado."
+    },
+    {
+      "question": "Pneu aro 15 serve em qualquer carro com aro 15?",
+      "answer": "Não basta o aro ser igual: largura, perfil, índice de carga e índice de velocidade precisam corresponder ao especificado para o veículo. Dois carros com aro 15 podem usar medidas bem diferentes — por isso a conferência é feita pela medida completa da lateral e pela etiqueta do carro, não só pelo aro."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 15 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 15?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida original do seu carro e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 15 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao",
+    "trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+    "dot-do-pneu-validade-como-ler-data-de-fabricacao"
+  ]
 }
 ];
 
@@ -4589,7 +4931,7 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'trocar-dois-ou-quatro-pneus-onde-colocar-os-novos': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'pneu-furado-o-que-fazer-estepe-conserto-seguro': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
   'pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
-  'revisao-carro-antes-de-viajar': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
+  'revisao-carro-antes-de-viajar': { id: '_psm6rgS4yQ', title: 'Agende a revisão do seu carro antes que a agenda feche! | Carplus Pneus', description: 'Agende a revisão do seu carro antes que a agenda feche: revisão de fim de ano na Carplus Pneus, em Curitiba.' },
   'desgaste-irregular-dos-pneus-o-que-cada-padrao-revela': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga': { id: '5qao97_1Zs4', title: 'Deixe sua 4x4 Ainda Mais Bruta! Conheça o Kit de Suspensão Ironman 4x4 | Carplus Pneus', description: 'Conheça o kit de suspensão Ironman 4x4 para caminhonetes no canal oficial Carplus Automotiva.' },
   'pneu-desgastando-de-um-lado': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
@@ -4602,6 +4944,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'disco-de-freio-quando-trocar-espessura-minima-empenamento': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'carro-puxando-para-o-lado': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'volante-vibrando-causas': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'fluido-de-freio-quando-trocar-higroscopico-pedal-esponjoso': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'pneu-aro-15-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'desgaste-pneus-carros-eletricos': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'como-escolher-pneus-carros-hibridos': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
 for (const post of BLOG_POSTS) {
@@ -4636,6 +4982,17 @@ for (const post of BLOG_POSTS) {
       post.updatedDate = '20 de dezembro de 2026';
       post.updatedIso = '2026-12-20';
     }
+    if (post.slug === 'revisao-carro-antes-de-viajar') {
+      post.updatedDate = '21 de dezembro de 2026';
+      post.updatedIso = '2026-12-21';
+    }
+  }
+}
+
+for (const post of BLOG_POSTS) {
+  if (post.slug === 'desgaste-pneus-carros-eletricos' || post.slug === 'como-escolher-pneus-carros-hibridos' || post.slug === 'ruido-vibracao-pneus-carro-eletrico' || post.slug === 'bolha-furo-desgaste-pneu-eletrico-hibrido') {
+    post.updatedDate = '21 de dezembro de 2026';
+    post.updatedIso = '2026-12-21';
   }
 }
 
