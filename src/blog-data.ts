@@ -4911,6 +4911,277 @@ export const BLOG_POSTS: BlogPost[] = [
     "trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
     "dot-do-pneu-validade-como-ler-data-de-fabricacao"
   ]
+},
+{
+  "id": "pneu-aro-16-medidas-como-escolher",
+  "slug": "pneu-aro-16-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 16: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 16 em Curitiba: as medidas mais comuns de SUVs compactos, sedãs médios e hatches, como ler a lateral e o que conferir antes de trocar",
+  "category": "Pneus",
+  "summary": "205/55 R16, 205/60 R16, 215/65 R16, 215/60 R16, 205/65 R16: o aro 16 equipa sedãs médios, hatches maiores e a maioria dos SUVs compactos do Brasil. Veja as medidas mais comuns, o que muda entre uso urbano e misto e por que índice de carga e medida original mandam na escolha.",
+  "metaTitle": "Pneu Aro 16: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 16: medidas mais comuns (205/55 R16, 215/65 R16 e outras), como ler a lateral, índices de carga e velocidade e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "23 de dezembro de 2026",
+  "publishedIso": "2026-12-23",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-16-carplus.svg",
+  "imageAlt": "Técnico segurando pneu aro 16 novo ao lado de SUV compacto prata no elevador de auto center, com prateleiras de pneus ao fundo",
+  "imageCaption": "Imagem ilustrativa de pneu aro 16 novo em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Sedãs médios e SUVs compactos",
+    "Medida está na lateral",
+    "Índice de carga importa"
+  ],
+  "intro": "O aro 16 é o ponto de encontro de duas frotas enormes no Brasil: os sedãs médios e hatches maiores e a geração de SUVs compactos que tomou as ruas de Curitiba. Corolla, Civic, Cruze, Focus, Golf, Tracker, T-Cross, Renegade, Compass nas versões de entrada, HR-V, Kicks, Creta e muitos outros rodam com aro 16 em alguma versão. Mas, como em todo aro, a medida completa varia bastante de um modelo para outro — e é ela, e não só o número do aro, que decide conforto, consumo e segurança. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, lista as medidas mais comuns do aro 16, ensina a ler a lateral e mostra o que conferir antes da troca.",
+  "sections": [
+    {
+      "title": "As medidas de aro 16 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "Entre carros de passeio, a medida de aro 16 mais difundida do país é a 205/55 R16, clássica de sedãs médios e hatches. Ao redor dela aparecem 195/55 R16 e 205/60 R16 em versões voltadas ao conforto, e 215/55 R16 em sedãs maiores. Nos SUVs compactos, predominam medidas mais altas e largas: 205/65 R16, 215/60 R16 e, principalmente, 215/65 R16 — muito comum em SUVs de proposta urbana com algum uso em estrada de terra.",
+        "Cada modelo e versão tem a sua medida homologada, indicada no manual, na etiqueta da porta do motorista ou da tampa do combustível e na lateral do pneu atual. É essa medida que orienta a troca — dois SUVs do mesmo tamanho podem sair de fábrica com medidas diferentes."
+      ],
+      "listItems": [
+        "205/55 R16 — a mais comum: sedãs médios e hatches maiores",
+        "195/55 R16 e 205/60 R16 — versões de passeio e conforto",
+        "215/55 R16 — sedãs médios em versões superiores",
+        "205/65 R16 e 215/60 R16 — SUVs compactos urbanos",
+        "215/65 R16 — SUVs compactos de uso misto (asfalto e terra leve)"
+      ]
+    },
+    {
+      "title": "Como ler a lateral: 215/65 R16 98H decifrado",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 215/65 R16 98H: 215 é a largura da banda de rodagem em milímetros; 65 é o perfil — a altura da lateral equivale a 65% da largura; R é a construção radial; 16 é o aro em polegadas. O 98 é o índice de carga (750 kg por pneu) e o H, o índice de velocidade (210 km/h). Nos SUVs, confira ainda marcações como XL (carga reforçada) quando o fabricante as exige, e o desenho da banda: H/T para uso predominante no asfalto, A/T para quem pega estrada de terra com frequência.",
+        "Na mesma lateral ficam o DOT com a semana e o ano de fabricação, os indicadores de desgaste TWI e, nos modelos assimétricos, a marcação do lado externo (outside). O guia de pneus para SUV e caminhonete, linkado nesta matéria, aprofunda a escolha entre H/T e A/T."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para SUV e caminhonete: como escolher entre H/T, A/T e carga",
+          "url": "/blog/pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+          "description": "Desenho e construção certos para cada uso"
+        },
+        {
+          "text": "Pneu aro 15: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-15-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros continua: o guia do aro 15"
+        }
+      ]
+    },
+    {
+      "title": "Conforto, consumo e altura: o que a medida muda no uso",
+      "level": "h2",
+      "paragraphs": [
+        "Perfil mais alto (65, por exemplo) significa lateral mais alta, que absorve melhor buracos e irregularidades — relevante nas ruas de Curitiba — e costuma proteger mais a roda. Perfil mais baixo responde mais rápido em curvas, mas transmite mais impacto e pede mais cuidado com meio-fio e buraco. Largura maior aumenta a área de contato; largura menor tende a favorecer consumo e ruído menor. Nenhuma dessas trocas é neutra: mudar a medida altera o diâmetro externo e a leitura do velocímetro.",
+        "Por isso a recomendação continua sendo manter a medida original do veículo. Equivalências só com cálculo de diâmetro externo, conferência da caixa de roda e índices de carga e velocidade iguais ou superiores aos de fábrica."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "SUV compacto não usa qualquer 215/65",
+        "text": "Mesma medida não significa mesmo pneu: índice de carga, desenho H/T ou A/T e marcação XL variam entre modelos com a mesma numeração. Confira sempre a especificação completa do fabricante do veículo, não só largura, perfil e aro."
+      }
+    },
+    {
+      "title": "O que conferir na hora de trocar os pneus aro 16",
+      "level": "h2",
+      "paragraphs": [
+        "Definida a medida e a especificação, a troca completa inclui DOT recente, montagem anti-risco para proteger as rodas de liga leve, válvulas (bicos) novas, balanceamento computadorizado das quatro rodas e a conferência do alinhamento 3D na sequência — SUV e sedã desalinhados gastam o pneu novo de forma irregular desde os primeiros quilômetros. É também o momento de avaliar a suspensão: amortecedores e buchas cansados aparecem no padrão de desgaste do pneu que saiu.",
+        "Se o estepe for de medida igual, ele pode participar do rodízio; se for temporário, é só para emergência, com velocidade reduzida. Mantenha a calibragem dele em dia junto com a dos quatro pneus de rodagem."
+      ],
+      "internalLinks": [
+        {
+          "text": "Desgaste irregular dos pneus: o que cada padrão revela",
+          "url": "/blog/desgaste-irregular-dos-pneus-o-que-cada-padrao-revela",
+          "description": "O pneu velho conta o que precisa de atenção"
+        },
+        {
+          "text": "Rodízio de pneus: de quantos em quantos km fazer",
+          "url": "/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+          "description": "Como igualar o desgaste dos quatro pneus"
+        }
+      ]
+    },
+    {
+      "title": "Pneus aro 16 na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com pneus novos multimarcas nos aros 13 a 23 — incluindo as medidas mais comuns do aro 16 —, montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. No canal oficial Carplus Automotiva, no bloco de vídeo desta matéria, você conhece a loja por dentro.",
+        "Quer confirmar a medida certa para o seu carro? Chame no WhatsApp (41) 3082-7282 com o modelo e o ano do veículo — a equipe confere a medida original e os índices antes de indicar o pneu."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Quais são as medidas de pneu aro 16 mais comuns?",
+      "answer": "Nos carros de passeio, 205/55 R16 é a mais difundida, com 195/55 R16, 205/60 R16 e 215/55 R16 ao redor. Nos SUVs compactos predominam 205/65 R16, 215/60 R16 e 215/65 R16. A medida certa é a homologada para o seu modelo e versão, no manual e na etiqueta da porta do motorista."
+    },
+    {
+      "question": "O que significa 215/65 R16 98H na lateral do pneu?",
+      "answer": "215 é a largura em milímetros; 65 é o perfil (a altura da lateral é 65% da largura); R é a construção radial; 16 é o aro em polegadas; 98 é o índice de carga (750 kg por pneu); e H é o índice de velocidade (210 km/h). Os índices instalados devem ser iguais ou superiores aos de fábrica."
+    },
+    {
+      "question": "Pneu aro 16 de SUV é igual ao de sedã?",
+      "answer": "Não necessariamente. Além da medida, mudam índice de carga, desenho da banda (H/T para asfalto, A/T para uso misto) e, em alguns modelos, a construção reforçada (XL). Dois pneus 215/65 R16 podem ter especificações bem diferentes — confira a especificação completa do fabricante do veículo."
+    },
+    {
+      "question": "Posso mudar a medida do pneu aro 16 do meu carro?",
+      "answer": "A recomendação é manter a medida original. Variações alteram o diâmetro externo, a leitura do velocímetro e o comportamento do carro, e só devem ser feitas com cálculo de equivalência, conferência da caixa de roda e índices de carga e velocidade iguais ou superiores aos originais."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 16 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 16?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida original do seu carro e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 16 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-15-medidas-mais-comuns-como-escolher",
+    "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
+}
+,
+{
+  "id": "pneu-aro-17-medidas-como-escolher",
+  "slug": "pneu-aro-17-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 17: medidas mais comuns, perfil baixo e cuidados na troca",
+  "h1": "Pneu aro 17 em Curitiba: as medidas mais comuns de sedãs, SUVs e versões esportivas, o que muda com o perfil baixo e os cuidados com roda e calibragem",
+  "category": "Pneus",
+  "summary": "225/45 R17, 225/50 R17, 225/55 R17, 225/60 R17, 225/65 R17, 215/55 R17: o aro 17 equipa versões superiores de sedãs e SUVs e modelos com apelo esportivo. Entenda o que o perfil baixo muda em conforto e risco de dano, e o que conferir antes de trocar.",
+  "metaTitle": "Pneu Aro 17: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 17: medidas mais comuns (225/45 R17, 225/65 R17 e outras), perfil baixo, conforto, risco em buracos e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "23 de dezembro de 2026",
+  "publishedIso": "2026-12-23",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-17-carplus.svg",
+  "imageAlt": "Pneus aro 17 novos de perfil baixo empilhados ao lado de sedã branco com rodas de liga leve esportivas em auto center",
+  "imageCaption": "Imagem ilustrativa de pneus aro 17 novos em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Perfil baixo pede cuidado",
+    "Buraco é o maior risco",
+    "Calibragem protege a roda"
+  ],
+  "intro": "O aro 17 aparece onde o carro sobe de nível: versões superiores de sedãs médios e de SUVs, modelos com apelo esportivo e picapes médias nas configurações de entrada. Corolla Cross, Compass, Taos, HR-V, Civic, Jetta, Cruze Sport6 e muitos outros usam aro 17 em alguma versão — quase sempre com perfil mais baixo que o dos aros menores. É esse perfil baixo que muda o jogo: resposta mais firme e visual esportivo, em troca de menos borracha entre a roda e o asfalto. Neste guia, a equipe da Carplus Pneus & Auto Center, no Portão, em Curitiba, lista as medidas mais comuns do aro 17, explica o que o perfil baixo muda no dia a dia e mostra os cuidados na troca.",
+  "sections": [
+    {
+      "title": "As medidas de aro 17 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "Nos carros de passeio e versões esportivas, as medidas clássicas do aro 17 são 205/50 R17, 215/50 R17, 215/55 R17, 225/45 R17 e 225/50 R17 — perfis entre 45 e 55, laterais baixas e resposta direta. Nos SUVs médios e compactos em versões superiores, predominam perfis mais altos: 225/55 R17, 225/60 R17 e 225/65 R17, que devolvem parte do conforto sem abrir mão da roda maior. Picapes médias usam medidas próprias, mais altas e com construção para carga.",
+        "Como sempre, quem manda é a medida homologada do modelo e da versão, no manual, na etiqueta da porta do motorista ou da tampa do combustível e na lateral do pneu atual. Versões do mesmo carro podem sair com aros e medidas diferentes."
+      ],
+      "listItems": [
+        "205/50 R17 e 215/50 R17 — hatches e sedãs esportivos",
+        "215/55 R17 e 225/50 R17 — sedãs médios em versões superiores",
+        "225/45 R17 — perfil bem baixo, proposta esportiva",
+        "225/55 R17, 225/60 R17 e 225/65 R17 — SUVs compactos e médios",
+        "Medidas de picapes médias: construção e carga próprias — conferir a especificação"
+      ]
+    },
+    {
+      "title": "Perfil baixo: o que muda em conforto, resposta e risco",
+      "level": "h2",
+      "paragraphs": [
+        "Perfil é a altura da lateral como percentual da largura: num 225/45 R17, a lateral tem cerca de 45% de 225 mm — pouco mais de 100 mm de borracha entre a roda e o chão. Lateral baixa flexiona menos em curvas (resposta mais firme e direta) e dá o visual esportivo, mas absorve menos impacto: buraco, valeta e meio-fio chegam com mais força ao conjunto, e o risco de bolha na lateral, corte e roda empenada ou riscada é maior.",
+        "Em compensação, o conjunto costuma pedir ainda mais disciplina de calibragem: com pouca altura de lateral, rodar murcho reduz a proteção da roda e acelera o desgaste das bordas. A conferência quinzenal da pressão, com os pneus frios e na especificação do fabricante, é a rotina mínima de quem roda de aro 17."
+      ],
+      "internalLinks": [
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A rotina que protege pneu e roda"
+        },
+        {
+          "text": "Pneu furado: o que fazer, estepe e conserto seguro",
+          "url": "/blog/pneu-furado-o-que-fazer-estepe-conserto-seguro",
+          "description": "Bolha e corte lateral não têm conserto — entenda"
+        }
+      ]
+    },
+    {
+      "title": "Como ler a lateral: 225/45 R17 91W decifrado",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 225/45 R17 91W: 225 é a largura em milímetros; 45 é o perfil; R é a construção radial; 17 é o aro em polegadas; 91 é o índice de carga (615 kg por pneu); e W é o índice de velocidade (270 km/h) — letras altas como W e Y são comuns nas medidas esportivas. Confira também o DOT (semana e ano de fabricação), o TWI e, nos pneus assimétricos, o lado externo (outside); nos direcionais, a seta de rotação.",
+        "Medida igual não é pneu igual: dentro do mesmo 225/45 R17 existem linhas de turismo, esportivas e de alta performance, com compostos e desenhos diferentes. A escolha deve seguir o uso real do carro e os índices de fábrica — nunca apenas o aro."
+      ],
+      "callout": {
+        "type": "warning",
+        "title": "Bolha em perfil baixo aparece rápido",
+        "text": "Impacto que num perfil alto seria absorvido, no perfil baixo pode romper as lonas da lateral e formar a bolha — que não tem conserto e pede troca do pneu. Depois de um impacto forte, mesmo sem furo, confira a lateral interna e externa e o balanceamento."
+      }
+    },
+    {
+      "title": "O que conferir na hora de trocar os pneus aro 17",
+      "level": "h2",
+      "paragraphs": [
+        "A troca de aro 17 pede montagem anti-risco de verdade: rodas grandes e diamantadas riscam fácil em equipamento ou técnica inadequados. O serviço completo inclui DOT recente, válvulas novas, balanceamento computadorizado e alinhamento 3D na sequência. Aproveite para inspecionar as rodas (empeno e trinca aparecem no balanceamento) e a suspensão, cujo desgaste se reflete direto no padrão do pneu que saiu.",
+        "Sobre o estepe: em muitos carros de aro 17 ele é temporário, mais fino, feito só para chegar à loja com velocidade reduzida. Saiba qual é o do seu carro antes da emergência — e mantenha a calibragem dele em dia."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu aro 16: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-16-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros continua: o guia do aro 16"
+        },
+        {
+          "text": "Trocar dois ou quatro pneus? Onde colocar os novos",
+          "url": "/blog/trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+          "description": "A regra do eixo traseiro explicada"
+        }
+      ]
+    },
+    {
+      "title": "Pneus aro 17 na Carplus, no Portão",
+      "level": "h2",
+      "paragraphs": [
+        "Para quem está no Portão, no Água Verde, no Santa Quitéria, no Fazendinha, no Capão Raso e nos bairros vizinhos, a Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, com pneus novos multimarcas nos aros 13 a 23 — incluindo as medidas mais comuns do aro 17 —, montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. No canal oficial Carplus Automotiva, no bloco de vídeo desta matéria, você vê o diagnóstico transparente da loja antes de qualquer troca.",
+        "Quer confirmar a medida certa para o seu carro? Chame no WhatsApp (41) 3082-7282 com o modelo e o ano do veículo — a equipe confere a medida original e os índices antes de indicar o pneu."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Quais são as medidas de pneu aro 17 mais comuns?",
+      "answer": "Nos carros de passeio e esportivos: 205/50 R17, 215/50 R17, 215/55 R17, 225/45 R17 e 225/50 R17. Nos SUVs: 225/55 R17, 225/60 R17 e 225/65 R17. A medida certa é a homologada para o seu modelo e versão, indicada no manual e na etiqueta da porta do motorista."
+    },
+    {
+      "question": "Pneu de perfil baixo fura e estraga mais fácil?",
+      "answer": "Ele é mais vulnerável a impactos: com menos altura de lateral, buracos e meio-fios transmitem mais força ao conjunto, e o risco de bolha na lateral, corte e roda empenada ou riscada aumenta. Calibragem em dia e atenção redobrada em ruas ruins reduzem bastante esse risco."
+    },
+    {
+      "question": "O que significa 225/45 R17 91W na lateral do pneu?",
+      "answer": "225 é a largura em milímetros; 45 é o perfil (a altura da lateral é 45% da largura); R é a construção radial; 17 é o aro em polegadas; 91 é o índice de carga (615 kg por pneu); e W é o índice de velocidade (270 km/h). Os índices instalados devem ser iguais ou superiores aos especificados pelo fabricante."
+    },
+    {
+      "question": "Posso trocar o aro 17 por um aro menor para ter mais conforto?",
+      "answer": "Trocar o conjunto roda + pneu muda diâmetro externo, leitura do velocímetro, comportamento do carro e pode esbarrar em freios e caixa de roda. Não é uma troca simples de pneu: só deve ser avaliada caso a caso, com cálculo de equivalência completo. Na prática, manter o conjunto original é o caminho seguro."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 17 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 17?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida original do seu carro e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 17 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-16-medidas-mais-comuns-como-escolher",
+    "pneu-aro-15-medidas-mais-comuns-como-escolher",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
 }
 ];
 
@@ -4948,6 +5219,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'pneu-aro-15-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'desgaste-pneus-carros-eletricos': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'como-escolher-pneus-carros-hibridos': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'pneu-aro-16-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'pneu-aro-17-medidas-mais-comuns-como-escolher': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'rodas-de-liga-leve-riscadas-na-troca-de-pneus': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'historia-dos-pneus-do-pneumatico-ao-radial': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
   'auto-center-em-curitiba-como-escolher-oficina-de-pneus-de-confianca': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
 };
 for (const post of BLOG_POSTS) {
@@ -4993,6 +5268,13 @@ for (const post of BLOG_POSTS) {
   if (post.slug === 'desgaste-pneus-carros-eletricos' || post.slug === 'como-escolher-pneus-carros-hibridos' || post.slug === 'ruido-vibracao-pneus-carro-eletrico' || post.slug === 'bolha-furo-desgaste-pneu-eletrico-hibrido') {
     post.updatedDate = '21 de dezembro de 2026';
     post.updatedIso = '2026-12-21';
+  }
+}
+
+for (const post of BLOG_POSTS) {
+  if (post.slug === 'rodas-de-liga-leve-riscadas-na-troca-de-pneus' || post.slug === 'historia-dos-pneus-do-pneumatico-ao-radial') {
+    post.updatedDate = '23 de dezembro de 2026';
+    post.updatedIso = '2026-12-23';
   }
 }
 
