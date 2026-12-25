@@ -5182,6 +5182,302 @@ export const BLOG_POSTS: BlogPost[] = [
     "pneu-aro-15-medidas-mais-comuns-como-escolher",
     "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
   ]
+},
+{
+  "id": "pneu-aro-14-medidas-como-escolher",
+  "slug": "pneu-aro-14-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 14: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 14 em Curitiba: as medidas mais comuns dos compactos, como ler a lateral e o que conferir antes de trocar",
+  "category": "Pneus",
+  "summary": "175/65 R14, 185/60 R14, 185/65 R14, 175/70 R14: o aro 14 equipa alguns dos carros mais vendidos do Brasil, de Gol e Uno a HB20 e Onix Joy. Veja as medidas mais comuns, o que muda entre elas e por que a medida original do carro manda na escolha.",
+  "metaTitle": "Pneu Aro 14: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 14: medidas mais comuns (175/65 R14, 185/65 R14 e outras), como ler a lateral, índices de carga e velocidade e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "25 de dezembro de 2026",
+  "publishedIso": "2026-12-25",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-14-carplus.svg",
+  "imageAlt": "Técnico segurando pneu aro 14 novo ao lado de hatch compacto prata no elevador de auto center, com prateleiras de pneus ao fundo",
+  "imageCaption": "Imagem ilustrativa de pneu aro 14 novo em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "A medida dos compactos",
+    "175/65 R14 é a mais comum",
+    "Medida original manda"
+  ],
+  "intro": "Se o seu carro é um compacto brasileiro dos últimos vinte anos, há uma chance grande de ele rodar com pneu aro 14. Gol, Uno, Palio, Fox, Celta, Ka, HB20, Onix Joy, Sandero, Logan, Etios e Mobi usam ou usaram o aro 14 em várias versões — é o aro da frota que move Curitiba todos os dias, do trabalho ao aplicativo. Mas aro é só metade da medida: a largura e o perfil mudam de um modelo para outro, e é a medida completa, gravada na lateral do pneu, que define conforto, consumo, estabilidade e até a leitura do velocímetro. Este guia reúne as medidas de aro 14 mais comuns no Brasil, explica como ler cada número e mostra o que conferir antes de trocar.",
+  "sections": [
+    {
+      "title": "As medidas de aro 14 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "A medida de aro 14 mais difundida do país é a 175/65 R14, padrão de gerações de Gol, Fox, Uno, Palio, HB20 e Ka. Ao redor dela aparecem a 185/65 R14, um pouco mais larga e alta, comum em Sandero, Logan e versões mais equipadas dos compactos; a 185/60 R14, de perfil mais baixo, usada em versões de apelo esportivo; e as medidas de perfil 70 — 175/70 R14 e 185/70 R14 —, frequentes em carros que priorizam conforto e em utilitários leves derivados dos compactos.",
+        "Cada modelo e versão tem a medida homologada de fábrica, indicada no manual, na etiqueta da porta do motorista ou da tampa do combustível e na lateral do pneu atual. É essa medida que orienta a troca: dois compactos do mesmo tamanho podem sair de fábrica com medidas diferentes."
+      ],
+      "listItems": [
+        "175/65 R14 — a mais comum: Gol, Fox, Uno, Palio, HB20, Ka",
+        "185/65 R14 — Sandero, Logan e versões mais equipadas",
+        "185/60 R14 — perfil mais baixo, versões de apelo esportivo",
+        "175/70 R14 e 185/70 R14 — perfil alto, foco em conforto",
+        "Confira sempre a etiqueta da porta e o manual do seu carro"
+      ]
+    },
+    {
+      "title": "Como ler a medida na lateral do pneu",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 175/65 R14, o 175 é a largura do pneu em milímetros; o 65 é o perfil — a altura da lateral equivale a 65% da largura; o R indica construção radial; e o 14 é o diâmetro da roda em polegadas. Logo depois vêm o índice de carga (um número, como 82 ou 86) e o índice de velocidade (uma letra, como T ou H), que indicam quanto peso cada pneu suporta e a velocidade máxima para a qual ele foi projetado.",
+        "Trocar a medida sem critério muda o diâmetro externo do conjunto. Pneu mais alto ou mais baixo que o original altera a leitura do velocímetro e do hodômetro, o comportamento em curvas e pode encostar na caixa de roda. Equivalências existem, mas precisam respeitar uma margem pequena de diâmetro e os índices de carga e velocidade originais — por isso a troca de medida deve ser avaliada caso a caso, nunca no chute."
+      ],
+      "internalLinks": [
+        {
+          "text": "DOT do pneu: validade e como ler a data de fabricação",
+          "url": "/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao",
+          "description": "A outra inscrição da lateral que você precisa conferir"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa para a medida do seu carro"
+        }
+      ]
+    },
+    {
+      "title": "Índice de carga e de velocidade: não aceite menos que o original",
+      "level": "h2",
+      "paragraphs": [
+        "Compactos parecem leves, mas rodam com família, bagagem e, cada vez mais, com o peso extra do trabalho por aplicativo. O índice de carga gravado na lateral diz o peso máximo que cada pneu suporta; montar um pneu com índice menor que o especificado pela montadora é abrir mão de margem de segurança justamente nas situações de maior exigência — frenagem, curva e buraco.",
+        "O mesmo vale para o índice de velocidade: ele precisa ser igual ou maior que o original. Na troca, confira os dois índices no pneu novo e compare com o que está no carro hoje e com o manual. É uma conferência de dez segundos que evita um erro que dura a vida inteira do pneu."
+      ]
+    },
+    {
+      "title": "Aro 14, conforto e as ruas de Curitiba",
+      "level": "h2",
+      "paragraphs": [
+        "O perfil mais alto das medidas de aro 14 é um aliado nas ruas de Curitiba: a lateral mais generosa absorve melhor valetas, emendas de asfalto e os buracos que aparecem depois das chuvas de verão. Em compensação, medidas de perfil 60 pedem calibragem ainda mais disciplinada — lateral baixa com pressão baixa é a receita da bolha no primeiro buraco.",
+        "Seja qual for a medida, o conjunto só entrega o que promete com a manutenção em dia: calibragem quinzenal a frio, rodízio nos intervalos recomendados, balanceamento a cada troca e alinhamento sempre que o carro puxar para um lado ou o desgaste aparecer irregular."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para chuva: aquaplanagem e como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco e pressão certos para os dias de chuva em Curitiba"
+        },
+        {
+          "text": "Rodízio de pneus: de quantos em quantos km fazer",
+          "url": "/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+          "description": "Como igualar o desgaste dos quatro pneus"
+        }
+      ]
+    },
+    {
+      "title": "Trocar dois ou quatro? E onde entram os novos",
+      "level": "h2",
+      "paragraphs": [
+        "Nos compactos de tração dianteira — praticamente todos os que usam aro 14 — os pneus da frente trabalham em dobro: tracionam, esterçam e freiam mais. Quando só dois pneus estão gastos, a troca do par é aceitável, desde que os novos sejam da mesma medida e de desenho equivalente, e que entrem no eixo traseiro, com os melhores usados passando para a frente. Essa ordem preserva a estabilidade traseira em frenagens e curvas molhadas.",
+        "Quando os quatro estão próximos do limite (sulco em 1,6 mm, o mínimo legal indicado pelo TWI), a troca do jogo completo devolve o comportamento original do carro e permite rodízio regular desde o primeiro dia. Na Carplus, a troca inclui montagem anti-risco, válvulas novas, balanceamento computadorizado e a conferência do alinhamento 3D a laser."
+      ],
+      "internalLinks": [
+        {
+          "text": "Trocar dois ou quatro pneus: onde colocar os novos",
+          "url": "/blog/trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+          "description": "A regra do eixo traseiro explicada em detalhes"
+        },
+        {
+          "text": "Pneu aro 15: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-15-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros continua: o guia do aro 15"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a medida de pneu aro 14 mais comum?",
+      "answer": "A 175/65 R14, usada em gerações de Gol, Fox, Uno, Palio, HB20 e Ford Ka. Também são frequentes 185/65 R14, 185/60 R14, 175/70 R14 e 185/70 R14. A medida certa do seu carro está na etiqueta da porta do motorista, no manual e na lateral do pneu atual."
+    },
+    {
+      "question": "Posso trocar a medida do pneu aro 14 por outra?",
+      "answer": "Só com equivalência calculada: o diâmetro externo precisa ficar dentro de uma margem pequena do original e os índices de carga e velocidade não podem ser menores. Medida errada altera velocímetro, comportamento do carro e pode raspar na caixa de roda. Na dúvida, mantenha a medida de fábrica."
+    },
+    {
+      "question": "Pneu aro 14 é mais confortável que aro 15 ou 16?",
+      "answer": "Em geral, sim: as medidas de aro 14 costumam ter perfil mais alto, e a lateral mais generosa absorve melhor buracos e emendas do asfalto. A contrapartida é uma resposta um pouco menos direta em curvas — um equilíbrio que combina com o uso urbano dos compactos."
+    },
+    {
+      "question": "De quantos em quantos km devo fazer o rodízio nos pneus aro 14?",
+      "answer": "A recomendação usual é a cada 8.000 a 10.000 km, ou a cada seis meses, o que vier primeiro, sempre com calibragem e inspeção visual. Em carros de tração dianteira, o rodízio regular iguala o desgaste entre os eixos e prolonga a vida do jogo."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 14 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 14?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida original do seu carro e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 14 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-15-medidas-mais-comuns-como-escolher",
+    "pneu-aro-13-medidas-mais-comuns-como-escolher",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
+}
+,
+{
+  "id": "pneu-aro-13-medidas-como-escolher",
+  "slug": "pneu-aro-13-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 13: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 13 em Curitiba: as medidas mais comuns dos compactos econômicos, por que ele ainda roda tanto e o que conferir antes de trocar",
+  "category": "Pneus",
+  "summary": "165/70 R13 e 175/70 R13 equipam Uno, Celta, Gol G3 e G4, Classic e Ka antigo — uma frota enorme que segue rodando em Curitiba. Veja as medidas mais comuns do aro 13, os cuidados com disponibilidade e índices e quando vale manter a medida original.",
+  "metaTitle": "Pneu Aro 13: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 13: medidas mais comuns (175/70 R13, 165/70 R13), carros que usam, índices de carga e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "25 de dezembro de 2026",
+  "publishedIso": "2026-12-25",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-13-carplus.svg",
+  "imageAlt": "Pilha de pneus aro 13 novos ao lado de hatch compacto branco em auto center, com técnico inspecionando o carro",
+  "imageCaption": "Imagem ilustrativa de pneus aro 13 novos em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "O clássico dos econômicos",
+    "175/70 R13 é a mais comum",
+    "Frota que segue rodando"
+  ],
+  "intro": "O aro 13 saiu das linhas de montagem dos carros zero há anos, mas não saiu das ruas. Uno, Celta, Gol G3 e G4, Corsa e Classic, Palio Young e o primeiro Ford Ka formam uma frota gigantesca de compactos econômicos que continua trabalhando em Curitiba — muitos como carro de família, de entrega e de aplicativo. Para essa frota, o pneu aro 13 segue sendo item de primeira necessidade, e a troca pede os mesmos cuidados de qualquer aro: medida completa correta, índices respeitados e atenção redobrada ao estado geral, porque são carros com mais idade e quilometragem. Este guia reúne as medidas de aro 13 mais comuns, explica o que muda entre elas e o que conferir antes de trocar.",
+  "sections": [
+    {
+      "title": "As medidas de aro 13 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "A medida de aro 13 mais difundida do país é a 175/70 R13, padrão de Uno, Celta, Classic, Corsa e de boa parte dos compactos dos anos 1990 e 2000. Ao lado dela aparece a 165/70 R13, um pouco mais estreita, comum em versões básicas do Gol G3/G4 e do Ka antigo, e medidas de perfil mais baixo ou mais alto em aplicações pontuais, como a 185/70 R13 em alguns sedãs compactos da época.",
+        "Como em todo aro, vale a medida homologada do carro: manual, etiqueta da porta ou da tampa do combustível e a lateral do pneu atual. Em carros mais antigos, é comum encontrar medidas trocadas ao longo da vida por donos anteriores — conferir a etiqueta é o jeito de voltar ao conjunto que a montadora projetou."
+      ],
+      "listItems": [
+        "175/70 R13 — a mais comum: Uno, Celta, Classic, Corsa, Palio",
+        "165/70 R13 — Gol G3/G4 e Ka antigo nas versões básicas",
+        "185/70 R13 — menos comum, em sedãs compactos da época",
+        "Confira a etiqueta da porta: donos anteriores podem ter mudado a medida"
+      ]
+    },
+    {
+      "title": "Como ler a medida e os índices na lateral",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 175/70 R13, o 175 é a largura em milímetros; o 70 é o perfil — a altura da lateral equivale a 70% da largura; o R indica construção radial; e o 13 é o diâmetro da roda em polegadas. Depois vêm o índice de carga (número) e o de velocidade (letra), que precisam ser iguais ou maiores que os originais do carro.",
+        "O perfil 70, alto, é parte do conforto desses compactos: com pouca eletrônica e suspensão simples, é a lateral do pneu que absorve boa parte das imperfeições do caminho. Reduzir o perfil para 'modernizar' o visual costuma piorar o conforto e deixar a roda mais exposta a buracos, sem ganho prático no uso diário."
+      ],
+      "internalLinks": [
+        {
+          "text": "DOT do pneu: validade e como ler a data de fabricação",
+          "url": "/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao",
+          "description": "Em carro mais antigo, confira também a idade do pneu"
+        },
+        {
+          "text": "Desgaste irregular dos pneus: o que cada padrão revela",
+          "url": "/blog/desgaste-irregular-dos-pneus-o-que-cada-padrao-revela",
+          "description": "O pneu velho conta o que a suspensão precisa"
+        }
+      ]
+    },
+    {
+      "title": "Disponibilidade: por que vale planejar a troca",
+      "level": "h2",
+      "paragraphs": [
+        "Com a migração dos carros novos para aros maiores, a oferta de aro 13 ficou mais enxuta: nem toda medida está disponível em todas as marcas e linhas, e a reposição pode depender de encomenda em alguns casos. Isso não significa aceitar qualquer coisa: o caminho é consultar a disponibilidade com antecedência, comparar as opções dentro da medida e dos índices corretos e programar a troca antes de o pneu chegar ao limite.",
+        "Planejar também evita a troca emergencial — aquela em que o carro já está com o pneu no TWI, a bolha apareceu ou o estepe virou pneu de uso. Quem roda com carro de aro 13 ganha mantendo um jogo em bom estado e o estepe sempre calibrado e dentro da validade."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu furado: o que fazer, estepe e conserto seguro",
+          "url": "/blog/pneu-furado-o-que-fazer-estepe-conserto-seguro",
+          "description": "Estepe em dia é parte do plano, não improviso"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "Pressão certa prolonga a vida do pneu"
+        }
+      ]
+    },
+    {
+      "title": "Carro mais antigo pede inspeção completa na troca",
+      "level": "h2",
+      "paragraphs": [
+        "A troca de pneus é o melhor momento para olhar o conjunto que trabalha com eles. Em compactos com mais de dez anos de uso, buchas de suspensão ressecadas, amortecedores cansados e folgas de direção são frequentes — e são eles que devoram pneu novo em poucos meses quando passam despercebidos. Um desgaste irregular no pneu que saiu é o primeiro sinal.",
+        "Por isso, na troca vale pedir a inspeção da suspensão, o balanceamento computadorizado das rodas e o alinhamento 3D. É a combinação que faz o jogo novo durar o que deveria durar, em vez de repetir o desgaste do jogo anterior."
+      ],
+      "internalLinks": [
+        {
+          "text": "Amortecedores: quando trocar e sinais de desgaste",
+          "url": "/blog/amortecedores-quando-trocar-sinais-de-desgaste",
+          "description": "Os sinais que aparecem junto com o desgaste do pneu"
+        },
+        {
+          "text": "Sinais de problemas na suspensão: o guia do blog",
+          "url": "/blog/sinais-problemas-suspensao",
+          "description": "Barulhos e comportamentos que pedem inspeção"
+        }
+      ]
+    },
+    {
+      "title": "Manter o aro 13 original ou mudar de medida?",
+      "level": "h2",
+      "paragraphs": [
+        "Para o uso real desses carros — cidade, trabalho, viagens curtas — manter a medida original de aro 13 é quase sempre a melhor decisão: preserva conforto, velocímetro, consumo e o comportamento que a montadora calibrou. Mudanças de medida só fazem sentido com equivalência de diâmetro externo calculada e índices iguais ou maiores, avaliadas caso a caso.",
+        "O que não vale é misturar medidas diferentes no mesmo eixo ou rodar com índices abaixo do especificado para economizar. Na Carplus, a troca de aro 13 inclui montagem anti-risco, válvulas novas, balanceamento computadorizado e a conferência do alinhamento — o pacote que o carro mais rodado mais precisa."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu aro 14: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-14-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros continua: o guia do aro 14"
+        },
+        {
+          "text": "Pneus em Curitiba: guia completo para comprar com instalação",
+          "url": "/blog/pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao",
+          "description": "O guia completo de compra de pneus na cidade"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a medida de pneu aro 13 mais comum?",
+      "answer": "A 175/70 R13, usada em Uno, Celta, Classic, Corsa e Palio. A 165/70 R13 aparece em versões básicas do Gol G3/G4 e do Ka antigo. A medida certa do seu carro está na etiqueta da porta, no manual e na lateral do pneu atual."
+    },
+    {
+      "question": "Pneu aro 13 ainda é fabricado?",
+      "answer": "Sim. A oferta é menor do que a dos aros maiores, porque os carros zero migraram de tamanho, mas as principais medidas de aro 13 seguem em produção para atender a frota enorme de compactos que continua rodando. Em alguns casos a reposição pode depender de encomenda — vale consultar com antecedência."
+    },
+    {
+      "question": "Posso colocar pneu aro 14 no lugar do aro 13?",
+      "answer": "Não é só trocar o pneu: aro é o diâmetro da roda, então mudar de 13 para 14 exige trocar também as rodas e recalcular a equivalência do conjunto (diâmetro externo e índices). Para o uso diário, manter o conjunto original é o caminho seguro; qualquer mudança deve ser avaliada caso a caso."
+    },
+    {
+      "question": "Carro com aro 13 precisa de alinhamento e balanceamento na troca?",
+      "answer": "Sim, como qualquer carro — e, por ser geralmente um carro mais rodado, a inspeção é ainda mais importante: suspensão e amortecedores cansados desgastam o pneu novo rapidamente. Balanceamento a cada troca e alinhamento conferido fazem o jogo novo durar."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 13 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 13?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida original do seu carro e agende a troca com balanceamento, alinhamento e inspeção da suspensão.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 13 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-14-medidas-mais-comuns-como-escolher",
+    "pneu-aro-15-medidas-mais-comuns-como-escolher",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
 }
 ];
 
@@ -5189,6 +5485,10 @@ export const BLOG_POSTS: BlogPost[] = [
 // Vídeos reais do canal oficial Carplus Automotiva (youtube.com/@Carplus-automotiva),
 // incorporados nas matérias tematicamente relacionadas (embed no prerender + VideoObject).
 const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
+  'pneu-aro-14-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'pneu-aro-13-medidas-mais-comuns-como-escolher': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'como-escolher-rodas-carro': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'quando-trocar-oleo-carro': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
   'calibragem-de-pneus-pressao-correta-quando-calibrar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'dot-do-pneu-validade-como-ler-data-de-fabricacao': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
@@ -5275,6 +5575,13 @@ for (const post of BLOG_POSTS) {
   if (post.slug === 'rodas-de-liga-leve-riscadas-na-troca-de-pneus' || post.slug === 'historia-dos-pneus-do-pneumatico-ao-radial') {
     post.updatedDate = '23 de dezembro de 2026';
     post.updatedIso = '2026-12-23';
+  }
+}
+
+for (const post of BLOG_POSTS) {
+  if (post.slug === 'como-escolher-rodas-carro' || post.slug === 'quando-trocar-oleo-carro') {
+    post.updatedDate = '25 de dezembro de 2026';
+    post.updatedIso = '2026-12-25';
   }
 }
 
