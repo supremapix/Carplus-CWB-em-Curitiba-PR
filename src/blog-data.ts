@@ -5478,6 +5478,313 @@ export const BLOG_POSTS: BlogPost[] = [
     "pneu-aro-15-medidas-mais-comuns-como-escolher",
     "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
   ]
+},
+{
+  "id": "pneu-aro-18-medidas-como-escolher",
+  "slug": "pneu-aro-18-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 18: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 18 em Curitiba: as medidas mais comuns de SUVs e sedãs médios, perfil baixo e o que conferir antes de trocar",
+  "category": "Pneus",
+  "summary": "225/55 R18, 235/55 R18, 225/45 R18, 235/45 R18: o aro 18 equipa SUVs médios, sedãs e picapes intermediárias. Veja as medidas mais comuns, o que o perfil baixo muda no conforto e nos cuidados, e por que índice XL e de carga importam nesse aro.",
+  "metaTitle": "Pneu Aro 18: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 18: medidas mais comuns (225/55 R18, 235/55 R18 e outras), perfil baixo, índice XL e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "27 de dezembro de 2026",
+  "publishedIso": "2026-12-27",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-18-carplus.svg",
+  "imageAlt": "Técnico segurando pneu aro 18 novo de perfil baixo ao lado de SUV médio prata no elevador de auto center, com prateleiras de pneus ao fundo",
+  "imageCaption": "Imagem ilustrativa de pneu aro 18 novo em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "O aro dos SUVs médios",
+    "Perfil baixo pede cuidado",
+    "Índice XL importa"
+  ],
+  "intro": "O aro 18 virou o tamanho de equilíbrio dos carros médios brasileiros: está nos SUVs mais vendidos do país, nos sedãs médios e nas versões intermediárias das picapes. Compass, T-Cross nas versões de topo, Corolla Cross, HR-V, Creta, Toro e os sedãs Corolla e Civic rodam ou rodaram com aro 18 — um conjunto que entrega visual esportivo e resposta mais direta, mas que também pede mais atenção: perfil mais baixo significa lateral menor para absorver buraco, e o peso desses carros exige índice de carga respeitado à risca. Este guia reúne as medidas de aro 18 mais comuns, explica o que muda entre SUV e sedã nesse aro e mostra o que conferir antes de trocar.",
+  "sections": [
+    {
+      "title": "As medidas de aro 18 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "Nos SUVs médios, as medidas dominantes são a 225/55 R18 e a 235/55 R18, de perfil mais alto, pensadas para conciliar conforto e capacidade de carga. Nos sedãs médios e nas versões esportivas, aparecem a 225/45 R18 e a 235/45 R18, de perfil baixo, com resposta de direção mais direta. Há ainda medidas como 215/55 R18 e 235/50 R18 em aplicações específicas de cada montadora.",
+        "Como em todo aro, manda a medida homologada do carro: manual, etiqueta da porta do motorista ou da tampa do combustível e a lateral do pneu atual. Dois SUVs do mesmo porte podem sair de fábrica com larguras e perfis diferentes — e é a medida de fábrica que preserva velocímetro, comportamento e folgas da caixa de roda."
+      ],
+      "listItems": [
+        "225/55 R18 e 235/55 R18 — SUVs médios, perfil mais alto",
+        "225/45 R18 e 235/45 R18 — sedãs médios, perfil baixo",
+        "215/55 R18 e 235/50 R18 — aplicações específicas",
+        "Confira sempre a etiqueta da porta e o manual do seu carro"
+      ]
+    },
+    {
+      "title": "Como ler a medida na lateral do pneu",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 225/55 R18, o 225 é a largura em milímetros; o 55 é o perfil — a altura da lateral equivale a 55% da largura; o R indica construção radial; e o 18 é o diâmetro da roda em polegadas. Depois vêm o índice de carga (número) e o de velocidade (letra). Em SUVs, é comum a marcação XL (extra load), que indica estrutura reforçada para suportar mais carga na mesma pressão máxima — quando o pneu original é XL, o substituto também deve ser.",
+        "Trocar a medida sem equivalência calculada altera o diâmetro externo do conjunto: muda a leitura do velocímetro e do hodômetro, o comportamento em curvas e pode fazer o pneu encostar na caixa de roda. Equivalência existe, mas é conta técnica, caso a caso."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu aro 17: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-17-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros: o guia do aro 17"
+        },
+        {
+          "text": "DOT do pneu: validade e como ler a data de fabricação",
+          "url": "/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao",
+          "description": "A outra inscrição da lateral que você precisa conferir"
+        }
+      ]
+    },
+    {
+      "title": "Perfil baixo: resposta melhor, cuidado maior",
+      "level": "h2",
+      "paragraphs": [
+        "A lateral menor do perfil 45 ou 50 transmite as respostas da direção com menos atraso — o carro muda de direção de forma mais direta e rola menos em curva. A contrapartida é física: com menos borracha e menos ar entre a roda e o asfalto, o impacto de buracos, valetas e emendas chega mais forte ao conjunto. Calibragem abaixo do recomendado nesse cenário é a receita clássica da bolha na lateral e da roda empenada.",
+        "Em Curitiba, onde o verão traz chuvas fortes e buracos novos a cada semana, quem roda de aro 18 com perfil baixo ganha com três hábitos: calibragem quinzenal rigorosa a frio, atenção redobrada a buracos em vias alagadas (a água esconde a profundidade) e inspeção da lateral a cada rodízio."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para chuva: aquaplanagem e como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco e pressão certos para os dias de chuva em Curitiba"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa para a medida do seu carro"
+        }
+      ]
+    },
+    {
+      "title": "SUV pesa mais: carga, XL e desgaste",
+      "level": "h2",
+      "paragraphs": [
+        "SUVs médios pesam facilmente 300 a 500 kg a mais que um hatch — e esse peso trabalha sobre os pneus o tempo todo: acelera o desgaste dos ombros em curvas, exige mais dos freios e cobra o índice de carga correto. Montar pneu com índice menor que o especificado, ou sem o reforço XL quando o original o tem, é retirar margem de segurança justamente do carro que mais carrega família e bagagem.",
+        "O desgaste também pede rodízio disciplinado: em SUVs de tração dianteira ou sob demanda, os pneus da frente gastam mais rápido. Rodízio a cada 8.000 a 10.000 km, balanceamento computadorizado e alinhamento 3D conferido mantêm o jogo equilibrado até o fim da vida útil."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para SUV e caminhonete: HT, AT e índice de carga",
+          "url": "/blog/pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+          "description": "Desenho e carga certos para utilitários"
+        },
+        {
+          "text": "Rodízio de pneus: de quantos em quantos km fazer",
+          "url": "/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+          "description": "Como igualar o desgaste dos quatro pneus"
+        }
+      ]
+    },
+    {
+      "title": "Troca na prática: montagem, válvula e geometria",
+      "level": "h2",
+      "paragraphs": [
+        "Rodas de aro 18 costumam ser de liga leve, muitas diamantadas — a montagem pede desmontadora com proteção anti-risco para não marcar a roda na troca. Válvulas novas a cada troca (em carros com TPMS, com a conferência do sensor), balanceamento computadorizado e a verificação do alinhamento 3D completam o serviço que faz o pneu novo render o que promete.",
+        "Na Carplus, a troca de aro 18 inclui montagem anti-risco, válvulas novas, balanceamento computadorizado e a conferência do alinhamento 3D a laser, com a inspeção visual da suspensão — o conjunto que SUVs e sedãs médios precisam para sair da loja prontos."
+      ],
+      "internalLinks": [
+        {
+          "text": "Rodas de liga leve riscadas na troca de pneus: como evitar",
+          "url": "/blog/rodas-de-liga-leve-riscadas-na-troca-de-pneus",
+          "description": "Montagem anti-risco protege a roda diamantada"
+        },
+        {
+          "text": "Trocar dois ou quatro pneus: onde colocar os novos",
+          "url": "/blog/trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+          "description": "A regra do eixo traseiro explicada em detalhes"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a medida de pneu aro 18 mais comum?",
+      "answer": "Nos SUVs médios, 225/55 R18 e 235/55 R18; nos sedãs médios, 225/45 R18 e 235/45 R18. A medida certa do seu carro está na etiqueta da porta do motorista, no manual e na lateral do pneu atual."
+    },
+    {
+      "question": "O que significa XL no pneu aro 18?",
+      "answer": "XL (extra load) indica estrutura reforçada, capaz de suportar mais carga. É comum nos pneus originais de SUVs. Se o pneu de fábrica é XL, o substituto também deve ser XL e manter índice de carga igual ou maior que o original."
+    },
+    {
+      "question": "Pneu de perfil baixo estraga mais fácil em buraco?",
+      "answer": "A lateral menor absorve menos o impacto, então o risco de bolha na lateral e de dano à roda é maior — principalmente com a calibragem abaixo do recomendado. Pressão correta conferida a frio a cada 15 dias é a principal proteção."
+    },
+    {
+      "question": "Posso trocar a medida do pneu aro 18 por uma mais larga?",
+      "answer": "Só com equivalência calculada: diâmetro externo dentro de uma margem pequena do original, índices de carga e velocidade iguais ou maiores e folga garantida na caixa de roda. Sem essa conta, a troca altera velocímetro e comportamento do carro."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 18 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco, válvulas novas, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 18?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida original do seu carro e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 18 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-17-medidas-mais-comuns-como-escolher",
+    "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
+}
+,
+{
+  "id": "estepe-temporario-limites-cuidados",
+  "slug": "estepe-temporario-quanto-rodar-limites-e-cuidados",
+  "title": "Estepe temporário: quanto rodar, limites de velocidade e cuidados",
+  "h1": "Estepe temporário em Curitiba: quanto você pode rodar com o estepe fino, qual o limite de velocidade e os cuidados que quase ninguém confere",
+  "category": "Pneus",
+  "summary": "O estepe temporário (o pneu fino do porta-malas) foi feito para tirar você do sufoco, não para virar pneu de uso: limite típico de 80 km/h, distância curta e calibragem bem mais alta. Veja os limites, a pressão correta e por que conferir o estepe a cada revisão evita o segundo sufoco.",
+  "metaTitle": "Estepe Temporário: Quanto Rodar e Limites | Carplus",
+  "metaDescription": "Estepe temporário: limite de velocidade, quantos km rodar, pressão correta (bem mais alta) e cuidados, com troca e conserto na Carplus em Curitiba, no Portão.",
+  "publishedDate": "27 de dezembro de 2026",
+  "publishedIso": "2026-12-27",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/estepe-temporario-carplus.svg",
+  "imageAlt": "Técnico conferindo estepe temporário fino no porta-malas de hatch branco em auto center, com pneus novos nas prateleiras ao fundo",
+  "imageCaption": "Imagem ilustrativa de estepe temporário conferido em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "É socorro, não pneu de uso",
+    "Limite típico: 80 km/h",
+    "Pressão bem mais alta"
+  ],
+  "intro": "Ele mora esquecido no fundo do porta-malas e só aparece no pior momento: o estepe temporário, aquele pneu visivelmente mais fino que os outros, com roda de aço simples e, muitas vezes, um adesivo amarelo de advertência. A função dele é uma só — permitir que você saia do local do furo e chegue a uma loja de pneus com segurança. Rodar com ele como se fosse um pneu normal é um erro comum e perigoso: o estepe temporário tem limite de velocidade, limite de distância e uma calibragem bem diferente da dos pneus de uso. Este guia explica os limites, os cuidados e o que conferir no estepe antes de precisar dele.",
+  "sections": [
+    {
+      "title": "O que é o estepe temporário e por que ele é fino",
+      "level": "h2",
+      "paragraphs": [
+        "O estepe temporário (medidas começando com a letra T, como T125/70 R16) é menor e mais leve que o pneu de uso para economizar espaço e peso no porta-malas — decisão de projeto das montadoras. A banda de rodagem é mais estreita, a estrutura é mais simples e a profundidade de sulco é menor: tudo nele foi dimensionado para um trajeto curto de emergência, não para a vida útil de um pneu comum.",
+        "Nem todo carro usa estepe temporário: alguns trazem estepe de medida igual à dos pneus de uso (full size) e outros, principalmente elétricos e híbridos, vêm sem estepe, com kit de reparo e compressor. Saber qual é o caso do seu carro — antes do furo — faz parte do plano."
+      ],
+      "listItems": [
+        "Medida começa com T (ex.: T125/70 R16) gravada na lateral",
+        "Mais fino e leve: economiza espaço e peso no porta-malas",
+        "Sulco e estrutura dimensionados para trajeto curto",
+        "Alguns carros têm estepe igual ao de uso; outros, só kit de reparo"
+      ]
+    },
+    {
+      "title": "Limites: velocidade, distância e comportamento do carro",
+      "level": "h2",
+      "paragraphs": [
+        "A regra gravada no adesivo e na lateral do estepe temporário é clara: velocidade máxima de 80 km/h — em alguns modelos, 50 mph, que é o mesmo limite. A distância recomendada é a menor possível até a loja de pneus; como referência prática, trajetos curtos, na casa das dezenas de quilômetros, e nunca uma viagem. Rodar além disso acelera o desgaste de um pneu que já nasceu com pouca borracha de sobra.",
+        "Com o estepe temporário montado, o carro se comporta diferente: a aderência daquele canto é menor, a frenagem fica desigual e assistências como ABS e controle de estabilidade trabalham fora da condição ideal. Por isso: direção suave, distância maior do carro da frente, nada de curva fechada em velocidade e, se possível, o estepe no eixo traseiro em carros de tração dianteira, seguindo o manual."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu furado: o que fazer, estepe e conserto seguro",
+          "url": "/blog/pneu-furado-o-que-fazer-estepe-conserto-seguro",
+          "description": "O passo a passo completo do momento do furo"
+        },
+        {
+          "text": "DOT do pneu: validade e como ler a data de fabricação",
+          "url": "/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao",
+          "description": "Estepe também envelhece: confira o DOT dele"
+        }
+      ]
+    },
+    {
+      "title": "A calibragem do estepe é outra — e quase sempre está errada",
+      "level": "h2",
+      "paragraphs": [
+        "Por ser estreito, o estepe temporário roda com pressão bem mais alta que a dos pneus de uso: valores na faixa de 60 psi (cerca de 4,2 bar) são comuns, conforme a medida e o carro — o número exato está na lateral do estepe, na etiqueta da porta e no manual. É essa pressão alta que permite ao pneu fino suportar o peso do carro.",
+        "O problema: estepe esquecido perde pressão ao longo dos meses, como qualquer pneu. Quem só descobre o estepe no dia do furo frequentemente o encontra murcho — e aí o socorro vira segundo problema. A conferência é simples: a cada revisão, a cada rodízio ou ao menos a cada dois meses, calibre o estepe na pressão dele e faça uma inspeção visual de borracha, válvula e roda."
+      ],
+      "internalLinks": [
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "Pressão certa de cada pneu, inclusive do estepe"
+        },
+        {
+          "text": "Válvula do pneu: quando trocar o bico e vazamento lento",
+          "url": "/blog/valvula-do-pneu-bico-quando-trocar-vazamento-lento",
+          "description": "A válvula velha é causa comum de estepe murcho"
+        }
+      ]
+    },
+    {
+      "title": "Estepe também envelhece — mesmo sem rodar",
+      "level": "h2",
+      "paragraphs": [
+        "Borracha envelhece pelo tempo, pelo calor do porta-malas e pelo ozônio, rodando ou não. Um estepe com dez anos de idade, mesmo com sulco aparentemente novo, já perdeu parte das propriedades elásticas do composto — e é justamente no momento de emergência que ele será exigido. Confira o DOT do estepe (semana e ano de fabricação gravados na lateral) na mesma inspeção da calibragem.",
+        "Rachaduras finas na lateral, ressecamento e válvula endurecida são sinais de que o estepe precisa ser substituído, não apenas calibrado. O custo de um estepe novo é pequeno perto do risco de ficar parado — ou rodar inseguro — na hora do sufoco."
+      ],
+      "internalLinks": [
+        {
+          "text": "Desgaste irregular dos pneus: o que cada padrão revela",
+          "url": "/blog/desgaste-irregular-dos-pneus-o-que-cada-padrao-revela",
+          "description": "Leitura visual que também vale para o estepe"
+        },
+        {
+          "text": "Pneu aro 13: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-13-medidas-mais-comuns-como-escolher",
+          "description": "Nos carros mais antigos, o estepe pede inspeção completa"
+        }
+      ]
+    },
+    {
+      "title": "Depois do socorro: conserto ou troca, sem enrolar",
+      "level": "h2",
+      "paragraphs": [
+        "Chegando à loja, o pneu furado passa pela avaliação que define o destino dele: furo na banda de rodagem, dentro dos limites de diâmetro e posição, costuma ter conserto seguro; dano na lateral, bolha ou rodagem murcha prolongada condenam o pneu. O que não se deve fazer é 'deixar o estepe mais uns dias' enquanto decide — cada dia com o temporário é um dia rodando fora da condição normal do carro.",
+        "Na Carplus, além do conserto ou da troca do pneu furado, a equipe confere e calibra o estepe na pressão correta antes de ele voltar ao porta-malas — para o próximo imprevisto (que a gente torce para não acontecer) encontrar tudo pronto."
+      ],
+      "internalLinks": [
+        {
+          "text": "Trocar dois ou quatro pneus: onde colocar os novos",
+          "url": "/blog/trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+          "description": "Quando o furo vira troca, a regra do eixo traseiro"
+        },
+        {
+          "text": "Revisão do carro antes de viajar: checklist completo",
+          "url": "/blog/revisao-carro-antes-de-viajar",
+          "description": "Estepe conferido é item de checklist de viagem"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Quantos quilômetros posso rodar com o estepe temporário?",
+      "answer": "O menor trajeto possível até uma loja de pneus — na prática, dezenas de quilômetros, não uma viagem. Ele foi dimensionado para o socorro, com sulco e estrutura reduzidos; rodar além disso desgasta rápido um pneu sem margem e mantém o carro fora da condição normal de segurança."
+    },
+    {
+      "question": "Qual é a velocidade máxima com o estepe temporário?",
+      "answer": "80 km/h, limite gravado no adesivo e na lateral do estepe (alguns indicam 50 mph, equivalente). Acima disso, aderência e frenagem daquele canto do carro ficam comprometidas."
+    },
+    {
+      "question": "Qual é a calibragem certa do estepe temporário?",
+      "answer": "Bem mais alta que a dos pneus de uso — valores em torno de 60 psi são comuns, conforme medida e modelo. O número exato está na lateral do estepe, na etiqueta da porta e no manual. Confira ao menos a cada dois meses: estepe esquecido perde pressão."
+    },
+    {
+      "question": "Estepe velho, mesmo sem uso, precisa trocar?",
+      "answer": "Sim, quando a borracha envelhece: confira o DOT (data de fabricação na lateral), rachaduras e ressecamento. Um estepe com muitos anos perde elasticidade mesmo sem rodar e pode falhar justamente na emergência."
+    },
+    {
+      "question": "Onde consertar o pneu furado e conferir o estepe em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba: avaliação do furo, conserto seguro quando cabível, troca com montagem anti-risco e conferência e calibragem do estepe. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Furou o pneu e está de estepe temporário?",
+  "ctaText": "Venha direto para a Carplus Pneus no Portão: avaliamos o pneu furado, fazemos o conserto seguro ou a troca e devolvemos seu estepe conferido e calibrado.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Furei um pneu e estou com o estepe temporário, preciso de avaliação.",
+  "relatedSlugs": [
+    "pneu-furado-o-que-fazer-estepe-conserto-seguro",
+    "calibragem-de-pneus-pressao-correta-quando-calibrar",
+    "pneu-aro-18-medidas-mais-comuns-como-escolher"
+  ]
 }
 ];
 
@@ -5489,6 +5796,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'pneu-aro-13-medidas-mais-comuns-como-escolher': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'como-escolher-rodas-carro': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'quando-trocar-oleo-carro': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
+  'pneu-aro-18-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'estepe-temporario-quanto-rodar-limites-e-cuidados': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
+  'pneus-para-carro-eletrico-em-curitiba': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'pneus-para-carro-eletrico-o-que-muda-quanto-duram-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'calibragem-de-pneus-pressao-correta-quando-calibrar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'dot-do-pneu-validade-como-ler-data-de-fabricacao': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
@@ -5582,6 +5893,13 @@ for (const post of BLOG_POSTS) {
   if (post.slug === 'como-escolher-rodas-carro' || post.slug === 'quando-trocar-oleo-carro') {
     post.updatedDate = '25 de dezembro de 2026';
     post.updatedIso = '2026-12-25';
+  }
+}
+
+for (const post of BLOG_POSTS) {
+  if (post.slug === 'pneus-para-carro-eletrico-em-curitiba' || post.slug === 'pneus-para-carro-eletrico-o-que-muda-quanto-duram-como-escolher') {
+    post.updatedDate = '27 de dezembro de 2026';
+    post.updatedIso = '2026-12-27';
   }
 }
 
