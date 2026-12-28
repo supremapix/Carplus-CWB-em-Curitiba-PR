@@ -5785,6 +5785,313 @@ export const BLOG_POSTS: BlogPost[] = [
     "calibragem-de-pneus-pressao-correta-quando-calibrar",
     "pneu-aro-18-medidas-mais-comuns-como-escolher"
   ]
+},
+{
+  "id": "pneu-aro-19-medidas-como-escolher",
+  "slug": "pneu-aro-19-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 19: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 19 em Curitiba: as medidas mais comuns de SUVs premium e esportivos, perfil baixo e o que conferir antes de trocar",
+  "category": "Pneus",
+  "summary": "235/55 R19, 255/50 R19, 235/45 R19, 245/40 R19: o aro 19 equipa SUVs premium, esportivos e versões de topo. Veja as medidas mais comuns, o que o perfil baixo muda no conforto e nos cuidados, e por que run flat e índice de velocidade importam nesse aro.",
+  "metaTitle": "Pneu Aro 19: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 19: medidas mais comuns (235/55 R19, 255/50 R19 e outras), perfil baixo, run flat e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "28 de dezembro de 2026",
+  "publishedIso": "2026-12-28",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-19-carplus.svg",
+  "imageAlt": "Técnico segurando pneu aro 19 novo de perfil baixo ao lado de SUV premium prata no elevador de auto center, com prateleiras de pneus ao fundo",
+  "imageCaption": "Imagem ilustrativa de pneu aro 19 novo em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "O aro dos premium",
+    "Perfil baixo pede cuidado",
+    "Run flat é comum aqui"
+  ],
+  "intro": "O aro 19 é o território dos carros premium e das versões de topo: SUVs como Tiggo 8, Commander, XC60, Evoque e as versões mais equipadas de Compass e Corolla Cross, além de esportivos e sedãs de luxo, rodam com esse diâmetro. É um aro de compromisso fino entre visual, resposta de direção e conforto — e de custo de reposição mais alto, o que torna a escolha certa ainda mais importante: medida homologada, índice de velocidade compatível com o carro e, em muitos casos, a tecnologia run flat de fábrica. Este guia reúne as medidas de aro 19 mais comuns, explica o que muda no uso diário e mostra o que conferir antes de trocar.",
+  "sections": [
+    {
+      "title": "As medidas de aro 19 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "Nos SUVs premium e de sete lugares, dominam a 235/55 R19 e a 255/50 R19, de perfil intermediário, que conciliam o peso desses carros com um mínimo de absorção. Nos sedãs e esportivos, aparecem a 235/45 R19 e a 245/40 R19, de perfil baixo, voltadas à resposta rápida de direção. Há ainda medidas como 225/55 R19 e 255/45 R19 em aplicações específicas de cada montadora.",
+        "Como em todo aro, manda a medida homologada do carro: manual, etiqueta da porta do motorista ou da tampa do combustível e a lateral do pneu atual. Em carros premium, é comum o jogo ser assimétrico — medidas diferentes na frente e atrás — e trocar os quatro pela mesma medida por conta própria desconfigura o projeto do carro."
+      ],
+      "listItems": [
+        "235/55 R19 e 255/50 R19 — SUVs premium e de 7 lugares",
+        "235/45 R19 e 245/40 R19 — sedãs e esportivos, perfil baixo",
+        "225/55 R19 e 255/45 R19 — aplicações específicas",
+        "Jogos assimétricos existem: confira eixo por eixo"
+      ]
+    },
+    {
+      "title": "Como ler a medida na lateral do pneu",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 235/55 R19, o 235 é a largura em milímetros; o 55 é o perfil — a altura da lateral equivale a 55% da largura; o R indica construção radial; e o 19 é o diâmetro da roda em polegadas. Depois vêm o índice de carga (número) e o de velocidade (letra) — neste aro, índices de velocidade altos (V, W ou Y) são frequentes, porque os carros que o usam foram projetados para velocidades maiores.",
+        "Trocar por um pneu de índice de velocidade menor que o original reduz a margem para a qual o conjunto foi homologado. A regra segura é manter índices iguais ou maiores que os de fábrica e respeitar a marcação run flat quando o carro saiu com ela."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu aro 18: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-18-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros: o guia do aro 18"
+        },
+        {
+          "text": "Pneu run flat: o que é e quando vale a pena",
+          "url": "/blog/pneu-run-flat-o-que-e-quando-vale-a-pena",
+          "description": "A tecnologia comum nos carros de aro 19"
+        }
+      ]
+    },
+    {
+      "title": "Perfil baixo em aro 19: resposta e fragilidade",
+      "level": "h2",
+      "paragraphs": [
+        "Com perfil 40 ou 45, a lateral é curta: a direção responde com menos atraso e o carro rola menos em curva. A contrapartida é a mesma do aro 18, ampliada: menos borracha e menos ar entre a roda e o asfalto significam impacto mais direto em buracos, valetas e emendas — bolha na lateral e roda empenada ou trincada são os danos clássicos, principalmente com a calibragem abaixo do recomendado.",
+        "Em Curitiba, quem roda de aro 19 ganha com calibragem quinzenal rigorosa a frio, atenção redobrada em vias alagadas (a água esconde a profundidade do buraco) e inspeção da lateral interna e externa a cada rodízio — a bolha costuma nascer na face interna, invisível na olhada rápida."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para chuva: aquaplanagem e como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco e pressão certos para os dias de chuva em Curitiba"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa para a medida do seu carro"
+        }
+      ]
+    },
+    {
+      "title": "Run flat: quando o carro saiu com ele, mantenha",
+      "level": "h2",
+      "paragraphs": [
+        "Muitos carros de aro 19 saem de fábrica com pneus run flat e sem estepe: a lateral reforçada permite rodar por uma distância limitada, em velocidade reduzida, até um local seguro mesmo com o pneu vazio. Trocar um run flat por um pneu comum sem providenciar estepe ou kit de reparo deixa o carro sem plano B no primeiro furo.",
+        "A montagem do run flat também é específica: a lateral rígida exige desmontadora adequada e técnica para não danificar o talão nem a roda. É serviço para loja equipada — e o sensor de pressão (TPMS), presente nesses carros, precisa ser conferido e preservado na troca."
+      ],
+      "internalLinks": [
+        {
+          "text": "Estepe temporário: quanto rodar, limites e cuidados",
+          "url": "/blog/estepe-temporario-quanto-rodar-limites-e-cuidados",
+          "description": "Quem não tem run flat depende do estepe fino"
+        },
+        {
+          "text": "Luz de pressão do pneu no painel (TPMS): o que significa",
+          "url": "/blog/luz-pressao-pneu-painel-tpms-o-que-significa",
+          "description": "O sensor que acompanha os carros premium"
+        }
+      ]
+    },
+    {
+      "title": "Troca na prática: montagem, TPMS e geometria",
+      "level": "h2",
+      "paragraphs": [
+        "Rodas de aro 19 costumam ser de liga leve diamantadas ou pintadas em preto brilhante — a montagem pede desmontadora com proteção anti-risco. Válvulas e sensores de TPMS conferidos, balanceamento computadorizado (rodas grandes pedem balanceamento caprichado para não vibrar em estrada) e a verificação do alinhamento 3D completam o serviço.",
+        "Na Carplus, a troca de aro 19 inclui montagem anti-risco, conferência dos sensores de pressão, balanceamento computadorizado e alinhamento 3D a laser, com inspeção visual da suspensão — o conjunto que SUVs premium e esportivos precisam para sair da loja prontos."
+      ],
+      "internalLinks": [
+        {
+          "text": "Rodas de liga leve riscadas na troca de pneus: como evitar",
+          "url": "/blog/rodas-de-liga-leve-riscadas-na-troca-de-pneus",
+          "description": "Montagem anti-risco protege a roda diamantada"
+        },
+        {
+          "text": "Trocar dois ou quatro pneus: onde colocar os novos",
+          "url": "/blog/trocar-dois-ou-quatro-pneus-onde-colocar-os-novos",
+          "description": "A regra do eixo traseiro explicada em detalhes"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a medida de pneu aro 19 mais comum?",
+      "answer": "Nos SUVs premium, 235/55 R19 e 255/50 R19; nos sedãs e esportivos, 235/45 R19 e 245/40 R19. A medida certa do seu carro está na etiqueta da porta do motorista, no manual e na lateral do pneu atual — e pode ser diferente entre os eixos."
+    },
+    {
+      "question": "Posso trocar o pneu run flat por um comum no aro 19?",
+      "answer": "Tecnicamente é possível montar pneu comum na mesma medida, mas o carro que saiu com run flat geralmente não tem estepe. Sem providenciar estepe ou kit de reparo, você fica sem alternativa no primeiro furo. A troca também muda o comportamento da suspensão, calibrada para a lateral rígida do run flat."
+    },
+    {
+      "question": "Pneu aro 19 estraga mais fácil em buraco?",
+      "answer": "Nos perfis baixos (40 e 45), a lateral absorve menos o impacto e o risco de bolha e de dano à roda é maior — principalmente com a calibragem abaixo do recomendado. Pressão correta conferida a frio a cada 15 dias é a principal proteção."
+    },
+    {
+      "question": "O índice de velocidade importa na troca do aro 19?",
+      "answer": "Importa: carros que usam aro 19 costumam sair de fábrica com índices altos (V, W ou Y). Mantenha índice de velocidade e de carga iguais ou maiores que os originais; reduzir o índice é retirar margem de segurança do conjunto."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 19 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco, conferência do TPMS, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 19?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida original do seu carro — inclusive se é run flat — e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 19 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-18-medidas-mais-comuns-como-escolher",
+    "pneu-run-flat-o-que-e-quando-vale-a-pena",
+    "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga"
+  ]
+}
+,
+{
+  "id": "pneu-aro-20-medidas-como-escolher",
+  "slug": "pneu-aro-20-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 20: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 20 em Curitiba: as medidas mais comuns de SUVs grandes e esportivos, perfil ultrabaixo e os cuidados de quem roda no limite do visual",
+  "category": "Pneus",
+  "summary": "245/50 R20, 265/50 R20, 255/45 R20, 275/40 R20: o aro 20 equipa SUVs grandes, picapes de topo e esportivos. Veja as medidas mais comuns, o que o perfil ultrabaixo muda no uso diário e por que calibragem e montagem técnica são decisivas nesse aro.",
+  "metaTitle": "Pneu Aro 20: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 20: medidas mais comuns (245/50 R20, 265/50 R20 e outras), perfil ultrabaixo, cuidados e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "28 de dezembro de 2026",
+  "publishedIso": "2026-12-28",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-20-carplus.svg",
+  "imageAlt": "Pneu aro 20 novo de perfil ultrabaixo montado em roda de liga leve preta brilhante em primeiro plano, ao lado de sedã esportivo branco, com técnico conferindo outro pneu ao fundo em auto center",
+  "imageCaption": "Imagem ilustrativa de pneu aro 20 novo em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "O aro dos SUVs grandes",
+    "Perfil ultrabaixo",
+    "Calibragem é decisiva"
+  ],
+  "intro": "O aro 20 é o aro do visual máximo: está nos SUVs grandes e de sete lugares, nas picapes em suas versões de topo, nos utilitários premium e nos esportivos que tratam a roda como peça de design. SW4, Pajero, Trailblazer, as versões de topo de Hilux e Ranger e boa parte da linha premium alemã rodam ou rodaram com aro 20. O preço dessa presença é um pneu de perfil baixo ou intermediário, caro e sensível: qualquer descuido com calibragem ou com buraco cobra em bolha, roda danificada ou desgaste precoce. Este guia reúne as medidas de aro 20 mais comuns, explica as diferenças entre o aro 20 de SUV e o de esportivo e mostra o que conferir antes de trocar.",
+  "sections": [
+    {
+      "title": "As medidas de aro 20 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "Nos SUVs grandes e picapes de topo, as medidas dominantes são a 245/50 R20 e a 265/50 R20, de perfil intermediário, pensadas para o peso e o uso misto desses carros. Nos SUVs premium e esportivos, aparecem a 255/45 R20, a 245/45 R20 e a 275/40 R20, de perfil baixo, com foco em resposta e visual. Jogos assimétricos — mais largos atrás — são comuns nos esportivos e em alguns premium.",
+        "Como em todo aro, manda a medida homologada: manual, etiqueta da porta do motorista ou da tampa do combustível e a lateral do pneu atual, eixo por eixo. Em picapes, atenção também ao índice de carga: a caçamba carregada trabalha sobre o eixo traseiro, e o pneu precisa acompanhar."
+      ],
+      "listItems": [
+        "245/50 R20 e 265/50 R20 — SUVs grandes e picapes de topo",
+        "255/45 R20 e 245/45 R20 — SUVs premium, perfil baixo",
+        "275/40 R20 — esportivos, geralmente no eixo traseiro",
+        "Índice de carga é crítico em picapes que carregam peso"
+      ]
+    },
+    {
+      "title": "Como ler a medida na lateral do pneu",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 265/50 R20, o 265 é a largura em milímetros; o 50 é o perfil — a altura da lateral equivale a 50% da largura; o R indica construção radial; e o 20 é o diâmetro da roda em polegadas. Depois vêm o índice de carga (número) e o de velocidade (letra). Em picapes e SUVs de chassi, é comum a construção reforçada; em esportivos, índices de velocidade W ou Y.",
+        "Aumentar a largura sem equivalência calculada altera o diâmetro externo: muda velocímetro e hodômetro, pode fazer o pneu encostar na caixa de roda em esterço total e sobrecarrega rolamentos e suspensão. Visual não é critério técnico — equivalência é conta, caso a caso."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu aro 19: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-19-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros: o guia do aro 19"
+        },
+        {
+          "text": "DOT do pneu: validade e como ler a data de fabricação",
+          "url": "/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao",
+          "description": "A outra inscrição da lateral que você precisa conferir"
+        }
+      ]
+    },
+    {
+      "title": "Perfil ultrabaixo: o aro que menos perdoa",
+      "level": "h2",
+      "paragraphs": [
+        "Nos perfis 40 e 45 do aro 20, a lateral é mínima: sobra pouquíssima borracha e ar para absorver impacto. Buraco em velocidade, guia de calçada e valeta viram risco real de bolha na lateral, trinca na roda e até perda imediata de pressão. É o conjunto que mais depende de calibragem exata: poucos psi abaixo do recomendado e a lateral trabalha dobrando a cada impacto.",
+        "Em Curitiba, a rotina de quem roda de aro 20 inclui calibragem quinzenal a frio sem exceção, desvio ativo de buracos (principalmente em vias alagadas, onde a água esconde a profundidade) e inspeção das laterais interna e externa a cada rodízio. Bolha em pneu de perfil ultrabaixo não se observa: troca-se o pneu."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para chuva: aquaplanagem e como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco e pressão certos para os dias de chuva em Curitiba"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa para a medida do seu carro"
+        }
+      ]
+    },
+    {
+      "title": "SUV grande e picape: peso, carga e desgaste",
+      "level": "h2",
+      "paragraphs": [
+        "SUVs grandes e picapes passam de duas toneladas — e esse peso, somado à carga da caçamba ou aos sete ocupantes, trabalha sobre pneus de perfil relativamente baixo para o tamanho do carro. O resultado é desgaste acelerado de ombros em curvas, maior exigência de freios e a necessidade de rodízio disciplinado para o jogo durar por igual.",
+        "Rodízio a cada 8.000 a 10.000 km, balanceamento computadorizado (conjunto roda+pneu de aro 20 é pesado e qualquer desequilíbrio aparece como vibração em estrada) e alinhamento 3D conferido mantêm o investimento protegido. Em picapes, o rodízio precisa respeitar o esquema do manual quando há estepe de medida igual participando do ciclo."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para SUV e caminhonete: HT, AT e índice de carga",
+          "url": "/blog/pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+          "description": "Desenho e carga certos para utilitários"
+        },
+        {
+          "text": "Rodízio de pneus: de quantos em quantos km fazer",
+          "url": "/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+          "description": "Como igualar o desgaste dos quatro pneus"
+        }
+      ]
+    },
+    {
+      "title": "Troca na prática: equipamento certo para roda grande",
+      "level": "h2",
+      "paragraphs": [
+        "Montar pneu de aro 20 de perfil baixo exige desmontadora dimensionada para rodas grandes e proteção anti-risco — forçar talão rígido em equipamento pequeno marca a roda e pode danificar o pneu novo. O balanceamento de conjuntos grandes pede capricho e, em alguns casos, balanceamento com carga simulada; o alinhamento 3D a laser fecha o serviço conferindo a geometria que o peso desses carros desajusta com o tempo.",
+        "Na Carplus, a troca de aro 20 inclui montagem anti-risco em equipamento para rodas grandes, válvulas novas (com conferência do TPMS quando houver), balanceamento computadorizado e alinhamento 3D a laser, com inspeção visual da suspensão."
+      ],
+      "internalLinks": [
+        {
+          "text": "Rodas de liga leve riscadas na troca de pneus: como evitar",
+          "url": "/blog/rodas-de-liga-leve-riscadas-na-troca-de-pneus",
+          "description": "Montagem anti-risco protege a roda grande e diamantada"
+        },
+        {
+          "text": "Suspensão 4x4 e caminhonete: kit de altura, conforto e estabilidade",
+          "url": "/blog/suspensao-4x4-caminhonete-kit-altura-conforto",
+          "description": "Para quem usa a picape além do asfalto"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a medida de pneu aro 20 mais comum?",
+      "answer": "Nos SUVs grandes e picapes de topo, 245/50 R20 e 265/50 R20; nos premium e esportivos, 255/45 R20 e 275/40 R20. A medida certa do seu carro está na etiqueta da porta do motorista, no manual e na lateral do pneu atual, eixo por eixo."
+    },
+    {
+      "question": "Pneu aro 20 fura e estraga mais que os menores?",
+      "answer": "Nos perfis baixos, sim: a lateral curta absorve menos impacto, então bolha na lateral e dano à roda são mais frequentes — principalmente com calibragem baixa. Com pressão correta conferida a frio a cada 15 dias e atenção a buracos, o risco cai bastante."
+    },
+    {
+      "question": "Posso colocar uma medida mais larga no aro 20 pelo visual?",
+      "answer": "Só com equivalência calculada: diâmetro externo próximo do original, índices de carga e velocidade iguais ou maiores e folga garantida na caixa de roda em esterço total. Sem essa conta, a troca altera velocímetro, comportamento e pode danificar o conjunto."
+    },
+    {
+      "question": "De quanto em quanto tempo fazer rodízio no aro 20?",
+      "answer": "A cada 8.000 a 10.000 km, com balanceamento e conferência do alinhamento. Em SUVs grandes e picapes, o peso acelera o desgaste desigual; o rodízio disciplinado é o que faz o jogo durar por igual."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 20 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco para rodas grandes, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 20?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida original do seu carro e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 20 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-19-medidas-mais-comuns-como-escolher",
+    "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
 }
 ];
 
@@ -5800,6 +6107,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'estepe-temporario-quanto-rodar-limites-e-cuidados': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Um dia de oficina mecânica na Carplus, no Portão, em Curitiba.' },
   'pneus-para-carro-eletrico-em-curitiba': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'pneus-para-carro-eletrico-o-que-muda-quanto-duram-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'pneu-aro-19-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'pneu-aro-20-medidas-mais-comuns-como-escolher': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'pneus-para-chuva-aquaplanagem-como-evitar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'posso-usar-pneu-comum-no-meu-carro-eletrico-ou-hibrido': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'calibragem-de-pneus-pressao-correta-quando-calibrar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'dot-do-pneu-validade-como-ler-data-de-fabricacao': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
@@ -5900,6 +6211,13 @@ for (const post of BLOG_POSTS) {
   if (post.slug === 'pneus-para-carro-eletrico-em-curitiba' || post.slug === 'pneus-para-carro-eletrico-o-que-muda-quanto-duram-como-escolher') {
     post.updatedDate = '27 de dezembro de 2026';
     post.updatedIso = '2026-12-27';
+  }
+}
+
+for (const post of BLOG_POSTS) {
+  if (post.slug === 'pneus-para-chuva-aquaplanagem-como-evitar' || post.slug === 'posso-usar-pneu-comum-no-meu-carro-eletrico-ou-hibrido') {
+    post.updatedDate = '28 de dezembro de 2026';
+    post.updatedIso = '2026-12-28';
   }
 }
 
