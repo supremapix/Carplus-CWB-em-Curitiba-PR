@@ -6092,6 +6092,313 @@ export const BLOG_POSTS: BlogPost[] = [
     "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
     "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
   ]
+},
+{
+  "id": "pneu-aro-21-medidas-como-escolher",
+  "slug": "pneu-aro-21-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 21: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 21 em Curitiba: as medidas mais comuns de SUVs premium e elétricos, perfil baixo e o que conferir antes de trocar",
+  "category": "Pneus",
+  "summary": "265/45 R21, 255/50 R21, 275/40 R21, 235/45 R21: o aro 21 equipa SUVs premium, elétricos e versões de topo. Veja as medidas mais comuns, o que muda no peso e no consumo, por que EV e run flat aparecem tanto nesse aro e o que conferir antes de trocar.",
+  "metaTitle": "Pneu Aro 21: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 21: medidas mais comuns (265/45 R21, 255/50 R21 e outras), elétricos, run flat e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "30 de dezembro de 2026",
+  "publishedIso": "2026-12-30",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-21-carplus.svg",
+  "imageAlt": "Técnico segurando pneu aro 21 novo de perfil baixo ao lado de SUV premium preto no elevador de auto center, com prateleiras de pneus ao fundo",
+  "imageCaption": "Imagem ilustrativa de pneu aro 21 novo em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "O aro dos premium e elétricos",
+    "Perfil baixo, estoque raro",
+    "EV e run flat são comuns"
+  ],
+  "intro": "O aro 21 é o aro intermediário dos premium: está entre o 20 dos SUVs grandes e o 22 dos flagships, e aparece justamente onde o projeto do carro é mais exigente — SUVs de luxo, elétricos pesados e versões de topo que combinam roda grande com conforto calculado. Range Rover Evoque e Velar, XC60 e XC90, Q5, GLC, X3 e vários elétricos premium rodam ou rodaram com aro 21. É também um aro de reposição mais rara: menos medidas em pronta-entrega, custo alto e especificações que não admitem improviso, como marcação EV e run flat. Este guia reúne as medidas de aro 21 mais comuns, explica o que muda no uso diário e mostra o que conferir antes de trocar.",
+  "sections": [
+    {
+      "title": "As medidas de aro 21 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "Nos SUVs premium, dominam a 265/45 R21 e a 255/50 R21, que equilibram a roda grande com um perfil ainda capaz de absorver o uso diário. Nos modelos mais esportivos e nos elétricos de perfil baixo, aparecem a 275/40 R21 e a 235/45 R21. Jogos assimétricos — mais largos no eixo traseiro — são frequentes nas marcas alemãs.",
+        "Como em todo aro, manda a medida homologada do carro: manual, etiqueta da porta do motorista ou da tampa do combustível e a lateral do pneu atual, eixo por eixo. No aro 21, a chance de a medida ser específica de uma versão (e não da linha inteira) é alta: dois carros iguais no nome podem sair com aros diferentes conforme o pacote."
+      ],
+      "listItems": [
+        "265/45 R21 e 255/50 R21 — SUVs premium, uso diário",
+        "275/40 R21 e 235/45 R21 — esportivos e elétricos, perfil baixo",
+        "Jogos assimétricos são comuns: confira eixo por eixo",
+        "A medida pode mudar conforme a versão e o pacote do carro"
+      ]
+    },
+    {
+      "title": "Como ler a medida na lateral do pneu",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 265/45 R21, o 265 é a largura em milímetros; o 45 é o perfil — a altura da lateral equivale a 45% da largura; o R indica construção radial; e o 21 é o diâmetro da roda em polegadas. Depois vêm o índice de carga (número) e o de velocidade (letra) — neste aro, cargas altas (carros pesados) e velocidades V, W ou Y são a regra.",
+        "No aro 21, a lateral também pode trazer marcações decisivas: XL (carga reforçada), run flat (SSR, RFT, ZP, conforme a marca) e selo de pneu desenvolvido para elétricos. Trocar ignorando essas marcações é trocar a especificação do carro, não só o pneu."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu aro 20: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-20-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros: o guia do aro 20"
+        },
+        {
+          "text": "Pneu run flat: o que é e quando vale a pena",
+          "url": "/blog/pneu-run-flat-o-que-e-quando-vale-a-pena",
+          "description": "A tecnologia comum nos carros de aro 21"
+        }
+      ]
+    },
+    {
+      "title": "Elétricos no aro 21: peso, torque e silêncio",
+      "level": "h2",
+      "paragraphs": [
+        "Boa parte dos SUVs elétricos premium usa aro 21 — e o pneu de um elétrico trabalha diferente: o conjunto de baterias deixa o carro bem mais pesado, o torque é instantâneo desde a saída e, sem o ruído do motor, o ruído de rolamento do pneu aparece muito mais. Por isso existem linhas desenvolvidas para EVs, com estrutura reforçada, compostos de baixa resistência ao rolamento e, em alguns casos, espuma interna de redução de ruído.",
+        "Montar um pneu comum de mesma medida num elétrico pesado pode significar desgaste acelerado, autonomia menor e mais ruído na cabine. A escolha certa respeita a especificação de fábrica — inclusive quando o carro saiu com pneu selante ou run flat no lugar do estepe."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para carro elétrico: o que muda, quanto duram e como escolher",
+          "url": "/blog/pneus-para-carro-eletrico-o-que-muda-quanto-duram-como-escolher",
+          "description": "Peso, torque e autonomia: o guia completo dos elétricos"
+        },
+        {
+          "text": "Ruído e vibração em pneus de carro elétrico: causas e soluções",
+          "url": "/blog/ruido-vibracao-pneus-carro-eletrico",
+          "description": "Por que o silêncio do elétrico expõe o pneu"
+        }
+      ]
+    },
+    {
+      "title": "Perfil baixo no aro 21: o cuidado de sempre, ampliado",
+      "level": "h2",
+      "paragraphs": [
+        "Nos perfis 40 e 45, a lateral é curta e o impacto de buracos, valetas e emendas chega mais direto à roda. Bolha na lateral e roda empenada ou trincada são os danos clássicos — e, no aro 21, roda e pneu de reposição custam caro. A principal proteção continua simples: calibragem correta conferida a frio, a cada 15 dias, sem exceção.",
+        "Em Curitiba, some a isso a atenção em vias alagadas (a água esconde a profundidade do buraco) e a inspeção das laterais interna e externa a cada rodízio: a bolha costuma nascer na face interna, invisível na olhada rápida. Bolha não se observa — troca-se o pneu."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para chuva: aquaplanagem e como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco e pressão certos para os dias de chuva em Curitiba"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa para a medida do seu carro"
+        }
+      ]
+    },
+    {
+      "title": "Troca na prática: encomenda, montagem e TPMS",
+      "level": "h2",
+      "paragraphs": [
+        "Pela menor oferta, o pneu de aro 21 nem sempre está em pronta-entrega em todas as medidas: vale confirmar a medida exata (e a marcação EV ou run flat) antes de ir à loja, para a troca acontecer numa visita só. A montagem pede desmontadora para rodas grandes com proteção anti-risco — rodas de aro 21 costumam ser diamantadas ou pintadas, e um risco na troca é prejuízo certo.",
+        "Na Carplus, a troca de aro 21 inclui confirmação prévia da medida e da especificação, montagem anti-risco, conferência dos sensores de pressão (TPMS), balanceamento computadorizado e alinhamento 3D a laser, com inspeção visual da suspensão."
+      ],
+      "internalLinks": [
+        {
+          "text": "Rodas de liga leve riscadas na troca de pneus: como evitar",
+          "url": "/blog/rodas-de-liga-leve-riscadas-na-troca-de-pneus",
+          "description": "Montagem anti-risco protege a roda diamantada"
+        },
+        {
+          "text": "Luz de pressão do pneu no painel (TPMS): o que significa",
+          "url": "/blog/luz-pressao-pneu-painel-tpms-o-que-significa",
+          "description": "O sensor que acompanha os carros premium"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a medida de pneu aro 21 mais comum?",
+      "answer": "Nos SUVs premium, 265/45 R21 e 255/50 R21; nos esportivos e elétricos de perfil baixo, 275/40 R21 e 235/45 R21. A medida certa do seu carro está na etiqueta da porta do motorista, no manual e na lateral do pneu atual — e pode ser diferente entre os eixos."
+    },
+    {
+      "question": "Pneu de carro elétrico é diferente no aro 21?",
+      "answer": "Sim: elétricos são mais pesados, têm torque instantâneo e são silenciosos, então usam pneus reforçados, de baixa resistência ao rolamento e, em alguns casos, com espuma interna antirruído. Montar pneu comum da mesma medida pode aumentar desgaste e ruído e reduzir a autonomia."
+    },
+    {
+      "question": "Posso trocar o run flat do aro 21 por pneu comum?",
+      "answer": "É possível montar, mas o carro que saiu com run flat geralmente não tem estepe. Sem providenciar estepe ou kit de reparo, o primeiro furo deixa você sem alternativa. A suspensão também foi calibrada para a lateral rígida do run flat."
+    },
+    {
+      "question": "Pneu aro 21 tem pronta-entrega?",
+      "answer": "É um aro de oferta menor: algumas medidas precisam de confirmação prévia. O caminho seguro é informar a medida exata e a especificação (EV, run flat, índices) antes de ir à loja, para agendar a troca já com o pneu certo separado."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 21 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco, conferência do TPMS, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 21?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida e a especificação original do seu carro — inclusive se é EV ou run flat — e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 21 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-20-medidas-mais-comuns-como-escolher",
+    "pneu-run-flat-o-que-e-quando-vale-a-pena",
+    "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga"
+  ]
+}
+,
+{
+  "id": "pneu-aro-22-medidas-como-escolher",
+  "slug": "pneu-aro-22-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 22: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 22 em Curitiba: as medidas mais comuns de SUVs de luxo e picapes premium, perfil ultrabaixo e os cuidados de quem roda no topo da linha",
+  "category": "Pneus",
+  "summary": "265/40 R22, 285/45 R22, 275/50 R22, 305/40 R22: o aro 22 equipa SUVs de luxo, picapes premium e elétricos de topo. Veja as medidas mais comuns, por que é o aro mais sensível a buracos e o que conferir antes de trocar.",
+  "metaTitle": "Pneu Aro 22: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 22: medidas mais comuns (265/40 R22, 285/45 R22 e outras), perfil ultrabaixo, cuidados e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "30 de dezembro de 2026",
+  "publishedIso": "2026-12-30",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-22-carplus.svg",
+  "imageAlt": "Pneu aro 22 novo de perfil ultrabaixo montado em roda de liga leve preta brilhante em primeiro plano, ao lado de SUV branco de luxo, com técnico conferindo outro pneu ao fundo em auto center",
+  "imageCaption": "Imagem ilustrativa de pneu aro 22 novo em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "O topo da linha de fábrica",
+    "Perfil ultrabaixo extremo",
+    "Montagem só com equipamento certo"
+  ],
+  "intro": "O aro 22 é o maior aro de uso comum em carros de fábrica: coroa os SUVs de luxo, as picapes premium e os elétricos de topo, onde a roda é parte do design — e do preço — do carro. Land Rover, versões de topo de SW4 e Hilux, picapes americanas, Q7, X5, GLE e os elétricos mais caros do mercado rodam ou rodaram com aro 22. É também o conjunto mais sensível do catálogo: perfil ultrabaixo, peso alto, reposição rara e cara. Quem roda de 22 precisa de escolha técnica e manutenção disciplinada. Este guia reúne as medidas de aro 22 mais comuns, explica as diferenças entre o 22 de SUV e o de picape e mostra o que conferir antes de trocar.",
+  "sections": [
+    {
+      "title": "As medidas de aro 22 mais comuns no Brasil",
+      "level": "h2",
+      "paragraphs": [
+        "Nos SUVs de luxo, a medida de referência é a 265/40 R22, de perfil baixo, com variações como 275/40 R22 conforme a marca. Nas picapes premium e SUVs de chassi, aparecem medidas de perfil um pouco maior, como 285/45 R22 e 275/50 R22, que devolvem alguma absorção ao conjunto. Nos esportivos e elétricos de topo, a 305/40 R22 surge no eixo traseiro de jogos assimétricos.",
+        "Como em todo aro, manda a medida homologada: manual, etiqueta da porta do motorista ou da tampa do combustível e a lateral do pneu atual, eixo por eixo. No aro 22, improvisar medida 'parecida' é ainda mais arriscado: as folgas na caixa de roda são mínimas e o diâmetro externo precisa ficar praticamente idêntico ao original."
+      ],
+      "listItems": [
+        "265/40 R22 e 275/40 R22 — SUVs de luxo, perfil baixo",
+        "285/45 R22 e 275/50 R22 — picapes premium e SUVs de chassi",
+        "305/40 R22 — eixo traseiro de esportivos e elétricos de topo",
+        "Folga mínima na caixa de roda: equivalência é conta exata"
+      ]
+    },
+    {
+      "title": "Como ler a medida na lateral do pneu",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 285/45 R22, o 285 é a largura em milímetros; o 45 é o perfil — a altura da lateral equivale a 45% da largura; o R indica construção radial; e o 22 é o diâmetro da roda em polegadas. Depois vêm o índice de carga (número) e o de velocidade (letra): em SUVs e picapes de mais de duas toneladas, índices de carga altos — muitas vezes com reforço XL — são obrigatórios, não opcionais.",
+        "Confira também as marcações de especificação: run flat, selo de elétrico e homologações de montadora (cada marca premium tem a sua). No aro 22, o pneu 'genérico' de mesma medida pode não ter a construção que o carro pede."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu aro 21: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-21-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros: o guia do aro 21"
+        },
+        {
+          "text": "DOT do pneu: validade e como ler a data de fabricação",
+          "url": "/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao",
+          "description": "A outra inscrição da lateral que você precisa conferir"
+        }
+      ]
+    },
+    {
+      "title": "Perfil ultrabaixo no aro 22: o conjunto que menos perdoa",
+      "level": "h2",
+      "paragraphs": [
+        "Com perfil 40 ou 45 sobre uma roda de 22 polegadas, sobra pouquíssima borracha e ar entre o asfalto e a roda. Buraco em velocidade, guia de calçada e valeta viram risco concreto de bolha na lateral, trinca ou empeno da roda e perda imediata de pressão — e cada um desses danos, no aro 22, custa caro. É o conjunto que mais depende de calibragem exata: poucos psi abaixo do recomendado e a lateral trabalha dobrando a cada impacto.",
+        "Em Curitiba, a rotina de quem roda de aro 22 é calibragem quinzenal a frio sem exceção, desvio ativo de buracos (principalmente em vias alagadas, onde a água esconde a profundidade) e inspeção das laterais interna e externa a cada rodízio. Bolha em perfil ultrabaixo não se observa: troca-se o pneu."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para chuva: aquaplanagem e como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco e pressão certos para os dias de chuva em Curitiba"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa para a medida do seu carro"
+        }
+      ]
+    },
+    {
+      "title": "Peso e carga: SUVs grandes e picapes premium",
+      "level": "h2",
+      "paragraphs": [
+        "SUVs de luxo e picapes premium passam de duas toneladas — e, com ocupantes e carga, o eixo traseiro trabalha no limite do índice de carga do pneu. Rodar com índice abaixo do especificado acelera o desgaste, aumenta a temperatura do pneu em estrada e reduz a margem de segurança justamente no carro mais pesado da garagem.",
+        "O rodízio a cada 8.000 a 10.000 km, o balanceamento computadorizado (o conjunto roda+pneu de aro 22 é o mais pesado do catálogo, e qualquer desequilíbrio vira vibração em estrada) e o alinhamento 3D conferido são o que protege o investimento num jogo de aro 22."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para SUV e caminhonete: HT, AT e índice de carga",
+          "url": "/blog/pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+          "description": "Desenho e carga certos para utilitários"
+        },
+        {
+          "text": "Rodízio de pneus: de quantos em quantos km fazer",
+          "url": "/blog/rodizio-de-pneus-de-quantos-em-quantos-km-fazer",
+          "description": "Como igualar o desgaste dos quatro pneus"
+        }
+      ]
+    },
+    {
+      "title": "Troca na prática: equipamento para roda gigante",
+      "level": "h2",
+      "paragraphs": [
+        "Montar pneu de aro 22 de perfil ultrabaixo exige desmontadora dimensionada para rodas grandes e proteção anti-risco de verdade: forçar talão rígido em equipamento pequeno marca a roda, danifica o pneu novo e pode nem concluir a montagem. O balanceamento de conjuntos desse tamanho pede capricho redobrado, e o alinhamento 3D a laser fecha o serviço conferindo a geometria que o peso desses carros desajusta com o tempo.",
+        "Na Carplus, a troca de aro 22 inclui confirmação prévia da medida e da especificação, montagem anti-risco em equipamento para rodas grandes, válvulas novas (com conferência do TPMS), balanceamento computadorizado e alinhamento 3D a laser, com inspeção visual da suspensão."
+      ],
+      "internalLinks": [
+        {
+          "text": "Rodas de liga leve riscadas na troca de pneus: como evitar",
+          "url": "/blog/rodas-de-liga-leve-riscadas-na-troca-de-pneus",
+          "description": "Montagem anti-risco protege a roda grande e diamantada"
+        },
+        {
+          "text": "Suspensão 4x4 e caminhonete: kit de altura, conforto e estabilidade",
+          "url": "/blog/suspensao-4x4-caminhonete-kit-altura-conforto",
+          "description": "Para quem usa a picape além do asfalto"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a medida de pneu aro 22 mais comum?",
+      "answer": "Nos SUVs de luxo, 265/40 R22; nas picapes premium e SUVs de chassi, 285/45 R22 e 275/50 R22; em esportivos, 305/40 R22 no eixo traseiro. A medida certa do seu carro está na etiqueta da porta do motorista, no manual e na lateral do pneu atual, eixo por eixo."
+    },
+    {
+      "question": "Pneu aro 22 estraga mais fácil em buraco?",
+      "answer": "É o conjunto mais sensível: o perfil ultrabaixo absorve pouco impacto, então bolha na lateral e dano à roda são mais frequentes — principalmente com a calibragem abaixo do recomendado. Pressão correta conferida a frio a cada 15 dias é a principal proteção."
+    },
+    {
+      "question": "Posso montar uma medida parecida no aro 22 se não achar a original?",
+      "answer": "Só com equivalência calculada por profissional: diâmetro externo praticamente idêntico, índices de carga e velocidade iguais ou maiores e folga garantida na caixa de roda. As folgas no aro 22 são mínimas, e 'parecida' sem conta pode encostar, alterar o velocímetro e sobrecarregar o conjunto."
+    },
+    {
+      "question": "Toda loja consegue montar pneu aro 22?",
+      "answer": "Não: é preciso desmontadora dimensionada para rodas grandes e proteção anti-risco. Em equipamento pequeno, a montagem força o talão, marca a roda e pode danificar o pneu novo. Confirme o equipamento antes de agendar a troca."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 22 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas (aros 13 a 23), montagem anti-risco para rodas grandes, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 22?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida e a especificação original do seu carro e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 22 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-21-medidas-mais-comuns-como-escolher",
+    "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
 }
 ];
 
@@ -6111,6 +6418,10 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'pneu-aro-20-medidas-mais-comuns-como-escolher': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'pneus-para-chuva-aquaplanagem-como-evitar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'posso-usar-pneu-comum-no-meu-carro-eletrico-ou-hibrido': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'pneu-aro-21-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'pneu-aro-22-medidas-mais-comuns-como-escolher': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'ruido-vibracao-pneus-carro-eletrico': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'bolha-furo-desgaste-pneu-eletrico-hibrido': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'calibragem-de-pneus-pressao-correta-quando-calibrar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'dot-do-pneu-validade-como-ler-data-de-fabricacao': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
@@ -6218,6 +6529,13 @@ for (const post of BLOG_POSTS) {
   if (post.slug === 'pneus-para-chuva-aquaplanagem-como-evitar' || post.slug === 'posso-usar-pneu-comum-no-meu-carro-eletrico-ou-hibrido') {
     post.updatedDate = '28 de dezembro de 2026';
     post.updatedIso = '2026-12-28';
+  }
+}
+
+for (const post of BLOG_POSTS) {
+  if (post.slug === 'ruido-vibracao-pneus-carro-eletrico' || post.slug === 'bolha-furo-desgaste-pneu-eletrico-hibrido') {
+    post.updatedDate = '30 de dezembro de 2026';
+    post.updatedIso = '2026-12-30';
   }
 }
 
