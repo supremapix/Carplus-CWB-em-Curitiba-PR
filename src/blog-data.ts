@@ -6399,6 +6399,307 @@ export const BLOG_POSTS: BlogPost[] = [
     "pneus-para-suv-e-caminhonete-como-escolher-ht-at-carga",
     "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
   ]
+},
+{
+  "id": "pneu-aro-23-medidas-como-escolher",
+  "slug": "pneu-aro-23-medidas-mais-comuns-como-escolher",
+  "title": "Pneu aro 23: medidas mais comuns, quem usa e como escolher o certo",
+  "h1": "Pneu aro 23 em Curitiba: as medidas mais comuns dos SUVs de luxo de topo, o fechamento da faixa de aros 13 a 23 e o que conferir antes de trocar",
+  "category": "Pneus",
+  "summary": "285/40 R23, 275/45 R23, 295/35 R23: o aro 23 é o maior aro de fábrica em uso comum e fecha a faixa de aros 13 a 23 da Carplus. Veja as medidas mais comuns, por que ele é o conjunto mais raro e sensível do catálogo e o que conferir antes de trocar.",
+  "metaTitle": "Pneu Aro 23: Medidas Mais Comuns e Como Escolher | Carplus",
+  "metaDescription": "Pneu aro 23: medidas mais comuns (285/40 R23 e outras), quem usa, cuidados com perfil baixo e troca na Carplus em Curitiba, no Portão.",
+  "publishedDate": "1 de janeiro de 2027",
+  "publishedIso": "2027-01-01",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/pneu-aro-23-carplus.svg",
+  "imageAlt": "Técnico segurando pneu aro 23 novo de perfil baixo com roda de liga leve grande ao lado de SUV de luxo preto no elevador de auto center, com prateleiras de pneus ao fundo",
+  "imageCaption": "Imagem ilustrativa de pneu aro 23 novo em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "O maior aro de fábrica",
+    "Fecha a faixa de aros 13 a 23",
+    "Reposição rara: confirme antes"
+  ],
+  "intro": "O aro 23 é o teto do catálogo de fábrica: aparece como opção máxima nas versões mais caras de SUVs de luxo, onde a roda gigante é parte central do visual do carro. Com ele, esta série da Carplus fecha a faixa completa de aros de passeio — do aro 13 dos compactos ao aro 23 dos flagships. É também o conjunto mais raro do mercado: pouquíssimas medidas, oferta mínima em pronta-entrega, perfil baixo e um custo de reposição que não admite erro de escolha. Este guia reúne as medidas de aro 23 mais comuns, explica quem roda com esse aro e mostra o que conferir antes de trocar.",
+  "sections": [
+    {
+      "title": "As medidas de aro 23 mais comuns",
+      "level": "h2",
+      "paragraphs": [
+        "A medida de referência do aro 23 é a 285/40 R23, usada nas versões de topo de SUVs grandes de luxo. Aparecem também a 275/45 R23, de perfil um pouco mais alto, e medidas largas de perfil baixo como a 295/35 R23 em conjuntos esportivos. O leque é curto: diferente dos aros populares, aqui não há dezenas de medidas — há poucas, e cada uma atende a projetos bem específicos.",
+        "Como em todo aro, manda a medida homologada do carro: manual, etiqueta da porta do motorista ou da tampa do combustível e a lateral do pneu atual, eixo por eixo. No aro 23, trocar por medida 'equivalente no olho' é especialmente arriscado: as folgas na caixa de roda são mínimas e o conjunto roda+pneu é o maior do catálogo."
+      ],
+      "listItems": [
+        "285/40 R23 — a referência dos SUVs de luxo de topo",
+        "275/45 R23 — perfil um pouco maior, mesma proposta premium",
+        "295/35 R23 — conjuntos largos e esportivos",
+        "Poucas medidas no mercado: a homologada é a única certa"
+      ]
+    },
+    {
+      "title": "Como ler a medida na lateral do pneu",
+      "level": "h2",
+      "paragraphs": [
+        "Na medida 285/40 R23, o 285 é a largura em milímetros; o 40 é o perfil — a altura da lateral equivale a 40% da largura; o R indica construção radial; e o 23 é o diâmetro da roda em polegadas. Depois vêm o índice de carga (número) e o de velocidade (letra): em SUVs de mais de duas toneladas, índices altos, muitas vezes com reforço XL, são obrigatórios.",
+        "Confira ainda as marcações de especificação: homologações de montadora, selo para elétricos e construção run flat aparecem nesse segmento. No aro 23, um pneu de mesma medida sem a construção especificada não é o pneu do carro — é só um pneu do mesmo tamanho."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu aro 22: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-22-medidas-mais-comuns-como-escolher",
+          "description": "A série de aros: o guia do aro 22"
+        },
+        {
+          "text": "DOT do pneu: validade e como ler a data de fabricação",
+          "url": "/blog/dot-do-pneu-validade-como-ler-data-de-fabricacao",
+          "description": "A outra inscrição da lateral que você precisa conferir"
+        }
+      ]
+    },
+    {
+      "title": "Perfil baixo extremo: o conjunto que menos perdoa, no limite",
+      "level": "h2",
+      "paragraphs": [
+        "Tudo o que vale para o aro 22 vale um degrau acima no 23: com perfil 35 ou 40 sobre a maior roda do catálogo, sobra o mínimo de borracha e ar entre o asfalto e a roda. Buraco em velocidade, guia de calçada e valeta ameaçam bolha na lateral, trinca ou empeno da roda e perda imediata de pressão — e cada reposição, aqui, é a mais cara da loja.",
+        "A rotina de proteção é a mesma, sem folga: calibragem correta conferida a frio a cada 15 dias, atenção redobrada em vias alagadas (a água esconde a profundidade do buraco) e inspeção das laterais interna e externa a cada rodízio. Bolha em pneu de aro 23 não se observa — troca-se o pneu."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneus para chuva: aquaplanagem e como evitar",
+          "url": "/blog/pneus-para-chuva-aquaplanagem-como-evitar",
+          "description": "Sulco e pressão certos para os dias de chuva em Curitiba"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa para a medida do seu carro"
+        }
+      ]
+    },
+    {
+      "title": "Reposição rara: por que confirmar antes é regra",
+      "level": "h2",
+      "paragraphs": [
+        "O aro 23 tem a menor oferta do catálogo: muitas medidas só aparecem sob encomenda, e a troca improvisada — chegar à loja sem confirmar — costuma terminar em espera. O caminho certo é informar antes a medida exata, os índices e as marcações de especificação, para a troca ser agendada já com o pneu separado.",
+        "O mesmo vale para o estepe: vários carros desse segmento saem de fábrica sem estepe de tamanho normal, com run flat ou kit de reparo no lugar. Saber qual é o plano do seu carro antes do primeiro furo evita surpresa na pior hora."
+      ],
+      "internalLinks": [
+        {
+          "text": "Pneu run flat: o que é e quando vale a pena",
+          "url": "/blog/pneu-run-flat-o-que-e-quando-vale-a-pena",
+          "description": "A tecnologia que substitui o estepe nos premium"
+        },
+        {
+          "text": "Estepe temporário: quanto rodar, limites e cuidados",
+          "url": "/blog/estepe-temporario-quanto-rodar-limites-e-cuidados",
+          "description": "Os limites do estepe fino quando ele existe"
+        }
+      ]
+    },
+    {
+      "title": "Troca na prática: equipamento para a maior roda do catálogo",
+      "level": "h2",
+      "paragraphs": [
+        "Montar pneu de aro 23 exige desmontadora dimensionada para as maiores rodas e proteção anti-risco real: forçar talão rígido de perfil baixo em equipamento pequeno marca a roda, danifica o pneu novo e pode nem concluir o serviço. O balanceamento computadorizado de um conjunto tão grande e pesado pede capricho redobrado, e o alinhamento 3D a laser fecha conferindo a geometria.",
+        "Na Carplus, a troca de aro 23 inclui confirmação prévia da medida e da especificação, montagem anti-risco em equipamento para rodas grandes, válvulas novas com conferência do TPMS, balanceamento computadorizado e alinhamento 3D a laser, com inspeção visual da suspensão. Com este guia, a Carplus cobre em detalhes todos os aros de passeio, do 13 ao 23."
+      ],
+      "internalLinks": [
+        {
+          "text": "Rodas de liga leve riscadas na troca de pneus: como evitar",
+          "url": "/blog/rodas-de-liga-leve-riscadas-na-troca-de-pneus",
+          "description": "Montagem anti-risco protege a roda grande e diamantada"
+        },
+        {
+          "text": "Pneu aro 13: medidas mais comuns e como escolher",
+          "url": "/blog/pneu-aro-13-medidas-mais-comuns-como-escolher",
+          "description": "O outro extremo da série: onde a faixa de aros começa"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a medida de pneu aro 23 mais comum?",
+      "answer": "A referência é a 285/40 R23, das versões de topo de SUVs grandes de luxo, com variações como 275/45 R23 e 295/35 R23. São poucas medidas no mercado, e a certa para o seu carro está na etiqueta da porta do motorista, no manual e na lateral do pneu atual, eixo por eixo."
+    },
+    {
+      "question": "Quais carros usam pneu aro 23?",
+      "answer": "Quase só SUVs de luxo nas suas versões mais caras, que oferecem o aro 23 como opção máxima de roda de fábrica. É o maior aro em uso comum em carros de passeio — acima dele, só projetos especiais fora do catálogo regular."
+    },
+    {
+      "question": "Pneu aro 23 tem pronta-entrega?",
+      "answer": "É o aro de menor oferta do catálogo: várias medidas só aparecem sob encomenda. Confirme a medida exata e a especificação (índices, XL, run flat, selo de montadora) antes de ir à loja, para agendar a troca já com o pneu certo separado."
+    },
+    {
+      "question": "Pneu aro 23 estraga fácil em buraco?",
+      "answer": "É o conjunto mais sensível a impactos: o perfil baixo absorve pouco, então bolha na lateral e dano à roda são riscos reais, principalmente com a calibragem abaixo do recomendado. Pressão correta conferida a frio a cada 15 dias é a principal proteção."
+    },
+    {
+      "question": "Onde comprar e trocar pneu aro 23 em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com pneus novos multimarcas em toda a faixa de aros 13 a 23, montagem anti-risco para rodas grandes, balanceamento computadorizado e alinhamento 3D a laser. WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Vai trocar os pneus aro 23?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp, confirme a medida e a especificação original do seu carro e agende a troca com balanceamento e alinhamento.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero trocar os pneus aro 23 do meu carro e confirmar a medida certa.",
+  "relatedSlugs": [
+    "pneu-aro-22-medidas-mais-comuns-como-escolher",
+    "pneu-aro-21-medidas-mais-comuns-como-escolher",
+    "pneus-em-curitiba-guia-completo-comprar-pneus-novos-com-instalacao"
+  ]
+}
+,
+{
+  "id": "alinhamento-3d-laser-diferenca-comum",
+  "slug": "alinhamento-3d-a-laser-o-que-e-diferenca-para-o-comum",
+  "title": "Alinhamento 3D a laser: o que é e qual a diferença para o alinhamento comum",
+  "h1": "Alinhamento 3D a laser em Curitiba: o que é, como o equipamento mede os ângulos das quatro rodas e o que muda em relação ao alinhamento comum",
+  "category": "Serviços",
+  "summary": "O alinhamento 3D mede convergência, cambagem, caster e o eixo traseiro com alvos nas quatro rodas e leitura computadorizada em tempo real. Entenda como funciona, o que ele mede que o alinhamento comum não mede e quando o seu carro precisa dele.",
+  "metaTitle": "Alinhamento 3D a Laser: O Que É e Diferença p/ o Comum | Carplus",
+  "metaDescription": "Alinhamento 3D a laser: como funciona, o que mede (convergência, cambagem, caster, eixo traseiro) e a diferença para o comum. Na Carplus em Curitiba, no Portão.",
+  "publishedDate": "1 de janeiro de 2027",
+  "publishedIso": "2027-01-01",
+  "readingTime": "6 min de leitura",
+  "featuredImage": "/images/editorial/alinhamento-3d-laser-carplus.svg",
+  "imageAlt": "Sedã prata sobre rampa de alinhamento 3D com alvos quadriculados presos às quatro rodas, técnico ajustando o alvo dianteiro e tela com os ângulos da geometria ao fundo em auto center",
+  "imageCaption": "Imagem ilustrativa de alinhamento 3D a laser em auto center.",
+  "imageSize": {
+    "width": 1200,
+    "height": 675
+  },
+  "stickers": [
+    "Mede as quatro rodas de uma vez",
+    "Leitura computadorizada ao vivo",
+    "Inclui o eixo traseiro na conta"
+  ],
+  "intro": "Alinhamento é alinhamento? Não exatamente. O serviço tem o mesmo objetivo — deixar os ângulos das rodas dentro da especificação de fábrica —, mas o equipamento muda o que é possível medir e com que precisão. O alinhamento 3D a laser usa alvos presos às quatro rodas, câmeras e leitura computadorizada em tempo real; o alinhamento comum trabalha com referências mais simples e, em muitos casos, só no eixo dianteiro. Este guia explica como cada um funciona, o que o 3D mede a mais e quando o seu carro realmente precisa dele.",
+  "sections": [
+    {
+      "title": "O que é o alinhamento 3D a laser",
+      "level": "h2",
+      "paragraphs": [
+        "No alinhamento 3D, o carro sobe na rampa e recebe alvos (placas refletivas) presos às quatro rodas. Câmeras de alta precisão leem a posição desses alvos enquanto o técnico gira as rodas e faz os ajustes, e o computador compara cada ângulo, em tempo real, com a especificação de fábrica daquele modelo e ano. O resultado aparece na tela antes e depois do ajuste — você vê o que estava fora e o que voltou ao padrão.",
+        "Os ângulos medidos são os da geometria da suspensão: convergência (as rodas apontando levemente para dentro ou para fora), cambagem (a inclinação vertical da roda), caster (a inclinação do eixo de direção) e, no eixo traseiro, a convergência e o ângulo de impulso, que define se o carro anda 'de lado' em relação à linha de centro."
+      ],
+      "listItems": [
+        "Alvos nas quatro rodas, leitura por câmeras em tempo real",
+        "Comparação direta com a especificação de fábrica do modelo",
+        "Convergência, cambagem e caster medidos e ajustados",
+        "Eixo traseiro entra na medição — não é só a frente"
+      ]
+    },
+    {
+      "title": "E o alinhamento comum, como funciona?",
+      "level": "h2",
+      "paragraphs": [
+        "O alinhamento comum (convencional) usa referências mecânicas ou ópticas mais simples — réguas, fios, níveis e aparelhos de leitura analógica ou digital básica — e tradicionalmente se concentra no eixo dianteiro, que é onde ficam os ajustes de convergência na maioria dos carros. Feito por um bom profissional, ele resolve o básico: volante reto e convergência dianteira no padrão.",
+        "As limitações aparecem no que ele não enxerga: sem medir o eixo traseiro e o ângulo de impulso, um carro com a traseira desalinhada pode sair com o volante torto mesmo com a frente 'certa'. E sem a leitura computadorizada comparada à base de fábrica, a precisão depende muito mais do aparelho e da experiência de quem opera."
+      ],
+      "internalLinks": [
+        {
+          "text": "Quando fazer alinhamento e balanceamento do carro?",
+          "url": "/blog/quando-fazer-alinhamento-balanceamento",
+          "description": "Os intervalos e sinais que pedem o serviço"
+        },
+        {
+          "text": "Cambagem e caster: o que são e quando ajustar",
+          "url": "/blog/cambagem-e-caster-o-que-sao-quando-ajustar",
+          "description": "Os outros dois ângulos da geometria, em detalhes"
+        }
+      ]
+    },
+    {
+      "title": "A diferença prática entre os dois",
+      "level": "h2",
+      "paragraphs": [
+        "Na prática, o 3D ganha em três pontos: abrangência (mede as quatro rodas e o eixo traseiro, não só a frente), precisão (leitura digital contínua comparada à especificação exata do modelo) e transparência (o relatório antes/depois mostra os ângulos medidos, o que facilita conferir o serviço). O comum ganha em simplicidade e costuma bastar para a manutenção básica de carros simples, sem histórico de impacto.",
+        "O ponto decisivo não é o nome do equipamento, e sim o diagnóstico completo: um carro que bateu em buraco forte, trocou peças de suspensão ou desgasta pneu de um lado só precisa da medição completa — é ela que mostra se o problema é ajuste ou peça danificada."
+      ],
+      "listItems": [
+        "3D: quatro rodas, eixo traseiro, relatório antes/depois",
+        "Comum: foco no eixo dianteiro, leitura mais simples",
+        "Histórico de impacto ou desgaste irregular pede a medição completa",
+        "Peça com folga não se resolve com alinhamento: troca-se a peça"
+      ]
+    },
+    {
+      "title": "Quando fazer o alinhamento 3D",
+      "level": "h2",
+      "paragraphs": [
+        "A geometria deve ser conferida a cada 10.000 km ou a cada troca de pneus, e sempre que aparecer um sinal: volante torto ou puxando para um lado, desgaste irregular dos pneus (só por dentro, só por fora ou em 'escamas'), carro instável em reta ou depois de um impacto forte em buraco, guia ou lombada. Troca de amortecedores, terminais, bandejas ou qualquer peça da suspensão e da direção também pede alinhamento na sequência.",
+        "Em Curitiba, buracos e vias em obra fazem parte da rotina: quem roda muito na cidade encurta o intervalo de conferência. O alinhamento em dia é o que protege o investimento nos pneus — pneu novo com geometria errada desgasta torto em poucos milhares de quilômetros."
+      ],
+      "internalLinks": [
+        {
+          "text": "Desgaste irregular dos pneus: o que cada padrão revela",
+          "url": "/blog/desgaste-irregular-dos-pneus-o-que-cada-padrao-revela",
+          "description": "O desenho do desgaste aponta o ângulo fora do lugar"
+        },
+        {
+          "text": "Carro puxando para o lado: o que pode ser",
+          "url": "/blog/carro-puxando-para-o-lado",
+          "description": "Nem sempre é alinhamento: o passo a passo do diagnóstico"
+        }
+      ]
+    },
+    {
+      "title": "Como é o alinhamento 3D na Carplus",
+      "level": "h2",
+      "paragraphs": [
+        "Na Carplus, o alinhamento 3D a laser começa pela inspeção visual da suspensão e da direção: com folga em terminal, bucha estourada ou amortecedor vazando, o ajuste não segura — e a equipe mostra a peça antes de qualquer troca. Sem folgas, o carro vai para a rampa, os alvos são instalados e os ângulos são medidos e ajustados contra a especificação de fábrica, com balanceamento computadorizado quando os pneus também pedem.",
+        "O serviço fecha com a conferência do volante centralizado e da calibragem dos quatro pneus (e do estepe), porque pressão errada também puxa o carro e desgasta o pneu — alinhar sem calibrar é deixar metade do problema."
+      ],
+      "internalLinks": [
+        {
+          "text": "Sinais de problemas na suspensão: quando verificar",
+          "url": "/blog/sinais-problemas-suspensao",
+          "description": "A inspeção que vem antes do alinhamento"
+        },
+        {
+          "text": "Calibragem de pneus: pressão correta e quando calibrar",
+          "url": "/blog/calibragem-de-pneus-pressao-correta-quando-calibrar",
+          "description": "A pressão certa para fechar o serviço"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a diferença do alinhamento 3D para o alinhamento comum?",
+      "answer": "O 3D mede as quatro rodas com alvos e câmeras, compara cada ângulo com a especificação de fábrica em tempo real e inclui o eixo traseiro e o ângulo de impulso, com relatório antes/depois. O comum trabalha com referências mais simples e foco no eixo dianteiro: resolve o básico, mas não enxerga desalinhamento traseiro."
+    },
+    {
+      "question": "Alinhamento 3D a laser é a mesma coisa que alinhamento 3D?",
+      "answer": "Sim: 'a laser' é o nome popular da medição óptica computadorizada com alvos nas rodas. O que define o serviço é a leitura simultânea das quatro rodas comparada à base de dados de fábrica, não um feixe visível sobre o carro."
+    },
+    {
+      "question": "De quanto em quanto tempo devo alinhar o carro?",
+      "answer": "A cada 10.000 km, a cada troca de pneus e sempre após trocar peças de suspensão ou direção. Antes disso, se o volante puxar ou ficar torto, o pneu desgastar irregular ou o carro bater forte num buraco."
+    },
+    {
+      "question": "Alinhamento resolve volante vibrando?",
+      "answer": "Não: vibração no volante costuma ser balanceamento (em velocidades de estrada) ou roda empenada. Alinhamento trata dos ângulos da geometria — puxada, volante torto e desgaste irregular. Os dois serviços são diferentes e muitas vezes feitos juntos."
+    },
+    {
+      "question": "Onde fazer alinhamento 3D a laser em Curitiba?",
+      "answer": "Na Carplus Pneus & Auto Center, na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, com alinhamento 3D a laser, inspeção de suspensão, balanceamento computadorizado e pneus novos multimarcas (aros 13 a 23). WhatsApp (41) 3082-7282."
+    }
+  ],
+  "ctaTitle": "Seu carro está puxando ou desgastando o pneu torto?",
+  "ctaText": "Fale com a equipe da Carplus Pneus no Portão pelo WhatsApp e agende a medição da geometria no alinhamento 3D a laser, com inspeção da suspensão antes do ajuste.",
+  "ctaButtonText": "Consultar no WhatsApp",
+  "whatsappMessage": "Olá Carplus! Quero fazer o alinhamento 3D a laser do meu carro.",
+  "relatedSlugs": [
+    "quando-fazer-alinhamento-balanceamento",
+    "cambagem-e-caster-o-que-sao-quando-ajustar",
+    "desgaste-irregular-dos-pneus-o-que-cada-padrao-revela"
+  ]
 }
 ];
 
@@ -6422,6 +6723,8 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'pneu-aro-22-medidas-mais-comuns-como-escolher': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'ruido-vibracao-pneus-carro-eletrico': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'bolha-furo-desgaste-pneu-eletrico-hibrido': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
+  'pneu-aro-23-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'alinhamento-3d-a-laser-o-que-e-diferenca-para-o-comum': { id: 'VMSbHm6mVOc', title: 'POV: um dia de oficina mecânica na Carplus', description: 'Acompanhe um dia de oficina mecânica na Carplus, em Curitiba: pneus, geometria e revisão com transparência.' },
   'calibragem-de-pneus-pressao-correta-quando-calibrar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'dot-do-pneu-validade-como-ler-data-de-fabricacao': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'sinais-problemas-suspensao': { id: 'a0C8kpc_eKs', title: 'Buchas da suspensão: quando verificar e por que elas são importantes | Carplus', description: 'Quando verificar as buchas da suspensão e por que elas são importantes para a estabilidade e o desgaste dos pneus.' },
@@ -6446,7 +6749,7 @@ const YOUTUBE_BY_SLUG: Record<string, BlogPost['youtube']> = {
   'pneus-pressao-autonomia-carro-eletrico': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'cambagem-e-caster-o-que-sao-quando-ajustar': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
   'disco-de-freio-quando-trocar-espessura-minima-empenamento': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
-  'carro-puxando-para-o-lado': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
+  'carro-puxando-para-o-lado': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'volante-vibrando-causas': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'fluido-de-freio-quando-trocar-higroscopico-pedal-esponjoso': { id: '3DCLHYZjBnw', title: 'Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba', description: 'Diagnóstico honesto e transparência na avaliação do seu carro na Carplus, em Curitiba.' },
   'pneu-aro-15-medidas-mais-comuns-como-escolher': { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', description: 'Conheça a Carplus Pneus e Oficina Mecânica em Curitiba, no Portão: pneus novos multimarcas, montagem técnica, balanceamento e alinhamento 3D.' },
@@ -6536,6 +6839,13 @@ for (const post of BLOG_POSTS) {
   if (post.slug === 'ruido-vibracao-pneus-carro-eletrico' || post.slug === 'bolha-furo-desgaste-pneu-eletrico-hibrido') {
     post.updatedDate = '30 de dezembro de 2026';
     post.updatedIso = '2026-12-30';
+  }
+}
+
+for (const post of BLOG_POSTS) {
+  if (post.slug === 'quando-fazer-alinhamento-balanceamento' || post.slug === 'carro-puxando-para-o-lado') {
+    post.updatedDate = '1 de janeiro de 2027';
+    post.updatedIso = '2027-01-01';
   }
 }
 
